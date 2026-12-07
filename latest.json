@@ -1,0 +1,2079 @@
+{
+  "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
+  "fetched_at": "2026-12-07T09:46:03.560514+00:00",
+  "entries": [
+    {
+      "id": "2026-12-04-create-edit-posters-layouts-and-product-photos",
+      "url": "https://www.sogni.ai/changelog/2026-12-04-create-edit-posters-layouts-and-product-photos",
+      "title": "Edit posters, layouts, and product photos",
+      "summary": "Attach one image under Context in Ming Image 0.2 Design and describe what to change in plain English for opaque single-image edits; transparent backgrounds stay text-to-image only. Read the launch post.",
+      "bodyMarkdown": "Attach one image under **Context** in [Ming Image 0.2 Design](https://www.sogni.ai/models/ming-image-0-2-design) and describe what to change in plain English for opaque single-image edits; transparent backgrounds stay text-to-image only. [Read the launch post](https://blog.sogni.ai/blogs/ming-image-0-2-design/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.77.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-05T07:32:30.578Z",
+      "updatedAt": "2026-12-05T07:32:30.578Z"
+    },
+    {
+      "id": "2026-12-03-create-split-any-poster-graphic-or-photo-into-editable-layers-and-download-a-psd",
+      "url": "https://www.sogni.ai/changelog/2026-12-03-create-split-any-poster-graphic-or-photo-into-editable-layers-and-download-a-psd",
+      "title": "Split any poster, graphic, or photo into editable layers and download a PSD",
+      "summary": "Open Split into layers with Ming Image 0.2 Design-Layer (Seedream is in the same dialog) to separate an image into transparent PNG layers, rearrange them on a canvas, and export a layered Photoshop file. Read the launch post.",
+      "bodyMarkdown": "Open **Split into layers** with [Ming Image 0.2 Design-Layer](https://www.sogni.ai/models/ming-image-0-2-design-layer) (Seedream is in the same dialog) to separate an image into transparent PNG layers, rearrange them on a canvas, and export a layered Photoshop file. [Read the launch post](https://blog.sogni.ai/blogs/ming-image-0-2-design-layer/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.76.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-04T07:56:46.633Z",
+      "updatedAt": "2026-12-04T10:15:43.380Z"
+    },
+    {
+      "id": "2026-12-03-create-score-videos-dub-clips-and-separate-audio-stems",
+      "url": "https://www.sogni.ai/changelog/2026-12-03-create-score-videos-dub-clips-and-separate-audio-stems",
+      "title": "Score videos, dub clips, and separate audio stems",
+      "summary": "Use Seed Audio 1.5 to generate synced scenes and Foley from a video, voice over or dub clips, or split any audio track into clean speech, music, and sound-effects stems. Read the launch post.",
+      "bodyMarkdown": "Use [Seed Audio 1.5](https://www.sogni.ai/models/seed-audio-1-5) to generate synced scenes and Foley from a video, voice over or dub clips, or split any audio track into clean speech, music, and sound-effects stems. [Read the launch post](https://blog.sogni.ai/blogs/seed-audio-1-5-soundtrack/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.76.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-04T07:56:46.633Z",
+      "updatedAt": "2026-12-04T10:15:43.380Z"
+    },
+    {
+      "id": "2026-12-03-create-restyle-a-video-while-keeping-its-motion-or-replace-one-element-inside-it",
+      "url": "https://www.sogni.ai/changelog/2026-12-03-create-restyle-a-video-while-keeping-its-motion-or-replace-one-element-inside-it",
+      "title": "Restyle a video while keeping its motion, or replace one element inside it",
+      "summary": "Open MiniMax H3 Control to guide video-to-video edits with five control modes — Depth, Edge, Motion, Optical Flow, and Pose. Read the launch post.",
+      "bodyMarkdown": "Open [MiniMax H3 Control](https://www.sogni.ai/models/minimax-h3-control) to guide video-to-video edits with five control modes — Depth, Edge, Motion, Optical Flow, and Pose. [Read the launch post](https://blog.sogni.ai/blogs/minimax-h3-control/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.76.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-04T07:56:46.633Z",
+      "updatedAt": "2026-12-04T10:15:43.380Z"
+    },
+    {
+      "id": "2026-12-03-create-render-crisp-2x-images-in-a-single-latent-pass",
+      "url": "https://www.sogni.ai/changelog/2026-12-03-create-render-crisp-2x-images-in-a-single-latent-pass",
+      "title": "Render crisp 2x images in a single latent pass",
+      "summary": "Choose MOSS-Image SFT 2x to generate double-resolution outputs directly with Steppe 2x. Read the launch post.",
+      "bodyMarkdown": "Choose [MOSS-Image](https://www.sogni.ai/models/moss-image) SFT 2x to generate double-resolution outputs directly with Steppe 2x. [Read the launch post](https://blog.sogni.ai/blogs/kandinsky-imagesr2-moss-upscale-2x/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.76.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-04T07:56:46.633Z",
+      "updatedAt": "2026-12-04T10:15:43.380Z"
+    },
+    {
+      "id": "2026-12-03-create-enlarge-and-restore-images-up-to-4k",
+      "url": "https://www.sogni.ai/changelog/2026-12-03-create-enlarge-and-restore-images-up-to-4k",
+      "title": "Enlarge and restore images up to 4K",
+      "summary": "Choose Kandinsky ImageSR 2.0 in Create to upscale any image and recover crisp texture and fine detail without the plastic smoothing of standard resizers. Read the launch post.",
+      "bodyMarkdown": "Choose [Kandinsky ImageSR 2.0](https://www.sogni.ai/models/kandinsky-imagesr2) in Create to upscale any image and recover crisp texture and fine detail without the plastic smoothing of standard resizers. [Read the launch post](https://blog.sogni.ai/blogs/kandinsky-imagesr2-moss-upscale-2x/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.76.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-04T07:56:46.633Z",
+      "updatedAt": "2026-12-04T10:15:43.380Z"
+    },
+    {
+      "id": "2026-12-03-create-direct-520-voices-with-acting-notes-and-82-inline-cues",
+      "url": "https://www.sogni.ai/changelog/2026-12-03-create-direct-520-voices-with-acting-notes-and-82-inline-cues",
+      "title": "Direct 520 voices with acting notes and 82 inline cues",
+      "summary": "Open Speech and choose Seed TTS 3.0 to steer emotion, pacing, laughter, whispers, and pauses in plain English, with word-level captions and live streaming playback. Read the launch post.",
+      "bodyMarkdown": "Open Speech and choose [Seed TTS 3.0](https://www.sogni.ai/models/seed-tts-3-0) to steer emotion, pacing, laughter, whispers, and pauses in plain English, with word-level captions and live streaming playback. [Read the launch post](https://blog.sogni.ai/blogs/seed-tts-3-voice-direction/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.76.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-04T07:56:46.633Z",
+      "updatedAt": "2026-12-04T10:15:43.380Z"
+    },
+    {
+      "id": "2026-12-03-create-create-posters-logos-ui-mockups-and-native-transparent-pngs",
+      "url": "https://www.sogni.ai/changelog/2026-12-03-create-create-posters-logos-ui-mockups-and-native-transparent-pngs",
+      "title": "Create posters, logos, UI mockups, and native transparent PNGs",
+      "summary": "Use Ming Image 0.2 Design for clean graphic layouts, crisp typography, and cutout stickers or icons with real alpha transparency straight from a text prompt. Read the launch post.",
+      "bodyMarkdown": "Use [Ming Image 0.2 Design](https://www.sogni.ai/models/ming-image-0-2-design) for clean graphic layouts, crisp typography, and cutout stickers or icons with real alpha transparency straight from a text prompt. [Read the launch post](https://blog.sogni.ai/blogs/ming-image-0-2-design/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.76.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-04T07:56:46.633Z",
+      "updatedAt": "2026-12-04T10:15:43.380Z"
+    },
+    {
+      "id": "2026-12-01-create-special-rate-for-seedance-2-0-mini-uncensored",
+      "url": "https://www.sogni.ai/changelog/2026-12-01-create-special-rate-for-seedance-2-0-mini-uncensored",
+      "title": "Special rate: the Seedance 2.0 Mini Uncensored base rate is now 57% lower",
+      "summary": "Unlimited plan discounts apply on top.",
+      "bodyMarkdown": "Unlimited plan discounts apply on top.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.74.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-02T04:09:10.471Z",
+      "updatedAt": "2026-12-02T09:50:26.676Z"
+    },
+    {
+      "id": "2026-12-01-create-special-rate-for-seedance-2-0-mini",
+      "url": "https://www.sogni.ai/changelog/2026-12-01-create-special-rate-for-seedance-2-0-mini",
+      "title": "Special rate: the Seedance 2.0 Mini base rate is now 38% lower",
+      "summary": "Unlimited plan discounts apply on top.",
+      "bodyMarkdown": "Unlimited plan discounts apply on top.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.74.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-02T04:09:10.471Z",
+      "updatedAt": "2026-12-02T09:50:26.676Z"
+    },
+    {
+      "id": "2026-12-01-create-set-your-own-strength-range-for-a-lora-you-imported",
+      "url": "https://www.sogni.ai/changelog/2026-12-01-create-set-your-own-strength-range-for-a-lora-you-imported",
+      "title": "Set your own strength range for a LoRA you imported",
+      "summary": "Some LoRAs are made to be used at strengths far above 2. In LoRAs, under a LoRA you imported, choose Change slider range and set its lowest and highest strength, anywhere from -100 to 100. Use suggested puts back the range from the LoRA's own examples.",
+      "bodyMarkdown": "Some LoRAs are made to be used at strengths far above 2. In **LoRAs**, under a LoRA you imported, choose **Change slider range** and set its lowest and highest strength, anywhere from -100 to 100. **Use suggested** puts back the range from the LoRA's own examples.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.74.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-01T17:02:18.687Z",
+      "updatedAt": "2026-12-01T17:02:18.687Z"
+    },
+    {
+      "id": "2026-11-30-create-find-seedance-2-5-flash-on-home-and-in-the-video-model-picker",
+      "url": "https://www.sogni.ai/changelog/2026-11-30-create-find-seedance-2-5-flash-on-home-and-in-the-video-model-picker",
+      "title": "Find Seedance 2.5 Flash on Home and in the video model picker",
+      "summary": "Make 4–30 second clips at 480p or 720p with native audio, with the Sensitive Content Filter on or off.",
+      "bodyMarkdown": "Make 4–30 second clips at 480p or 720p with native audio, with the Sensitive Content Filter on or off.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.73.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-01T08:22:09.307Z",
+      "updatedAt": "2026-12-01T08:22:09.307Z"
+    },
+    {
+      "id": "2026-11-28-create-sign-in-on-a-new-device",
+      "url": "https://www.sogni.ai/changelog/2026-11-28-create-sign-in-on-a-new-device",
+      "title": "Sign in on a new device",
+      "summary": "Get a one-time sign-in code from a device where you're already signed in, then add a passkey for next time. In Manage account, you can see where you're signed in, sign out other devices, or lock your account.",
+      "bodyMarkdown": "Get a one-time sign-in code from a device where you're already signed in, then add a passkey for next time. In [Manage account](https://app.sogni.ai/account), you can see where you're signed in, sign out other devices, or lock your account.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.72.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-28T23:28:22.553Z",
+      "updatedAt": "2026-11-28T23:28:22.553Z"
+    },
+    {
+      "id": "2026-11-28-create-use-seedream-with-the-sensitive-content-filter-on",
+      "url": "https://www.sogni.ai/changelog/2026-11-28-create-use-seedream-with-the-sensitive-content-filter-on",
+      "title": "Use Seedream with the Sensitive Content Filter on",
+      "summary": "Choose Seedream in the image model picker. It opens on 5.5, which can make a 4K image at 3840 × 2160. You can also choose 5.0 Pro. Both let you point to the part of a photo you want to edit or split an image into layers to rearrange. Check the Premium Spark price before you render.",
+      "bodyMarkdown": "Choose **Seedream** in the image model picker. It opens on 5.5, which can make a 4K image at 3840 × 2160. You can also choose 5.0 Pro. Both let you point to the part of a photo you want to edit or split an image into layers to rearrange. Check the Premium Spark price before you render.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.71.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-28T19:38:35.293Z",
+      "updatedAt": "2026-11-28T19:38:35.293Z"
+    },
+    {
+      "id": "2026-11-28-create-create-4k-images-with-seedream-5-5-uncensored",
+      "url": "https://www.sogni.ai/changelog/2026-11-28-create-create-4k-images-with-seedream-5-5-uncensored",
+      "title": "Create 4K images with Seedream 5.5 Uncensored",
+      "summary": "Choose 4K under Image Size for a widescreen image, a portrait or a square.",
+      "bodyMarkdown": "Choose **4K** under **Image Size** for a widescreen image, a portrait or a square.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.71.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-28T19:38:35.293Z",
+      "updatedAt": "2026-11-28T19:38:35.293Z"
+    },
+    {
+      "id": "2026-11-26-create-newer-versions-of-four-krea-2-loras",
+      "url": "https://www.sogni.ai/changelog/2026-11-26-create-newer-versions-of-four-krea-2-loras",
+      "title": "Newer versions of four Krea 2 LoRAs",
+      "summary": "Browse LoRAs now offers Mystic X v4, Chest Size v2, Skin Tone v2 and Purple Grainy v2, with new sample images. Chest Size v2 keeps the face the same as the size changes, and Skin Tone v2 runs from -10 to +10. Projects that use the earlier versions keep working as before.",
+      "bodyMarkdown": "**Browse LoRAs** now offers Mystic X v4, Chest Size v2, Skin Tone v2 and Purple Grainy v2, with new sample images. Chest Size v2 keeps the face the same as the size changes, and Skin Tone v2 runs from -10 to +10. Projects that use the earlier versions keep working as before.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.70.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-27T08:09:54.034Z",
+      "updatedAt": "2026-11-27T08:09:54.034Z"
+    },
+    {
+      "id": "2026-11-26-create-moss-detail-tweaker-v2-for-moss-image",
+      "url": "https://www.sogni.ai/changelog/2026-11-26-create-moss-detail-tweaker-v2-for-moss-image",
+      "title": "Moss detail tweaker v2 for MOSS Image",
+      "summary": "It keeps your composition better than the first version while it adds or removes detail. Find it in Browse LoRAs.",
+      "bodyMarkdown": "It keeps your composition better than the first version while it adds or removes detail. Find it in **Browse LoRAs**.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.70.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-27T08:09:54.034Z",
+      "updatedAt": "2026-11-27T08:09:54.034Z"
+    },
+    {
+      "id": "2026-11-26-create-natural-face-speech-v2-for-minimax-h3",
+      "url": "https://www.sogni.ai/changelog/2026-11-26-create-natural-face-speech-v2-for-minimax-h3",
+      "title": "Natural Face & Speech v2 for MiniMax H3",
+      "summary": "Find it in the Video LoRA Manager. It adds male and female voices and moves the face more through each line than the first version.",
+      "bodyMarkdown": "Find it in the Video LoRA Manager. It adds male and female voices and moves the face more through each line than the first version.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.70.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-27T08:07:36.800Z",
+      "updatedAt": "2026-11-27T08:07:36.800Z"
+    },
+    {
+      "id": "2026-11-25-create-seedance-2-5-flash-uncensored",
+      "url": "https://www.sogni.ai/changelog/2026-11-25-create-seedance-2-5-flash-uncensored",
+      "title": "Seedance 2.5 Flash Uncensored",
+      "summary": "4–30 second clips at 480p or 720p with optional audio, about a third cheaper than Seedance 2.5 Uncensored at the same settings.",
+      "bodyMarkdown": "4–30 second clips at 480p or 720p with optional audio, about a third cheaper than [Seedance 2.5 Uncensored](https://www.sogni.ai/models/seedance-2-5#uncensored) at the same settings.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.69.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-25T23:33:55.502Z",
+      "updatedAt": "2026-11-25T23:33:55.502Z"
+    },
+    {
+      "id": "2026-11-25-create-seedance-2-5-flash-generates-4-30-seconds-of-video-at-480p-or-720p-with-native-2",
+      "url": "https://www.sogni.ai/changelog/2026-11-25-create-seedance-2-5-flash-generates-4-30-seconds-of-video-at-480p-or-720p-with-native-2",
+      "title": "Seedance 2.5 Flash generates 4–30 seconds of video at 480p or 720p with native audio",
+      "summary": "Choose 2.5 Flash in the Seedance video editor to start with a prompt, animate a still, or edit and extend a clip. The editor shows the Premium Spark price before you render.",
+      "bodyMarkdown": "**[Seedance 2.5 Flash](https://www.sogni.ai/models/seedance-2-5#flash)** generates 4–30 seconds of video at 480p or 720p with native audio. Choose **2.5 Flash** in the Seedance video editor to start with a prompt, animate a still, or edit and extend a clip. The editor shows the Premium Spark price before you render.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.69.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "updatedAt": "2026-11-25T12:00:00.000Z"
+    },
+    {
+      "id": "2026-11-20-create-continue-a-finished-seedance-clip",
+      "url": "https://www.sogni.ai/changelog/2026-11-20-create-continue-a-finished-seedance-clip",
+      "title": "Continue a finished Seedance clip",
+      "summary": "In the clip’s menu, choose Continue this video → Seamless. Seedance 2.5 opens with the ending attached. Describe what happens next and review the Premium Spark price before rendering.",
+      "bodyMarkdown": "In the clip’s menu, choose **Continue this video → Seamless**. [Seedance 2.5](https://www.sogni.ai/models/seedance-2-5) opens with the ending attached. Describe what happens next and review the Premium Spark price before rendering.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.68.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-21T02:48:55.979Z",
+      "updatedAt": "2026-11-21T02:48:55.979Z"
+    },
+    {
+      "id": "2026-11-17-create-create-4k-videos-with-seedance-2-5",
+      "url": "https://www.sogni.ai/changelog/2026-11-17-create-create-4k-videos-with-seedance-2-5",
+      "title": "Create 4K videos with Seedance 2.5",
+      "summary": "Choose 4K for a new video, an edit or an extension. You can also choose Render final on a 480p draft, then pick 1080p or 4K and review its price before rendering. The final dialog starts at 1080p. See the Seedance guide.",
+      "bodyMarkdown": "Choose 4K for a new video, an edit or an extension. You can also choose **Render final** on a 480p draft, then pick 1080p or 4K and review its price before rendering. The final dialog starts at 1080p. See the [Seedance guide](https://docs.sogni.ai/models/seedance-2-5/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.67.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-17T10:44:59.700Z",
+      "updatedAt": "2026-11-17T10:44:59.700Z"
+    },
+    {
+      "id": "2026-11-16-create-2k-for-minimax-h3-prism",
+      "url": "https://www.sogni.ai/changelog/2026-11-16-create-2k-for-minimax-h3-prism",
+      "title": "2K for MiniMax H3 Prism",
+      "summary": "Prism's Video Size choice now includes 2-stage 768p, 1080p and 2K (2688 × 1536). Turn off the Sensitive Content Filter, choose Prism in Reference to Video, then pick the size. 2K costs 26 Spark per second of video, the same as Balanced, and is included in Unlimited and Unlimited Pro plans, subject to fair use.",
+      "bodyMarkdown": "Prism's Video Size choice now includes 2-stage 768p, 1080p and 2K (2688 × 1536). Turn off the Sensitive Content Filter, choose **Prism** in Reference to Video, then pick the size. 2K costs 26 Spark per second of video, the same as Balanced, and is included in Unlimited and Unlimited Pro plans, subject to fair use.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.66.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-17T04:06:47.876Z",
+      "updatedAt": "2026-11-17T06:51:51.886Z"
+    },
+    {
+      "id": "2026-11-15-create-platform-changelog-and-email-alerts",
+      "url": "https://www.sogni.ai/changelog/2026-11-15-create-platform-changelog-and-email-alerts",
+      "title": "Platform changelog and email alerts",
+      "summary": "Follow updates across Sogni's apps, API and worker software in the platform changelog. Choose which updates you'd like and opt in to email alerts on that page, or under Changelog emails in Account settings.",
+      "bodyMarkdown": "Follow updates across Sogni's apps, API and worker software in the [platform changelog](https://www.sogni.ai/changelog). Choose which updates you'd like and opt in to email alerts on that page, or under **Changelog emails** in [Account settings](https://app.sogni.ai/account).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.65.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-16T00:03:36.653Z",
+      "updatedAt": "2026-11-16T00:03:36.653Z"
+    },
+    {
+      "id": "2026-11-15-create-optional-two-factor-authentication",
+      "url": "https://www.sogni.ai/changelog/2026-11-15-create-optional-two-factor-authentication",
+      "title": "Optional two-factor authentication",
+      "summary": "Add a passkey to confirm browser sign-ins with your fingerprint or face, or use an authenticator app. Set it up in Account settings under Two-factor authentication. If you use the Mac, iPhone or iPad apps or Mac Worker Mode, leave 2FA off for now.",
+      "bodyMarkdown": "Add a passkey to confirm browser sign-ins with your fingerprint or face, or use an authenticator app. Set it up in [Account settings](https://app.sogni.ai/account) under **Two-factor authentication**. If you use the Mac, iPhone or iPad apps or Mac Worker Mode, leave 2FA off for now.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.65.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-16T00:03:36.653Z",
+      "updatedAt": "2026-11-16T00:03:36.653Z"
+    },
+    {
+      "id": "2026-11-14-create-track-objects-with-sam-3-1-video-mask",
+      "url": "https://www.sogni.ai/changelog/2026-11-14-create-track-objects-with-sam-3-1-video-mask",
+      "title": "Track objects with SAM 3.1 Video Mask",
+      "summary": "Open the new workflow on the Video page, choose a clip and select an object by name, points, a box or a drawn region. Track several objects together, or mark the same object on several frames to correct its path. Download a black-and-white mask, made by SAM 3.1 Video, with your video's original size and timing.",
+      "bodyMarkdown": "Open the new workflow on the Video page, choose a clip and select an object by name, points, a box or a drawn region. Track several objects together, or mark the same object on several frames to correct its path. Download a black-and-white mask, made by [SAM 3.1 Video](https://www.sogni.ai/models/sam-3-video), with your video's original size and timing.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.64.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-15T06:50:09.297Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-14-create-arrange-and-combine-your-image-layers",
+      "url": "https://www.sogni.ai/changelog/2026-11-14-create-arrange-and-combine-your-image-layers",
+      "title": "Arrange and combine your image layers",
+      "summary": "Open a split result's layers and choose Arrange & combine to move and resize the parts, adjust their opacity, hide layers or change which sits in front. Download the combined image as a PNG, or use it as a reference for another edit. You can use an individual layer as a reference too. See how splitting into layers works in the Seedream 5.5 Uncensored article.",
+      "bodyMarkdown": "Open a split result's layers and choose **Arrange & combine** to move and resize the parts, adjust their opacity, hide layers or change which sits in front. Download the combined image as a PNG, or use it as a reference for another edit. You can use an individual layer as a reference too. See how splitting into layers works in the [Seedream 5.5 Uncensored article](https://blog.sogni.ai/blogs/seedream-5-5-uncensored/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.63.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-15T05:37:03.387Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-14-create-upscale-your-videos-to-4k-with-relayvsr",
+      "url": "https://www.sogni.ai/changelog/2026-11-14-create-upscale-your-videos-to-4k-with-relayvsr",
+      "title": "Upscale your videos to 4K with RelayVSR",
+      "summary": "In Upscale Video (Enhance), choose RelayVSR to enlarge a finished video to 1080p, 1440p/2K or 4K, keeping its motion, timing and original sound. A finished 1080p video can go straight to 4K. Upload a video, or choose Upscale video… from any video's menu.",
+      "bodyMarkdown": "In **Upscale Video (Enhance)**, choose **RelayVSR** to enlarge a finished video to 1080p, 1440p/2K or 4K, keeping its motion, timing and original sound. A finished 1080p video can go straight to 4K. Upload a video, or choose **Upscale video…** from any video's menu.\n\n[RelayVSR](https://www.sogni.ai/models/relayvsr) is faster than FlashVSR v1.1 and gives a higher-quality enhancement: it adds fine texture to skin, hair and fabric and keeps patterns as they were, where FlashVSR can smooth skin and redraw fine patterns. FlashVSR v1.1 is still in the same menu. Compare the two in the [RelayVSR article](https://blog.sogni.ai/blogs/relayvsr/), and see which sizes your video can reach in the [RelayVSR guide](https://docs.sogni.ai/models/relayvsr/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.62.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/relayvsr/"
+        },
+        {
+          "label": "Docs",
+          "url": "https://docs.sogni.ai/models/relayvsr/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-15T04:44:06.491Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-14-create-minimax-h3-prism-for-reference-to-video",
+      "url": "https://www.sogni.ai/changelog/2026-11-14-create-minimax-h3-prism-for-reference-to-video",
+      "title": "MiniMax H3 Prism for Reference to Video",
+      "summary": "A new optional model for mature themes. Turn off the Sensitive Content Filter, then choose Prism next to the speed options.",
+      "bodyMarkdown": "A new optional model for mature themes. Turn off the Sensitive Content Filter, then choose **Prism** next to the speed options.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.62.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-15T04:44:06.491Z",
+      "updatedAt": "2026-11-15T04:44:06.491Z"
+    },
+    {
+      "id": "2026-11-13-create-meet-seedream-5-5-uncensored",
+      "url": "https://www.sogni.ai/changelog/2026-11-13-create-meet-seedream-5-5-uncensored",
+      "title": "Meet Seedream 5.5 Uncensored",
+      "summary": "ByteDance's newest Seedream is now the version you get when you choose Seedream Uncensored in the image model picker. It renders natural skin texture and accurate small text, including several scripts. Describe an image, or combine and edit up to 10 photos, at sizes up to about 4.6 megapixels. Point or box edit works with it too, to change the part you mark.",
+      "bodyMarkdown": "ByteDance's newest Seedream is now the version you get when you choose Seedream Uncensored in the image model picker. It renders natural skin texture and accurate small text, including several scripts. Describe an image, or combine and edit up to 10 photos, at sizes up to about 4.6 megapixels. **Point or box edit** works with it too, to change the part you mark.\n\nTurn on **Transparent Background** for a cut-out with no background, saved as a PNG or WebP.\n\nAdd one photo and turn on **Split into layers** to get a base image plus each part as its own transparent PNG layer. Seedream 5.5 returns up to 99 layers. With **Recognize text** on, when Seedream recognizes a plain text layer, its words are ready to copy. [Seedream 5.0 Pro](https://www.sogni.ai/models/seedream-5-0-pro-uncensored), still there as the other version, can split images into up to 16 layers.\n\nTurn off the Sensitive Content Filter to find it. It uses the same one-time likeness agreement as Seedance and Seedream 5.0 Pro, so if you've accepted it there, you're all set. Each image uses Premium Spark, and you see the price before you create. Read more in the [Seedream 5.5 Uncensored article](https://blog.sogni.ai/blogs/seedream-5-5-uncensored/) and on its [model page](https://www.sogni.ai/models/seedream-5-5-uncensored).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.61.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-13T19:43:13.742Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-12-create-keep-creating-when-you-ve-used-your-fast-allowance",
+      "url": "https://www.sogni.ai/changelog/2026-11-12-create-keep-creating-when-you-ve-used-your-fast-allowance",
+      "title": "Keep creating when you've used your Fast allowance",
+      "summary": "Sogni Unlimited members now see when Fast is back, with ways to keep going: Premium Spark, free on Relaxed, or Unlimited Pro.",
+      "bodyMarkdown": "Sogni Unlimited members now see when Fast is back, with ways to keep going: Premium Spark, free on Relaxed, or Unlimited Pro.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.60.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-13T02:08:51.475Z",
+      "updatedAt": "2026-11-13T02:08:51.475Z"
+    },
+    {
+      "id": "2026-11-10-create-point-to-what-you-want-to-change-in-seedream",
+      "url": "https://www.sogni.ai/changelog/2026-11-10-create-point-to-what-you-want-to-change-in-seedream",
+      "title": "Point to what you want to change in Seedream",
+      "summary": "Add one context image with Seedream 5.0 Pro Uncensored, turn on Point or box edit, then click a point or draw a box and describe the change. You can also add, move or remove objects, and undo selections as you work. How point and box edits work.",
+      "bodyMarkdown": "Add one context image with [Seedream 5.0 Pro Uncensored](https://www.sogni.ai/models/seedream-5-0-pro-uncensored), turn on **Point or box edit**, then click a point or draw a box and describe the change. You can also add, move or remove objects, and undo selections as you work. [How point and box edits work](https://docs.sogni.ai/models/seedream-5-0-pro-uncensored/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.59.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-10T12:00:00.000Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-08-create-animate-your-reference-images-as-gifs",
+      "url": "https://www.sogni.ai/changelog/2026-11-08-create-animate-your-reference-images-as-gifs",
+      "title": "Animate your reference images as GIFs",
+      "summary": "Add a character, photo or artwork under Context, select Animated GIF with GPT Image 2.6 Sunburst or Flare, and describe the motion you want. Examples are in the GPT Image 2.6 article.",
+      "bodyMarkdown": "Add a character, photo or artwork under **Context**, select **Animated GIF** with [GPT Image 2.6](https://www.sogni.ai/models/gpt-image-2-6) Sunburst or Flare, and describe the motion you want. Examples are in the [GPT Image 2.6 article](https://blog.sogni.ai/blogs/gpt-image-2-6/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.57.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/gpt-image-2-6/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-08T11:59:59.000Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-08-create-keep-a-selection-moving-through-your-video",
+      "url": "https://www.sogni.ai/changelog/2026-11-08-create-keep-a-selection-moving-through-your-video",
+      "title": "Keep a selection moving through your video",
+      "summary": "SAM 3.1 Video lets SDK and Creative Agent CLI users choose an object on any frame and track it across a clip. The result is a lossless mask video with the original dimensions and timing, ready for compositing or selective effects. Examples and source limits.",
+      "bodyMarkdown": "[SAM 3.1 Video](https://www.sogni.ai/models/sam-3-video) lets SDK and Creative Agent CLI users choose an object on any frame and track it across a clip. The result is a lossless mask video with the original dimensions and timing, ready for compositing or selective effects. [Examples and source limits](https://docs.sogni.ai/models/sam3-video/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.57.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-08T11:59:58.000Z",
+      "updatedAt": "2026-11-08T11:59:58.000Z"
+    },
+    {
+      "id": "2026-11-07-create-paint-your-edits-in-gpt-image",
+      "url": "https://www.sogni.ai/changelog/2026-11-07-create-paint-your-edits-in-gpt-image",
+      "title": "Paint your edits in GPT Image",
+      "summary": "Choose exactly what changes by painting over your photo, with no mask file needed. Use a brush, eraser, box or lasso, then zoom in for fine detail.",
+      "bodyMarkdown": "Choose exactly what changes by painting over your photo, with no mask file needed. Use a brush, eraser, box or lasso, then zoom in for fine detail.\n\n[Annotations](https://docs.sogni.ai/models/gpt-image-2-6/#annotation-guided-edits) can now include arrows, lines, text labels and colors, and you can move or restyle any mark.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.56.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-07T11:59:57.000Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-04-create-introducing-gpt-image-2-6",
+      "url": "https://www.sogni.ai/changelog/2026-11-04-create-introducing-gpt-image-2-6",
+      "title": "Introducing GPT Image 2.6",
+      "summary": "Create and edit images with the newly released GPT Image 2.6 Sunburst and Flare models. Draw boxes, circles or freehand annotations on your photo to show what you want to change, or upload a transparent annotation PNG.",
+      "bodyMarkdown": "Create and edit images with the newly released [GPT Image 2.6](https://www.sogni.ai/models/gpt-image-2-6) **Sunburst** and **Flare** models. Draw boxes, circles or freehand annotations on your photo to show what you want to change, or upload a transparent annotation PNG.\n\nCreate animated GIFs by selecting **Animated GIF** and describing the motion you want. Adjust the frame count and timing, then download or share your animation as a `.gif` file. Read more in the [GPT Image 2.6 article](https://blog.sogni.ai/blogs/gpt-image-2-6/) and [guide](https://docs.sogni.ai/models/gpt-image-2-6/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.55.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/gpt-image-2-6/"
+        },
+        {
+          "label": "Docs",
+          "url": "https://docs.sogni.ai/models/gpt-image-2-6/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-04T11:59:56.000Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-04-create-an-optional-head-start-on-fast",
+      "url": "https://www.sogni.ai/changelog/2026-11-04-create-an-optional-head-start-on-fast",
+      "title": "An optional head start on Fast",
+      "summary": "Standard Fast remains the everyday choice. When you’re in a rush, paid Unlimited and Unlimited Pro members can turn on Priority mode in the Fast Network menu to move new covered generations ahead of standard Unlimited work, behind Premium Spark.",
+      "bodyMarkdown": "Standard Fast remains the everyday choice. When you’re in a rush, paid Unlimited and Unlimited Pro members can turn on **Priority mode** in the **Fast Network** menu to move new covered generations ahead of standard Unlimited work, behind Premium Spark.\n\nPriority Fast queue placement spends daily and monthly fair-use limits at **1.5× rates**. It applies only to Sogni’s Fast Network, excluding third-party vendor models. It is useful when you have capacity to spare, especially during busier **6 AM–4 PM Pacific** hours.\n\nThe scheduler favors the fastest available compatible GPUs; Priority changes queue placement rather than the speed of the GPU itself. [How Priority works](https://docs.sogni.ai/pricing/unlimited-plan-details/#priority-mode).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.54.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-04T11:59:55.000Z",
+      "updatedAt": "2026-11-04T11:59:55.000Z"
+    },
+    {
+      "id": "2026-11-03-create-perfect-your-seedance-2-5-shot-in-480p-drafts-then-get-your-best-take-in-1080p",
+      "url": "https://www.sogni.ai/changelog/2026-11-03-create-perfect-your-seedance-2-5-shot-in-480p-drafts-then-get-your-best-take-in-1080p",
+      "title": "Perfect your Seedance 2.5 shot in 480p drafts, then get your best take in 1080p",
+      "summary": "Turn on Draft to try a shot as many times as you need at 480p, where each take costs about 5.5× less than a 1080p render.",
+      "bodyMarkdown": "Turn on **Draft** to try a shot as many times as you need at 480p, where each take costs about 5.5× less than a 1080p render.\n\nWhen one is right, choose **Render 1080p** on that draft before its timer runs out, about 3 hours after you start it, and you get the same video in full 1080p quality. You pay the 1080p price only for the take you keep. [How drafts work](https://docs.sogni.ai/models/seedance-2-5/#draft-480p-first-then-the-same-video-at-1080p).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.53.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-03T11:59:54.000Z",
+      "updatedAt": "2026-11-15T22:32:40.886Z"
+    },
+    {
+      "id": "2026-11-02-create-seamless-continuations-keep-your-people-and-your-place",
+      "url": "https://www.sogni.ai/changelog/2026-11-02-create-seamless-continuations-keep-your-people-and-your-place",
+      "title": "Seamless continuations keep your people and your place",
+      "summary": "When the AI Screenwriter writes a Seamless continuation in MiniMax H3, it now looks at the last frame of your video, so it describes who and what is really on screen. Before, it wrote without seeing the video, and the clothes, the people or the whole scene could change within seconds of the join.",
+      "bodyMarkdown": "When the AI Screenwriter writes a Seamless continuation in [MiniMax H3](https://www.sogni.ai/models/minimax-h3), it now looks at the last frame of your video, so it describes who and what is really on screen. Before, it wrote without seeing the video, and the clothes, the people or the whole scene could change within seconds of the join.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.50.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-02T11:59:53.000Z",
+      "updatedAt": "2026-11-02T11:59:53.000Z"
+    },
+    {
+      "id": "2026-11-01-create-sogni-recast-beta-star-in-a-famous-move",
+      "url": "https://www.sogni.ai/changelog/2026-11-01-create-sogni-recast-beta-star-in-a-famous-move",
+      "title": "Sogni Recast (Beta): star in a famous move",
+      "summary": "Pick a dance or performance from the Sogni Recast library, or upload your own clip, then add your photo or one of your Personas. Recast plays it back with you in it, with the same moves and the same camera. Open it from More from Sogni on the home page.",
+      "bodyMarkdown": "Pick a dance or performance from the [Sogni Recast](https://recast.sogni.ai) library, or upload your own clip, then add your photo or one of your Personas. Recast plays it back with you in it, with the same moves and the same camera. Open it from **More from Sogni** on the home page.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.50.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-11-01T11:59:52.000Z",
+      "updatedAt": "2026-11-01T11:59:52.000Z"
+    },
+    {
+      "id": "2026-10-29-create-enterprise-grade-api-key-management",
+      "url": "https://www.sogni.ai/changelog/2026-10-29-create-enterprise-grade-api-key-management",
+      "title": "Enterprise grade API Key management",
+      "summary": "Create up to 99 API keys per account, including your Original key, on the API Keys page of your dashboard. Use a separate key for each app, script or GPU worker.",
+      "bodyMarkdown": "Create up to 99 API keys per account, including your Original key, on the API Keys page of your dashboard. Use a separate key for each app, script or GPU worker.\n\nEach key can have daily, monthly and lifetime spending limits in Spark or SOGNI, allowed models, allowed IP addresses and an expiry date. Rotate, pause or revoke a key without affecting the others, and see its usage by day and model.\n\nA new key is shown once, when you create it. Your existing key keeps working as your Original key. Details: [https://docs.sogni.ai/api-reference/api-keys/](https://docs.sogni.ai/api-reference/api-keys/)",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.49.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-29T11:59:51.000Z",
+      "updatedAt": "2026-10-29T11:59:51.000Z"
+    },
+    {
+      "id": "2026-10-29-create-your-personas-bring-their-saved-voices-into-videos",
+      "url": "https://www.sogni.ai/changelog/2026-10-29-create-your-personas-bring-their-saved-voices-into-videos",
+      "title": "Your Personas bring their saved voices into videos",
+      "summary": "Adding a Persona in MiniMax H3, Seedance or Wan 3 Reference to Video now includes its saved voice sample along with its photos. If the voice cannot be added, the picker explains what needs attention.",
+      "bodyMarkdown": "Adding a Persona in [MiniMax H3](https://www.sogni.ai/models/minimax-h3), Seedance or [Wan 3](https://www.sogni.ai/models/wan-3) Reference to Video now includes its saved voice sample along with its photos. If the voice cannot be added, the picker explains what needs attention.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.48.3",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-29T11:59:50.000Z",
+      "updatedAt": "2026-10-29T11:59:50.000Z"
+    },
+    {
+      "id": "2026-10-28-create-awarded-spark-now-works-on-premium-third-party-models",
+      "url": "https://www.sogni.ai/changelog/2026-10-28-create-awarded-spark-now-works-on-premium-third-party-models",
+      "title": "Awarded Spark now works on premium third-party models",
+      "summary": "Spark you win in contests or claim from worker earnings and airdrops can now pay for Wan 3 Uncensored, Seedance 2.5, GPT Image and the other third-party models, just like Spark you buy. Only Free Spark, such as Monthly Boost and sign-up or promo rewards, can't be used on them.",
+      "bodyMarkdown": "Spark you win in contests or claim from worker earnings and airdrops can now pay for [Wan 3 Uncensored](https://www.sogni.ai/models/wan-3-uncensored), [Seedance 2.5](https://www.sogni.ai/models/seedance-2-5), GPT Image and the other third-party models, just like Spark you buy. Only Free Spark, such as Monthly Boost and sign-up or promo rewards, can't be used on them.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.48.2",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-28T11:59:49.000Z",
+      "updatedAt": "2026-10-28T11:59:49.000Z"
+    },
+    {
+      "id": "2026-10-25-create-the-ai-screenwriter-knows-your-personas",
+      "url": "https://www.sogni.ai/changelog/2026-10-25-create-the-ai-screenwriter-knows-your-personas",
+      "title": "The AI Screenwriter knows your Personas",
+      "summary": "When you add a persona in MiniMax H3, Seedance or Wan 3 Reference to Video, the AI Screenwriter writes with the details you saved for it, and its photos show the persona's name. The Personas page now also tells you which saved photo won't load and how to fix it.",
+      "bodyMarkdown": "When you add a persona in [MiniMax H3](https://www.sogni.ai/models/minimax-h3), Seedance or [Wan 3](https://www.sogni.ai/models/wan-3) Reference to Video, the AI Screenwriter writes with the details you saved for it, and its photos show the persona's name. The Personas page now also tells you which saved photo won't load and how to fix it.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.48.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-25T11:59:48.000Z",
+      "updatedAt": "2026-10-25T11:59:48.000Z"
+    },
+    {
+      "id": "2026-10-23-create-six-new-moss-image-loras",
+      "url": "https://www.sogni.ai/changelog/2026-10-23-create-six-new-moss-image-loras",
+      "title": "Six new MOSS Image LoRAs",
+      "summary": "Try Mystic X, 2000s Analog Core, Retro Vintage Photo, Fever Dream Mood, Kodachrome Photo or MAX ULTRA hires in Browse LoRAs. All six work with MOSS Image and MOSS 8-Step, with sample images to compare their strengths.",
+      "bodyMarkdown": "Try Mystic X, 2000s Analog Core, Retro Vintage Photo, Fever Dream Mood, Kodachrome Photo or MAX ULTRA hires in **Browse LoRAs**. All six work with MOSS Image and MOSS 8-Step, with sample images to compare their strengths.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.48.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/moss-image-loras/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-23T11:59:47.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-10-23-create-six-more-looks-for-krea-2",
+      "url": "https://www.sogni.ai/changelog/2026-10-23-create-six-more-looks-for-krea-2",
+      "title": "Six more looks for Krea 2",
+      "summary": "Retro Vintage Photo, Fever Dream Mood, Kodachrome Photo, Lenovo UltraReal, GrainScape UltraReal and Canon UltraReal are now in Browse LoRAs, with new sample galleries to preview each look.",
+      "bodyMarkdown": "Retro Vintage Photo, Fever Dream Mood, Kodachrome Photo, Lenovo UltraReal, GrainScape UltraReal and Canon UltraReal are now in **Browse LoRAs**, with new sample galleries to preview each look.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.48.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-23T11:59:46.000Z",
+      "updatedAt": "2026-10-23T11:59:46.000Z"
+    },
+    {
+      "id": "2026-10-22-create-personas-reusable-characters-with-a-look-and-a-voice",
+      "url": "https://www.sogni.ai/changelog/2026-10-22-create-personas-reusable-characters-with-a-look-and-a-voice",
+      "title": "Personas: reusable characters with a look and a voice",
+      "summary": "Open Personas in the menu to save yourself or a character with photos, a character sheet and a voice recording. The same Personas appear in Sogni Chat, which can put them straight into MiniMax H3, Seedance and Wan 3 videos.",
+      "bodyMarkdown": "Open **Personas** in the menu to save yourself or a character with photos, a character sheet and a voice recording. The same Personas appear in [Sogni Chat](https://chat.sogni.ai), which can put them straight into [MiniMax H3](https://www.sogni.ai/models/minimax-h3), Seedance and [Wan 3](https://www.sogni.ai/models/wan-3) videos.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.47.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-22T11:59:45.000Z",
+      "updatedAt": "2026-10-22T11:59:45.000Z"
+    },
+    {
+      "id": "2026-10-22-create-character-sheets-in-one-click",
+      "url": "https://www.sogni.ai/changelog/2026-10-22-create-character-sheets-in-one-click",
+      "title": "Character sheets in one click",
+      "summary": "Create a persona's character sheet in one step: front, three-quarter, side and back views plus a few expressions in a single image, from a photo or a description. FLUX 3 Image Klein makes it by default. You see the price first and keep the sheet only if you like it.",
+      "bodyMarkdown": "Create a persona's character sheet in one step: front, three-quarter, side and back views plus a few expressions in a single image, from a photo or a description. [FLUX 3 Image Klein](https://www.sogni.ai/models/flux-3-image-klein) makes it by default. You see the price first and keep the sheet only if you like it.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.47.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-22T11:59:44.000Z",
+      "updatedAt": "2026-10-22T11:59:44.000Z"
+    },
+    {
+      "id": "2026-10-22-create-record-a-voice-by-reading-aloud",
+      "url": "https://www.sogni.ai/changelog/2026-10-22-create-record-a-voice-by-reading-aloud",
+      "title": "Record a voice by reading aloud",
+      "summary": "Read a short passage to record a persona's voice. The words you read are saved with the recording, so voice clones sound closer to you.",
+      "bodyMarkdown": "Read a short passage to record a persona's voice. The words you read are saved with the recording, so voice clones sound closer to you.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.47.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-22T11:59:43.000Z",
+      "updatedAt": "2026-10-22T11:59:43.000Z"
+    },
+    {
+      "id": "2026-10-22-create-fasth3-now-makes-reference-videos-in-minimax-h3",
+      "url": "https://www.sogni.ai/changelog/2026-10-22-create-fasth3-now-makes-reference-videos-in-minimax-h3",
+      "title": "FastH3 now makes reference videos in MiniMax H3",
+      "summary": "Choose FastH3 in Reference to Video to create videos from your photos, video clips and audio with FastH3 Omni. Use catalog or personal LoRAs, and choose one-stage output or two-stage sizes through 2K. Reference to Video also supports the Mystic X LoRA now.",
+      "bodyMarkdown": "Choose FastH3 in Reference to Video to create videos from your photos, video clips and audio with FastH3 Omni. Use catalog or personal LoRAs, and choose one-stage output or two-stage sizes through 2K. Reference to Video also supports the Mystic X LoRA now.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.46.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-22T11:59:42.000Z",
+      "updatedAt": "2026-10-22T11:59:42.000Z"
+    },
+    {
+      "id": "2026-10-22-create-extend-your-image-to-fit-your-video",
+      "url": "https://www.sogni.ai/changelog/2026-10-22-create-extend-your-image-to-fit-your-video",
+      "title": "Extend your image to fit your video",
+      "summary": "When a start frame, end frame or keyframe has a different shape from your video, choose Fit whole image, then Extend with AI. FLUX 3 Image Klein paints more of the scene into the empty space, and you see the result before you use it. Extend with AI needs Unlimited, Premium Spark or SOGNI.",
+      "bodyMarkdown": "When a start frame, end frame or keyframe has a different shape from your video, choose **Fit whole image**, then **Extend with AI**. [FLUX 3 Image Klein](https://www.sogni.ai/models/flux-3-image-klein) paints more of the scene into the empty space, and you see the result before you use it. Extend with AI needs Unlimited, Premium Spark or SOGNI.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.46.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-22T11:59:41.000Z",
+      "updatedAt": "2026-10-22T11:59:41.000Z"
+    },
+    {
+      "id": "2026-10-22-create-meet-seedream-5-0-pro-uncensored",
+      "url": "https://www.sogni.ai/changelog/2026-10-22-create-meet-seedream-5-0-pro-uncensored",
+      "title": "Meet Seedream 5.0 Pro Uncensored",
+      "summary": "ByteDance's Seedream 5.0 Pro image model, on a more permissive content policy. Describe an image, or combine and edit up to 10 photos in one go, at sizes up to 2048 × 2048.",
+      "bodyMarkdown": "ByteDance's Seedream 5.0 Pro image model, on a more permissive content policy. Describe an image, or combine and edit up to 10 photos in one go, at sizes up to 2048 × 2048.\n\nTurn off the Sensitive Content Filter to find it in the image model picker. You can use photos of yourself, or of people who have given you their consent, after a one-time likeness agreement. It's the same agreement as Seedance, so if you've accepted it there, you're all set. Each image uses Premium Spark, and you see the price before you create.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.45.0",
+      "links": [
+        {
+          "label": "Docs",
+          "url": "https://docs.sogni.ai/models/seedream-5-0-pro-uncensored/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-22T11:59:40.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-10-21-create-extend-a-video-with-minimax-h3",
+      "url": "https://www.sogni.ai/changelog/2026-10-21-create-extend-a-video-with-minimax-h3",
+      "title": "Extend a video with MiniMax H3",
+      "summary": "Choose Continue this video… in a video's menu and pick Seamless, or add a source video to Text to Video, then describe what happens next. The new footage picks up the video's motion and sound where it ends, and you get the whole video back as one clip, or just the new part. Each extension adds a small fee, shown before you create.",
+      "bodyMarkdown": "Choose **Continue this video…** in a video's menu and pick **Seamless**, or add a source video to Text to Video, then describe what happens next. The new footage picks up the video's motion and sound where it ends, and you get the whole video back as one clip, or just the new part. Each extension adds a small fee, shown before you create.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.44.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-21T11:59:39.000Z",
+      "updatedAt": "2026-10-21T11:59:39.000Z"
+    },
+    {
+      "id": "2026-10-21-create-use-photos-of-real-people-in-seedance-2-5-and-seedance-2-0",
+      "url": "https://www.sogni.ai/changelog/2026-10-21-create-use-photos-of-real-people-in-seedance-2-5-and-seedance-2-0",
+      "title": "Use photos of real people in Seedance 2.5 and Seedance 2.0",
+      "summary": "Every Seedance model, Mini included, now takes photos and clips of you, or of people who have given you their consent, after a one-time likeness agreement. Until now, that took one of the Seedance Uncensored models. It's the same agreement, so if you've accepted it there, you're all set. If not, Sogni offers it when you create with a photo or clip.",
+      "bodyMarkdown": "Every Seedance model, Mini included, now takes photos and clips of you, or of people who have given you their consent, after a one-time likeness agreement. Until now, that took one of the Seedance Uncensored models. It's the same agreement, so if you've accepted it there, you're all set. If not, Sogni offers it when you create with a photo or clip.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.43.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/seedance-uncensored/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-21T11:59:38.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-10-21-create-keep-your-whole-image-in-a-video",
+      "url": "https://www.sogni.ai/changelog/2026-10-21-create-keep-your-whole-image-in-a-video",
+      "title": "Keep your whole image in a video",
+      "summary": "When a start frame, end frame or keyframe has a different shape from your video, choose Fit whole image in the image picker to keep all of it, with black or a blurred copy of the image filling the space around it. Before, the image was always cropped to the video's shape. Changing the video size after adding a frame now starts again from your original image instead of cropping it a second time.",
+      "bodyMarkdown": "When a start frame, end frame or keyframe has a different shape from your video, choose **Fit whole image** in the image picker to keep all of it, with black or a blurred copy of the image filling the space around it. Before, the image was always cropped to the video's shape. Changing the video size after adding a frame now starts again from your original image instead of cropping it a second time.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.42.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-21T11:59:37.000Z",
+      "updatedAt": "2026-10-21T11:59:37.000Z"
+    },
+    {
+      "id": "2026-10-20-create-plan-seedance-2-5-videos-with-keyframes",
+      "url": "https://www.sogni.ai/changelog/2026-10-20-create-plan-seedance-2-5-videos-with-keyframes",
+      "title": "Plan Seedance 2.5 videos with keyframes",
+      "summary": "In Reference to Video, choose uploaded images and the moments they should guide. Build a sequence of opening, intermediate and ending compositions, with image and timing guidance sent alongside your prompt.",
+      "bodyMarkdown": "In Reference to Video, choose uploaded images and the moments they should guide. Build a sequence of opening, intermediate and ending compositions, with image and timing guidance sent alongside your prompt.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.41.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-20T11:59:36.000Z",
+      "updatedAt": "2026-10-20T11:59:36.000Z"
+    },
+    {
+      "id": "2026-10-20-create-minimax-h3-in-clip-mixer",
+      "url": "https://www.sogni.ai/changelog/2026-10-20-create-minimax-h3-in-clip-mixer",
+      "title": "MiniMax H3 in Clip Mixer",
+      "summary": "AI transitions now start on H3, with LTX-2.3 a tap away, and Turn into video uses H3. An H3 transition runs 5 to 15 seconds and can pass through up to eight key images, each at its own moment.",
+      "bodyMarkdown": "AI transitions now start on H3, with LTX-2.3 a tap away, and Turn into video uses H3. An H3 transition runs 5 to 15 seconds and can pass through up to eight key images, each at its own moment.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.40.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-20T11:59:35.000Z",
+      "updatedAt": "2026-10-20T11:59:35.000Z"
+    },
+    {
+      "id": "2026-10-20-create-keep-every-take",
+      "url": "https://www.sogni.ai/changelog/2026-10-20-create-keep-every-take",
+      "title": "Keep every take",
+      "summary": "Regenerating an AI transition adds a new take. Preview your takes, use the one you like, and delete the rest.",
+      "bodyMarkdown": "Regenerating an AI transition adds a new take. Preview your takes, use the one you like, and delete the rest.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.40.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-20T11:59:34.000Z",
+      "updatedAt": "2026-10-20T11:59:34.000Z"
+    },
+    {
+      "id": "2026-10-20-create-split-and-duplicate-clips",
+      "url": "https://www.sogni.ai/changelog/2026-10-20-create-split-and-duplicate-clips",
+      "title": "Split and duplicate clips",
+      "summary": "Cut a clip at the playhead or make a copy of it from its menu. Press Space to play, the arrow keys to step through frames and clips, and S to split.",
+      "bodyMarkdown": "Cut a clip at the playhead or make a copy of it from its menu. Press Space to play, the arrow keys to step through frames and clips, and S to split.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.40.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-20T11:59:33.000Z",
+      "updatedAt": "2026-10-20T11:59:33.000Z"
+    },
+    {
+      "id": "2026-10-20-create-undo-and-redo",
+      "url": "https://www.sogni.ai/changelog/2026-10-20-create-undo-and-redo",
+      "title": "Undo and redo",
+      "summary": "Take back any Clip Mixer edit with the arrows at the top, or ⌘Z (Ctrl+Z on Windows), and redo it with ⇧⌘Z (Ctrl+Y).",
+      "bodyMarkdown": "Take back any Clip Mixer edit with the arrows at the top, or ⌘Z (Ctrl+Z on Windows), and redo it with ⇧⌘Z (Ctrl+Y).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.40.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-20T11:59:32.000Z",
+      "updatedAt": "2026-10-20T11:59:32.000Z"
+    },
+    {
+      "id": "2026-10-19-create-mystic-x-v5-for-minimax-h3",
+      "url": "https://www.sogni.ai/changelog/2026-10-19-create-mystic-x-v5-for-minimax-h3",
+      "title": "Mystic X v5 for MiniMax H3",
+      "summary": "Find it beside v4 in the Video LoRA Manager. It is stronger than v4 at the same strength.",
+      "bodyMarkdown": "Find it beside v4 in the Video LoRA Manager. It is stronger than v4 at the same strength.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.39.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-19T11:59:31.000Z",
+      "updatedAt": "2026-10-19T11:59:31.000Z"
+    },
+    {
+      "id": "2026-10-19-create-action-speed-slider-for-minimax-h3",
+      "url": "https://www.sogni.ai/changelog/2026-10-19-create-action-speed-slider-for-minimax-h3",
+      "title": "Action Speed Slider for MiniMax H3",
+      "summary": "Choose positive strengths for faster punches, kicks and other limb actions, or negative strengths for slow motion.",
+      "bodyMarkdown": "Choose positive strengths for faster punches, kicks and other limb actions, or negative strengths for slow motion.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.39.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-19T11:59:30.000Z",
+      "updatedAt": "2026-10-19T11:59:30.000Z"
+    },
+    {
+      "id": "2026-10-19-create-five-new-moss-image-loras",
+      "url": "https://www.sogni.ai/changelog/2026-10-19-create-five-new-moss-image-loras",
+      "title": "Five new MOSS Image LoRAs",
+      "summary": "Choose Lenovo UltraReal, GrainScape UltraReal, NiceGirls UltraReal, Canon UltraReal or Moss detail tweaker in Browse LoRAs. All five work with regular MOSS and MOSS 8-Step, with strength comparisons to preview each look.",
+      "bodyMarkdown": "Choose Lenovo UltraReal, GrainScape UltraReal, NiceGirls UltraReal, Canon UltraReal or Moss detail tweaker in **Browse LoRAs**. All five work with regular MOSS and MOSS 8-Step, with strength comparisons to preview each look.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.38.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-19T11:59:29.000Z",
+      "updatedAt": "2026-10-19T11:59:29.000Z"
+    },
+    {
+      "id": "2026-10-19-create-seedance-2-5-uncensored-and-seedance-2-0-mini-uncensored-are-here",
+      "url": "https://www.sogni.ai/changelog/2026-10-19-create-seedance-2-5-uncensored-and-seedance-2-0-mini-uncensored-are-here",
+      "title": "Seedance 2.5 Uncensored and Seedance 2.0 Mini Uncensored are here",
+      "summary": "They work like Seedance 2.5 and Seedance 2.0 Mini without their restriction on real people's likenesses, so you can make the videos those models turned down, with your own likeness or that of people who have given you their consent. For a likeness, attach the person's photo as a reference in Reference to Video; Image to Video can drift from the face on big head turns.",
+      "bodyMarkdown": "They work like [Seedance 2.5](https://www.sogni.ai/models/seedance-2-5) and [Seedance 2.0 Mini](https://www.sogni.ai/models/seedance-2-0) without their restriction on real people's likenesses, so you can make the videos those models turned down, with your own likeness or that of people who have given you their consent. For a likeness, attach the person's photo as a reference in Reference to Video; Image to Video can drift from the face on big head turns.\n\nBefore your first render you accept a one-time likeness agreement. Both come at a premium rate above the standard versions. Turn off the Sensitive Content Filter to find them in the Seedance model picker.\n\nFor mature scenes, Seedance needs detailed reference images or videos; [Wan 3 Uncensored](https://www.sogni.ai/models/wan-3-uncensored) needs far less guidance.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.37.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/seedance-uncensored/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-19T11:59:28.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-10-18-create-create-with-moss-image-sft",
+      "url": "https://www.sogni.ai/changelog/2026-10-18-create-create-with-moss-image-sft",
+      "title": "Create with MOSS-Image SFT",
+      "summary": "Generate images from English or Chinese descriptions, tag prompts, or experimental JSON layouts. Choose the full 50-step SFT recipe or the fast 8-step preset, with compatible Personal LoRAs on both. Both presets are uncensored. MOSS takes text only; choose a reference-image model when editing a photo.",
+      "bodyMarkdown": "Generate images from English or Chinese descriptions, tag prompts, or experimental JSON layouts. Choose the full 50-step SFT recipe or the fast 8-step preset, with compatible Personal LoRAs on both. Both presets are uncensored. MOSS takes text only; choose a reference-image model when editing a photo.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.36.0",
+      "links": [
+        {
+          "label": "Docs",
+          "url": "https://docs.sogni.ai/models/moss-image/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-18T11:59:27.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-10-18-create-layout-composer",
+      "url": "https://www.sogni.ai/changelog/2026-10-18-create-layout-composer",
+      "title": "Layout Composer",
+      "summary": "Choose Compose by layout with MOSS-Image SFT, MOSS-Image 8-Step or FLUX 3 Image Klein to place text, objects and characters as boxes on a canvas, start from a template, or let Compose with AI propose a layout you can use or decline. Switching between them keeps your layout. Drag and resize boxes, edit visible wording, save an editable layout file, or reopen a result with Adjust layout.",
+      "bodyMarkdown": "Choose **Compose by layout** with [MOSS-Image SFT](https://www.sogni.ai/models/moss-image), [MOSS-Image 8-Step](https://www.sogni.ai/models/moss-image) or [FLUX 3 Image Klein](https://www.sogni.ai/models/flux-3-image-klein) to place text, objects and characters as boxes on a canvas, start from a template, or let Compose with AI propose a layout you can use or decline. Switching between them keeps your layout. Drag and resize boxes, edit visible wording, save an editable layout file, or reopen a result with **Adjust layout**.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.36.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/layout-composer/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-18T11:59:26.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-10-16-create-meet-flux-3-image-klein",
+      "url": "https://www.sogni.ai/changelog/2026-10-16-create-meet-flux-3-image-klein",
+      "title": "Meet FLUX 3 Image Klein",
+      "summary": "The newest open model from Black Forest Labs, the team behind FLUX, creates images from a prompt, reworks a starting image, and edits photos from a plain-language instruction, with up to 10 reference images in a single edit. Find it under Next-Gen Diffusion in the model picker, or choose it from Image Editing on Home.",
+      "bodyMarkdown": "The newest open model from Black Forest Labs, the team behind FLUX, creates images from a prompt, reworks a starting image, and edits photos from a plain-language instruction, with up to 10 reference images in a single edit. Find it under Next-Gen Diffusion in the model picker, or choose it from **Image Editing** on Home.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.35.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/flux-3-image-klein-vs-turbo-models/"
+        },
+        {
+          "label": "Docs",
+          "url": "https://docs.sogni.ai/models/flux-3-image-klein/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-16T11:59:25.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-10-16-create-fast-up-to-4k",
+      "url": "https://www.sogni.ai/changelog/2026-10-16-create-fast-up-to-4k",
+      "title": "Fast, up to 4K",
+      "summary": "Klein edits a photo more than twice as fast as any image editor we offered before. It creates images at any size up to 4,096 pixels on a side, and a one-photo edit keeps your photo's own size, up to 4 megapixels.",
+      "bodyMarkdown": "Klein edits a photo more than twice as fast as any image editor we offered before. It creates images at any size up to 4,096 pixels on a side, and a one-photo edit keeps your photo's own size, up to 4 megapixels.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.35.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-16T11:59:24.000Z",
+      "updatedAt": "2026-10-16T11:59:24.000Z"
+    },
+    {
+      "id": "2026-10-16-create-text-that-comes-out-right",
+      "url": "https://www.sogni.ai/changelog/2026-10-16-create-text-that-comes-out-right",
+      "title": "Text that comes out right",
+      "summary": "Put words in quotes and Klein sets them exactly as written, or ask it to change the text already in a photo. In our tests it handled text better than any other open model on Sogni.",
+      "bodyMarkdown": "Put words in quotes and Klein sets them exactly as written, or ask it to change the text already in a photo. In our tests it handled text better than any other open model on Sogni.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.35.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-16T11:59:23.000Z",
+      "updatedAt": "2026-10-16T11:59:23.000Z"
+    },
+    {
+      "id": "2026-10-16-create-edit-by-box",
+      "url": "https://www.sogni.ai/changelog/2026-10-16-create-edit-by-box",
+      "title": "Edit by box",
+      "summary": "Attach a photo, choose Klein, and draw a box to add an object, move or resize one, or remove one. Klein changes only what you marked and keeps the rest of the photo as it was.",
+      "bodyMarkdown": "Attach a photo, choose Klein, and draw a box to add an object, move or resize one, or remove one. Klein changes only what you marked and keeps the rest of the photo as it was.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.35.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/flux-3-image-klein-copy-the-prompt/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-16T11:59:22.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-10-16-create-bring-your-own-klein-loras",
+      "url": "https://www.sogni.ai/changelog/2026-10-16-create-bring-your-own-klein-loras",
+      "title": "Bring your own Klein LoRAs",
+      "summary": "Unlimited members can import Klein LoRAs from Civitai or Hugging Face in My LoRAs.",
+      "bodyMarkdown": "Unlimited members can import Klein LoRAs from Civitai or Hugging Face in **My LoRAs**.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.35.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-16T11:59:21.000Z",
+      "updatedAt": "2026-10-16T11:59:21.000Z"
+    },
+    {
+      "id": "2026-10-07-create-more-image-models-on-the-relaxed-supernet",
+      "url": "https://www.sogni.ai/changelog/2026-10-07-create-more-image-models-on-the-relaxed-supernet",
+      "title": "More image models on the Relaxed Supernet",
+      "summary": "Choose Mac versions of FLUX.1 Schnell, Chroma, Z-Image, Krea 2 and Qwen Image in the model picker, including Qwen Image Edit Lightning. Modern image models on Relaxed now offer their supported portrait, landscape and custom sizes.",
+      "bodyMarkdown": "Choose Mac versions of FLUX.1 Schnell, Chroma, Z-Image, Krea 2 and Qwen Image in the model picker, including Qwen Image Edit Lightning. Modern image models on Relaxed now offer their supported portrait, landscape and custom sizes.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.34.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-07T11:59:20.000Z",
+      "updatedAt": "2026-10-07T11:59:20.000Z"
+    },
+    {
+      "id": "2026-10-07-create-create-minimax-h3-videos-on-relaxed-whenever-you-choose",
+      "url": "https://www.sogni.ai/changelog/2026-10-07-create-create-minimax-h3-videos-on-relaxed-whenever-you-choose",
+      "title": "Create MiniMax H3 videos on Relaxed whenever you choose",
+      "summary": "Choose FastH3, Turbo or Balanced for text and image videos, or FastH3 for Sound to Video, without waiting for a Fast cooldown. Mac workers cost half the Fast network price in Spark or SOGNI, or you can render under an eligible Unlimited plan. Larger or longer videos can take hours; the network picker explains the wait before you start.",
+      "bodyMarkdown": "Choose FastH3, Turbo or Balanced for text and image videos, or FastH3 for Sound to Video, without waiting for a Fast cooldown. Mac workers cost half the Fast network price in Spark or SOGNI, or you can render under an eligible Unlimited plan. Larger or longer videos can take hours; the network picker explains the wait before you start.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.34.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-07T11:59:19.000Z",
+      "updatedAt": "2026-10-07T11:59:19.000Z"
+    },
+    {
+      "id": "2026-10-04-create-pick-the-ai-that-writes-your-prompts",
+      "url": "https://www.sogni.ai/changelog/2026-10-04-create-pick-the-ai-that-writes-your-prompts",
+      "title": "Pick the AI that writes your prompts",
+      "summary": "AI Screenwriter, Prompt Assistant and the lyrics writer now have a model switch: DeepSeek V4 Flash, our most advanced writer, or Qwen 3.6, which is faster. Your choice is remembered everywhere the AI writes for you. DeepSeek V4 Flash needs Unlimited, Premium Spark or SOGNI.",
+      "bodyMarkdown": "AI Screenwriter, Prompt Assistant and the lyrics writer now have a model switch: DeepSeek V4 Flash, our most advanced writer, or Qwen 3.6, which is faster. Your choice is remembered everywhere the AI writes for you. DeepSeek V4 Flash needs Unlimited, Premium Spark or SOGNI.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.33.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-04T11:59:18.000Z",
+      "updatedAt": "2026-10-04T11:59:18.000Z"
+    },
+    {
+      "id": "2026-10-04-create-you-decide-what-happens-when-ai-writing-fails",
+      "url": "https://www.sogni.ai/changelog/2026-10-04-create-you-decide-what-happens-when-ai-writing-fails",
+      "title": "You decide what happens when AI writing fails",
+      "summary": "If the AI can't finish your prompt, nothing is created until you choose: try again, on either model, as many times as you like; use your own prompt as is; or cancel. Before, submitting again after a failed rewrite sent your prompt unchanged, and Clip Mixer could quietly create a transition from a generic prompt.",
+      "bodyMarkdown": "If the AI can't finish your prompt, nothing is created until you choose: try again, on either model, as many times as you like; use your own prompt as is; or cancel. Before, submitting again after a failed rewrite sent your prompt unchanged, and Clip Mixer could quietly create a transition from a generic prompt.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.33.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-04T11:59:17.000Z",
+      "updatedAt": "2026-10-04T11:59:17.000Z"
+    },
+    {
+      "id": "2026-10-03-create-understand-batch-failures-before-submitting-again",
+      "url": "https://www.sogni.ai/changelog/2026-10-03-create-understand-batch-failures-before-submitting-again",
+      "title": "Understand batch failures before submitting again",
+      "summary": "Image and video results now show the model and how many outputs completed, failed, were canceled, or remain unfinished, including batches with some successful results. When a provider declines content, the failed output explains its policy and your manual options; Sogni's Sensitive Content Filter cannot override the provider's rules.",
+      "bodyMarkdown": "Image and video results now show the model and how many outputs completed, failed, were canceled, or remain unfinished, including batches with some successful results. When a provider declines content, the failed output explains its policy and your manual options; Sogni's Sensitive Content Filter cannot override the provider's rules.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.32.2",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-03T11:59:16.000Z",
+      "updatedAt": "2026-10-03T11:59:16.000Z"
+    },
+    {
+      "id": "2026-09-27-create-improved-ai-content-moderation-for-artists-and-worker-nodes",
+      "url": "https://www.sogni.ai/changelog/2026-09-27-create-improved-ai-content-moderation-for-artists-and-worker-nodes",
+      "title": "Improved AI content moderation for artists and worker nodes",
+      "summary": "",
+      "bodyMarkdown": null,
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.32.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-27T11:59:15.000Z",
+      "updatedAt": "2026-09-27T11:59:15.000Z"
+    },
+    {
+      "id": "2026-09-27-create-keyframes-at-any-moment-in-minimax-h3-videos",
+      "url": "https://www.sogni.ai/changelog/2026-09-27-create-keyframes-at-any-moment-in-minimax-h3-videos",
+      "title": "Keyframes at any moment in MiniMax H3 videos",
+      "summary": "Until now a video could only be pinned at its first and last frame. Now pin up to eight images at exact moments in between, to the tenth of a second, on Image to Video, First and Last Frame, Sound to Video in every audio mode, and Reference to Video, on every tier and at 2K.",
+      "bodyMarkdown": "Until now a video could only be pinned at its first and last frame. Now pin up to eight images at exact moments in between, to the tenth of a second, on Image to Video, First and Last Frame, Sound to Video in every audio mode, and Reference to Video, on every tier and at 2K.\n\nThe video lands on each image at its time: a keyframe with a new angle, place or light starts a new shot, so you can storyboard a whole clip, and on Sound to Video the speech stays in sync through every cut. Describe what each keyframe shows in your prompt.\n\nTwo keyframes are included in the price; each one after that adds a little to it, shown before you create.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.32.0",
+      "links": [
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/minimax-h3-keyframes/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-27T11:59:14.000Z",
+      "updatedAt": "2026-11-13T02:01:51.089Z"
+    },
+    {
+      "id": "2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
+      "url": "https://www.sogni.ai/changelog/2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
+      "title": "LoRAs that don't work in a MiniMax H3 mode are now grayed out there",
+      "summary": "In our tests, Realism People and vh5tape Worn VHS broke down on some tiers and modes, so the LoRA browser now shows them grayed out in those modes instead of letting you spend a render on them: Worn VHS on 1-stage FastH3 and Standard Text and Image to Video, and Realism People on 1-stage FastH3 Text and Image to Video.",
+      "bodyMarkdown": "In our tests, Realism People and vh5tape Worn VHS broke down on some tiers and modes, so the LoRA browser now shows them grayed out in those modes instead of letting you spend a render on them: Worn VHS on 1-stage FastH3 and Standard Text and Image to Video, and Realism People on 1-stage FastH3 Text and Image to Video.\n\nBoth work on 2-stage FastH3 (1080p and 2K), Turbo and Balanced. A LoRA you attached earlier is marked on its slider and left out of the render in a mode where it is grayed out.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.31.3",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-26T11:59:13.000Z",
+      "updatedAt": "2026-09-26T11:59:13.000Z"
+    },
+    {
+      "id": "2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
+      "url": "https://www.sogni.ai/changelog/2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
+      "title": "Download all of a project's results in one click",
+      "summary": "Every finished project in the Timeline has a download button, and the Workspace has Download all. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads Save and sends results to Photos.",
+      "bodyMarkdown": "Every finished project in the **Timeline** has a download button, and the **Workspace** has **Download all**. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads **Save** and sends results to Photos.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.31.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-24T11:59:12.000Z",
+      "updatedAt": "2026-09-24T11:59:12.000Z"
+    },
+    {
+      "id": "2026-09-23-create-one-personal-lora-library-for-all-of-minimax-h3",
+      "url": "https://www.sogni.ai/changelog/2026-09-23-create-one-personal-lora-library-for-all-of-minimax-h3",
+      "title": "One Personal LoRA library for all of MiniMax H3",
+      "summary": "Import a LoRA on any of its modes or tiers and it is offered on every other one: Text, Image and First/Last Frame to Video on Standard, Balanced and Turbo, FastH3 and 2-stage, Reference to Video, and Sound to Video. Reference to Video used to keep imports of its own, so a LoRA imported there stayed off the other modes and the other way round.",
+      "bodyMarkdown": "Import a LoRA on any of its modes or tiers and it is offered on every other one: Text, Image and First/Last Frame to Video on Standard, Balanced and Turbo, FastH3 and 2-stage, Reference to Video, and Sound to Video. Reference to Video used to keep imports of its own, so a LoRA imported there stayed off the other modes and the other way round.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.30.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-23T11:59:11.000Z",
+      "updatedAt": "2026-09-23T11:59:11.000Z"
+    },
+    {
+      "id": "2026-09-23-create-loras-on-sound-to-video",
+      "url": "https://www.sogni.ai/changelog/2026-09-23-create-loras-on-sound-to-video",
+      "title": "LoRAs on Sound to Video",
+      "summary": "Attach artist LoRAs and your Personal LoRAs to FastH3 audio-driven video, in every audio mode (audio only, image + audio, first and last frame + audio) and at 2K. Restored Sound to Video settings bring their LoRAs back too.",
+      "bodyMarkdown": "Attach artist LoRAs and your Personal LoRAs to FastH3 audio-driven video, in every audio mode (audio only, image + audio, first and last frame + audio) and at 2K. Restored Sound to Video settings bring their LoRAs back too.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.30.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-23T11:59:10.000Z",
+      "updatedAt": "2026-09-23T11:59:10.000Z"
+    },
+    {
+      "id": "2026-09-23-create-keep-creating-while-your-results-render",
+      "url": "https://www.sogni.ai/changelog/2026-09-23-create-keep-creating-while-your-results-render",
+      "title": "Keep creating while your results render",
+      "summary": "Submit your next image, video, music, or speech idea as soon as the previous submission finishes. A shared Timeline keeps your creations together, with individual progress, cancellation, and filters. Creations replaces Recent Projects in navigation. Switch to Workspace for the familiar canvas, comparisons, and detailed tools; opening earlier results keeps your next draft intact. Your plan's queue and concurrency limits still apply.",
+      "bodyMarkdown": "Submit your next image, video, music, or speech idea as soon as the previous submission finishes. A shared **Timeline** keeps your creations together, with individual progress, cancellation, and filters. **Creations** replaces Recent Projects in navigation. Switch to **Workspace** for the familiar canvas, comparisons, and detailed tools; opening earlier results keeps your next draft intact. Your plan's queue and concurrency limits still apply.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.30.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-23T11:59:09.000Z",
+      "updatedAt": "2026-09-23T11:59:09.000Z"
+    },
+    {
+      "id": "2026-09-23-create-queue-status-now-explains-confirmed-plan-payment-and-generation-slot-waits",
+      "url": "https://www.sogni.ai/changelog/2026-09-23-create-queue-status-now-explains-confirmed-plan-payment-and-generation-slot-waits",
+      "title": "Queue status now explains confirmed plan, payment, and generation-slot waits, including held results in a…",
+      "summary": "Queue status now explains confirmed plan, payment, and generation-slot waits, including held results in a partially running batch and work submitted on another device.",
+      "bodyMarkdown": "Queue status now explains confirmed plan, payment, and generation-slot waits, including held results in a partially running batch and work submitted on another device.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.30.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-23T11:59:08.000Z",
+      "updatedAt": "2026-09-23T11:59:08.000Z"
+    },
+    {
+      "id": "2026-09-22-create-video-reference-pricing-and-estimates",
+      "url": "https://www.sogni.ai/changelog/2026-09-22-create-video-reference-pricing-and-estimates",
+      "title": "Video-reference pricing and estimates",
+      "summary": "In line with industry-standard reference-to-video (R2V) pricing, input reference-video seconds are factored into output video rates because GPU processing time increases linearly with reference duration. Pay-as-you-go prices now include reference processing for LTX video-to-video (+3.51%), WAN Animate Move (+46.25%), and Animate Replace (+5%) compared with text-to-video at identical settings. MiniMax H3 processing estimates now account for reference-video duration; its per-second prices are unchanged.",
+      "bodyMarkdown": "In line with industry-standard reference-to-video (R2V) pricing, input reference-video seconds are factored into output video rates because GPU processing time increases linearly with reference duration. Pay-as-you-go prices now include reference processing for LTX video-to-video (+3.51%), WAN Animate Move (+46.25%), and Animate Replace (+5%) compared with text-to-video at identical settings. [MiniMax H3](https://www.sogni.ai/models/minimax-h3) processing estimates now account for reference-video duration; its per-second prices are unchanged.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.29.3",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-22T11:59:07.000Z",
+      "updatedAt": "2026-09-22T11:59:07.000Z"
+    },
+    {
+      "id": "2026-09-22-create-submit-another-video-without-opening-a-new-tab",
+      "url": "https://www.sogni.ai/changelog/2026-09-22-create-submit-another-video-without-opening-a-new-tab",
+      "title": "Submit another video without opening a new tab",
+      "summary": "Imagine becomes available again once submission finishes, even while your previous video is queued or rendering. Progress appears below the button, and earlier jobs remain in Recent Projects. Your plan's queue and concurrency limits still apply.",
+      "bodyMarkdown": "Imagine becomes available again once submission finishes, even while your previous video is queued or rendering. Progress appears below the button, and earlier jobs remain in Recent Projects. Your plan's queue and concurrency limits still apply.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.29.2",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-22T11:59:06.000Z",
+      "updatedAt": "2026-09-22T11:59:06.000Z"
+    },
+    {
+      "id": "2026-09-21-create-webp-image-exports",
+      "url": "https://www.sogni.ai/changelog/2026-09-21-create-webp-image-exports",
+      "title": "WebP image exports",
+      "summary": "Choose WebP alongside JPG and PNG in Advanced image settings.",
+      "bodyMarkdown": "Choose WebP alongside JPG and PNG in Advanced image settings.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.29.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-21T11:59:05.000Z",
+      "updatedAt": "2026-09-21T11:59:05.000Z"
+    },
+    {
+      "id": "2026-09-21-create-image-to-image-strength-and-enhancement-seeds-now-preserve-an-explicit-value-of",
+      "url": "https://www.sogni.ai/changelog/2026-09-21-create-image-to-image-strength-and-enhancement-seeds-now-preserve-an-explicit-value-of",
+      "title": "Image-to-image strength and enhancement seeds now preserve an explicit value of zero",
+      "summary": "",
+      "bodyMarkdown": "Image-to-image strength and enhancement seeds now preserve an explicit value of zero.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.29.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-21T11:59:04.000Z",
+      "updatedAt": "2026-09-21T11:59:04.000Z"
+    },
+    {
+      "id": "2026-09-20-create-continue-this-video",
+      "url": "https://www.sogni.ai/changelog/2026-09-20-create-continue-this-video",
+      "title": "Continue this video",
+      "summary": "Every finished video now has Continue this video… in its menu. It takes the video's exact last frame at full resolution and sets it as the starting frame of a new clip, so your next shot picks up right where the last one ended. It opens on the model the video was made with, with your original prompt ready to edit: describe what happens next. Any video model that takes a starting frame can continue it.",
+      "bodyMarkdown": "Every finished video now has **Continue this video…** in its menu. It takes the video's exact last frame at full resolution and sets it as the starting frame of a new clip, so your next shot picks up right where the last one ended. It opens on the model the video was made with, with your original prompt ready to edit: describe what happens next. Any video model that takes a starting frame can continue it.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.29.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-20T11:59:03.000Z",
+      "updatedAt": "2026-09-20T11:59:03.000Z"
+    },
+    {
+      "id": "2026-09-20-create-add-to-clip-mixer",
+      "url": "https://www.sogni.ai/changelog/2026-09-20-create-add-to-clip-mixer",
+      "title": "Add to Clip Mixer",
+      "summary": "Send any finished video straight to the Clip Mixer's timeline from its menu, then join a clip and its continuation, add transitions and music, and export one video.",
+      "bodyMarkdown": "Send any finished video straight to the Clip Mixer's timeline from its menu, then join a clip and its continuation, add transitions and music, and export one video.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.29.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-20T11:59:02.000Z",
+      "updatedAt": "2026-09-20T11:59:02.000Z"
+    },
+    {
+      "id": "2026-09-18-create-reference-to-video-in-2k",
+      "url": "https://www.sogni.ai/changelog/2026-09-18-create-reference-to-video-in-2k",
+      "title": "Reference to Video in 2K",
+      "summary": "MiniMax H3 Reference to Video now delivers 2K (2688×1536), with up to 9 reference images, 3 reference videos and 3 audio clips in one clip. Pick 2-stage 2K (Beta) in the Video Size widget on the Standard or Balanced tier, or choose the new FastH3 tier in Reference to Video, which is 2-stage 1080p and 2K with Balanced rendering the first pass: the tier renders the reference pass at the 768p canvas with all your references and FastH3 refines the enlargement to full 2K.",
+      "bodyMarkdown": "[MiniMax H3](https://www.sogni.ai/models/minimax-h3) Reference to Video now delivers **2K (2688×1536)**, with up to 9 reference images, 3 reference videos and 3 audio clips in one clip. Pick **2-stage 2K (Beta)** in the **Video Size** widget on the Standard or Balanced tier, or choose the new **FastH3** tier in Reference to Video, which is 2-stage 1080p and 2K with Balanced rendering the first pass: the tier renders the reference pass at the 768p canvas with all your references and FastH3 refines the enlargement to full 2K.\n\n2K comes out crisp and amazingly detailed, and a generation can take 30 minutes or more. **2-stage 1080p** (1920×1088) sits beside it.\n\n2K costs 28 Spark/s ($0.14) on Standard and 26 Spark/s ($0.13) on Balanced and the FastH3 tier; 1080p costs 22 and 16 Spark/s. Reference video on 2K output is 26 Spark/s ($0.13). [See the latest 2K samples](https://www.sogni.ai/models/minimax-h3).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.28.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-18T11:59:01.000Z",
+      "updatedAt": "2026-09-18T11:59:01.000Z"
+    },
+    {
+      "id": "2026-09-18-create-reference-to-video-on-standard-and-balanced-now-defaults-to-2-stage-768p-beta",
+      "url": "https://www.sogni.ai/changelog/2026-09-18-create-reference-to-video-on-standard-and-balanced-now-defaults-to-2-stage-768p-beta",
+      "title": "Reference to Video on Standard and Balanced now defaults to 2-stage 768p (Beta), at the same price as 1-stage…",
+      "summary": "Reference to Video on Standard and Balanced now defaults to 2-stage 768p (Beta), at the same price as 1-stage 768p, which stays one click away. Two-stage renders have better quality and run on more GPUs, which eases the GPU queue for Reference to Video, one of our most popular ways to make a video. Reference to Video now opens on Balanced at 2-stage 768p.",
+      "bodyMarkdown": "**Reference to Video on Standard and Balanced now defaults to 2-stage 768p (Beta)**, at the same price as 1-stage 768p, which stays one click away. Two-stage renders have better quality and run on more GPUs, which eases the GPU queue for Reference to Video, one of our most popular ways to make a video. Reference to Video now opens on Balanced at 2-stage 768p.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.28.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-18T11:59:00.000Z",
+      "updatedAt": "2026-09-18T11:59:00.000Z"
+    },
+    {
+      "id": "2026-09-15-create-trials-awaiting-card-verification-stay-visible-in-wallet-billing",
+      "url": "https://www.sogni.ai/changelog/2026-09-15-create-trials-awaiting-card-verification-stay-visible-in-wallet-billing",
+      "title": "Trials awaiting card verification stay visible in Wallet & Billing",
+      "summary": "See why Unlimited access has not started, manage billing, start a paid plan, or cancel the trial. AI Screenwriter also points affected accounts to their billing controls when payment cannot be authorized.",
+      "bodyMarkdown": "See why Unlimited access has not started, manage billing, start a paid plan, or cancel the trial. AI Screenwriter also points affected accounts to their billing controls when payment cannot be authorized.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.26.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-15T11:58:59.000Z",
+      "updatedAt": "2026-09-15T11:58:59.000Z"
+    },
+    {
+      "id": "2026-09-15-create-wallet-and-the-subscription-dialog-also-check-for-existing-stripe-billing-when",
+      "url": "https://www.sogni.ai/changelog/2026-09-15-create-wallet-and-the-subscription-dialog-also-check-for-existing-stripe-billing-when",
+      "title": "Wallet and the subscription dialog also check for existing Stripe billing when plan access is unavailable, so…",
+      "summary": "Wallet and the subscription dialog also check for existing Stripe billing when plan access is unavailable, so you can manage or cancel it before starting another subscription.",
+      "bodyMarkdown": "Wallet and the subscription dialog also check for existing Stripe billing when plan access is unavailable, so you can manage or cancel it before starting another subscription.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.26.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-15T11:58:58.000Z",
+      "updatedAt": "2026-09-15T11:58:58.000Z"
+    },
+    {
+      "id": "2026-09-14-create-fasth3-two-stage-video-beta-is-available-at-768p-1080p-and-2k-including-sound",
+      "url": "https://www.sogni.ai/changelog/2026-09-14-create-fasth3-two-stage-video-beta-is-available-at-768p-1080p-and-2k-including-sound",
+      "title": "FastH3 two-stage video (Beta) is available at 768p, 1080p and 2K, including Sound to Video",
+      "summary": "Choose 2-stage 768p, 2-stage 1080p or 2-stage 2K in the Video Size widget in MiniMax H3's FastH3 settings. The two-stage refinement on our new FastH3 2K 2688P is twice the resolution of Standard 768p with higher quality while being a bit faster at the same price. Choose 1-stage 768p for native FastH3, or Custom to enter supported dimensions in either stage mode.",
+      "bodyMarkdown": "**FastH3 two-stage video (Beta)** is available at **768p, 1080p and 2K**, including Sound to Video. Choose **2-stage 768p**, **2-stage 1080p** or **2-stage 2K** in the **Video Size** widget in [MiniMax H3](https://www.sogni.ai/models/minimax-h3)'s FastH3 settings. The two-stage refinement on our new FastH3 2K 2688P is twice the resolution of Standard 768p with higher quality while being a bit faster at the same price. Choose **1-stage 768p** for native FastH3, or **Custom** to enter supported dimensions in either stage mode.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.26.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-14T11:58:57.000Z",
+      "updatedAt": "2026-09-14T11:58:57.000Z"
+    },
+    {
+      "id": "2026-09-14-create-sound-to-video-arrives-on-minimax-h3",
+      "url": "https://www.sogni.ai/changelog/2026-09-14-create-sound-to-video-arrives-on-minimax-h3",
+      "title": "Sound to Video arrives on MiniMax H3",
+      "summary": "Bring your own voice or audio clip and FastH3 generates the video to it — lips included — while the finished video keeps your audio exactly as it is.",
+      "bodyMarkdown": "**Sound to Video** arrives on [MiniMax H3](https://www.sogni.ai/models/minimax-h3). Bring your own voice or audio clip and **FastH3** generates the video to it — lips included — while the finished video keeps your audio exactly as it is.\n\nStart from the audio alone, add a starting frame, or add a starting and an ending frame. The clip length matches your audio automatically, up to 15 seconds. For the best lip sync, write the spoken words in the prompt's dialogue tags so the text matches what is said.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.26.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-14T11:58:56.000Z",
+      "updatedAt": "2026-09-14T11:58:56.000Z"
+    },
+    {
+      "id": "2026-09-14-create-make-a-3d-model-can-now-build-from-more-than-one-photo",
+      "url": "https://www.sogni.ai/changelog/2026-09-14-create-make-a-3d-model-can-now-build-from-more-than-one-photo",
+      "title": "Make a 3D model can now build from more than one photo",
+      "summary": "The photo you start from is the front; add the same object from its left side, its back and its right side — any of them — and Pixal3D reconstructs it from every angle instead of guessing the sides the front cannot show.",
+      "bodyMarkdown": "**Make a 3D model** can now build from more than one photo. The photo you start from is the front; add the same object from its left side, its back and its right side — any of them — and [Pixal3D](https://www.sogni.ai/models/pixal3d) reconstructs it from every angle instead of guessing the sides the front cannot show.\n\nFor a side view, turn the object so its own left (or right) side faces the camera. The detail levels are the same as with a single photo.\n\nThe Image to 3D tile opens its own settings panel, with the front photo and each optional side clearly labeled.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.26.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-14T11:58:55.000Z",
+      "updatedAt": "2026-09-14T11:58:55.000Z"
+    },
+    {
+      "id": "2026-09-14-create-unlimited-members-now-get-deepseek-v4-flash-as-their-prompt-assistant-and-ai",
+      "url": "https://www.sogni.ai/changelog/2026-09-14-create-unlimited-members-now-get-deepseek-v4-flash-as-their-prompt-assistant-and-ai",
+      "title": "Unlimited members now get DeepSeek V4 Flash as their Prompt Assistant and AI Screenwriter",
+      "summary": "It is a massive model with far broader world knowledge and a sharper read of what a prompt is asking for, so expanded prompts and video scripts follow your idea more faithfully and fill in richer, more accurate detail. It switches on automatically whenever your Unlimited plan pays for the request, with the Sensitive Content Filter on or off, and it is included in your plan.",
+      "bodyMarkdown": "It is a massive model with far broader world knowledge and a sharper read of what a prompt is asking for, so expanded prompts and video scripts follow your idea more faithfully and fill in richer, more accurate detail. It switches on automatically whenever your Unlimited plan pays for the request, with the Sensitive Content Filter on or off, and it is included in your plan.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.26.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-14T11:58:54.000Z",
+      "updatedAt": "2026-09-14T11:58:54.000Z"
+    },
+    {
+      "id": "2026-09-14-create-dragging-a-3d-model-in-its-viewer-now-rotates-it-without-swiping-to-the-source",
+      "url": "https://www.sogni.ai/changelog/2026-09-14-create-dragging-a-3d-model-in-its-viewer-now-rotates-it-without-swiping-to-the-source",
+      "title": "Dragging a 3D model in its viewer now rotates it without swiping to the source image, on desktop and mobile",
+      "summary": "",
+      "bodyMarkdown": "Dragging a **3D model** in its viewer now rotates it without swiping to the source image, on desktop and mobile.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.26.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-14T11:58:53.000Z",
+      "updatedAt": "2026-09-14T11:58:53.000Z"
+    },
+    {
+      "id": "2026-09-14-create-audio-selection-keeps-the-full-recording-including-a-final-fractional-second",
+      "url": "https://www.sogni.ai/changelog/2026-09-14-create-audio-selection-keeps-the-full-recording-including-a-final-fractional-second",
+      "title": "Audio selection keeps the full recording, including a final fractional second, and trims at the selected…",
+      "summary": "Audio selection keeps the full recording, including a final fractional second, and trims at the selected sample boundaries so the ends of words are not cut off.",
+      "bodyMarkdown": "Audio selection keeps the full recording, including a final fractional second, and trims at the selected sample boundaries so the ends of words are not cut off.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.26.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-14T11:58:52.000Z",
+      "updatedAt": "2026-09-14T11:58:52.000Z"
+    }
+  ],
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1Mi4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLWF1ZGlvLXNlbGVjdGlvbi1rZWVwcy10aGUtZnVsbC1yZWNvcmRpbmctaW5jbHVkaW5nLWEtZmluYWwtZnJhY3Rpb25hbC1zZWNvbmQifQ"
+}
