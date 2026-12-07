@@ -2,10 +2,13 @@ name: Fetch Sogni Create changelog
 
 on:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/sogni-changelog.yml'
+      - 'refresh-request.txt'
   schedule:
     - cron: '05 * * * *'
+    - cron: '10 * * * *' # backup; skips API if this hour is already fresh
   workflow_dispatch:
 
 permissions:
@@ -22,16 +25,33 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Fetch and validate public changelog
         shell: bash
         run: |
           python3 - <<'PY'
-          import json, pathlib, time
+          import json, os, pathlib, time
           from datetime import datetime, timezone
           from urllib.request import Request, urlopen
 
           url = 'https://api.sogni.ai/v1/changelog?product=create&limit=100'
           dest = pathlib.Path('latest.json')
+          # The :10 backup is a no-op if this hour has already been fetched.
+          if os.environ.get('GITHUB_EVENT_NAME') == 'schedule':
+              try:
+                  event = json.loads(pathlib.Path(os.environ['GITHUB_EVENT_PATH']).read_text())
+                  if event.get('schedule') == '10 * * * *':
+                      previous = json.loads(dest.read_text(encoding='utf-8'))
+                      fetched = datetime.fromisoformat(previous['fetched_at'])
+                      now = datetime.now(timezone.utc)
+                      hour = now.replace(minute=0, second=0, microsecond=0)
+                      if (previous.get('source') == url and previous.get('entries')
+                              and hour <= fetched <= now):
+                          print('This hour is already fresh; backup fetch skipped.')
+                          raise SystemExit(0)
+              except (OSError, ValueError, KeyError, TypeError):
+                  pass
           for attempt in range(3):
               try:
                   req = Request(url, headers={'Accept': 'application/json', 'Cache-Control': 'no-cache', 'Pragma': 'no-cache', 'User-Agent': 'SogniChangelogMonitor/1.0'})
