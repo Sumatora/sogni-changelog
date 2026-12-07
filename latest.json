@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-07T10:01:40.062140+00:00",
+  "fetched_at": "2026-12-07T22:27:52.267737+00:00",
   "entries": [
+    {
+      "id": "2026-12-07-create-keep-original-dialogue-and-lip-sync-in-video-control-plus-personal-and-catalog",
+      "url": "https://www.sogni.ai/changelog/2026-12-07-create-keep-original-dialogue-and-lip-sync-in-video-control-plus-personal-and-catalog",
+      "title": "Keep original dialogue and lip-sync in Video Control, plus Personal and Catalog LoRAs",
+      "summary": "Open MiniMax H3 Control with a source video to keep its soundtrack and lip movement locked in sync with Keep original audio (on by default; switch off to generate new sound), and attach MiniMax H3 catalog or Personal LoRAs directly to Video Control renders. Read the launch post.",
+      "bodyMarkdown": "Open [MiniMax H3 Control](https://www.sogni.ai/models/minimax-h3-control) with a source video to keep its soundtrack and lip movement locked in sync with **Keep original audio** (on by default; switch off to generate new sound), and attach [MiniMax H3](https://www.sogni.ai/models/minimax-h3) catalog or Personal LoRAs directly to Video Control renders. [Read the launch post](https://blog.sogni.ai/blogs/minimax-h3-control/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.78.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-07T22:18:55.612Z",
+      "updatedAt": "2026-12-07T22:18:55.612Z"
+    },
     {
       "id": "2026-12-04-create-edit-posters-layouts-and-product-photos",
       "url": "https://www.sogni.ai/changelog/2026-12-04-create-edit-posters-layouts-and-product-photos",
@@ -2053,27 +2073,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-14T11:58:53.000Z",
       "updatedAt": "2026-09-14T11:58:53.000Z"
-    },
-    {
-      "id": "2026-09-14-create-audio-selection-keeps-the-full-recording-including-a-final-fractional-second",
-      "url": "https://www.sogni.ai/changelog/2026-09-14-create-audio-selection-keeps-the-full-recording-including-a-final-fractional-second",
-      "title": "Audio selection keeps the full recording, including a final fractional second, and trims at the selected…",
-      "summary": "Audio selection keeps the full recording, including a final fractional second, and trims at the selected sample boundaries so the ends of words are not cut off.",
-      "bodyMarkdown": "Audio selection keeps the full recording, including a final fractional second, and trims at the selected sample boundaries so the ends of words are not cut off.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.26.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-14T11:58:52.000Z",
-      "updatedAt": "2026-09-14T11:58:52.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1Mi4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLWF1ZGlvLXNlbGVjdGlvbi1rZWVwcy10aGUtZnVsbC1yZWNvcmRpbmctaW5jbHVkaW5nLWEtZmluYWwtZnJhY3Rpb25hbC1zZWNvbmQifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1My4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLWRyYWdnaW5nLWEtM2QtbW9kZWwtaW4taXRzLXZpZXdlci1ub3ctcm90YXRlcy1pdC13aXRob3V0LXN3aXBpbmctdG8tdGhlLXNvdXJjZSJ9"
 }
