@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-07T22:44:24.996748+00:00",
+  "fetched_at": "2026-12-07T23:24:19.251988+00:00",
   "entries": [
     {
       "id": "2026-12-07-create-keep-original-dialogue-and-lip-sync-in-video-control-plus-personal-and-catalog",
