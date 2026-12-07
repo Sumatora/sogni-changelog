@@ -5,7 +5,7 @@ on:
     paths:
       - '.github/workflows/sogni-changelog.yml'
   schedule:
-    - cron: '37 15 * * *'
+    - cron: '37 * * * *'
   workflow_dispatch:
 
 permissions:
