@@ -1,0 +1,87 @@
+name: Fetch Sogni Create changelog
+
+on:
+  push:
+    paths:
+      - '.github/workflows/sogni-changelog.yml'
+  schedule:
+    - cron: '37 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sogni-changelog
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Fetch and validate public changelog
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, time
+          from datetime import datetime, timezone
+          from urllib.request import Request, urlopen
+
+          url = 'https://api.sogni.ai/v1/changelog?product=create&limit=100'
+          dest = pathlib.Path('latest.json')
+          for attempt in range(3):
+              try:
+                  req = Request(url, headers={'Accept': 'application/json', 'User-Agent': 'SogniChangelogMonitor/1.0'})
+                  with urlopen(req, timeout=25) as resp:
+                      raw = resp.read(10_000_001)
+                  if len(raw) > 10_000_000:
+                      raise ValueError('response too large')
+                  payload = json.loads(raw)
+                  entries = payload['data']['entries']
+                  if payload.get('status') != 'success' or not isinstance(entries, list) or not entries:
+                      raise ValueError('invalid or empty changelog response')
+                  ids = set()
+                  for entry in entries:
+                      if not isinstance(entry, dict) or 'create' not in entry.get('products', []):
+                          raise ValueError('unexpected product')
+                      for field in ('id', 'publishedAt', 'updatedAt', 'title', 'type'):
+                          if not isinstance(entry.get(field), str) or not entry[field]:
+                              raise ValueError('missing field: ' + field)
+                      if entry['id'] in ids:
+                          raise ValueError('duplicate entry ID')
+                      ids.add(entry['id'])
+                      for field in ('publishedAt', 'updatedAt'):
+                          if datetime.fromisoformat(entry[field].replace('Z', '+00:00')).tzinfo is None:
+                              raise ValueError('missing timezone')
+                  break
+              except Exception as e:
+                  print(f'Attempt {attempt + 1}: {type(e).__name__}: {e}', flush=True)
+                  if attempt == 2:
+                      raise
+                  time.sleep(5 * (attempt + 1))
+
+          result = {
+              'source': url,
+              'fetched_at': datetime.now(timezone.utc).isoformat(),
+              'entries': entries,
+              'nextCursor': payload['data'].get('nextCursor'),
+          }
+          tmp = dest.with_suffix('.tmp')
+          tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          tmp.replace(dest)
+          print(f'Validated {len(entries)} Create changelog entries.')
+          PY
+      - name: Save snapshot
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- latest.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Update public Sogni Create changelog"
+          git push origin HEAD:main
