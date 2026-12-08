@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-07T23:24:19.251988+00:00",
+  "fetched_at": "2026-12-08T00:37:39.027952+00:00",
   "entries": [
+    {
+      "id": "2026-12-07-create-generate-edit-and-extend-45-second-native-audio-videos",
+      "url": "https://www.sogni.ai/changelog/2026-12-07-create-generate-edit-and-extend-45-second-native-audio-videos",
+      "title": "Generate, edit, and extend 45-second native-audio videos",
+      "summary": "Choose HappyWan or 2–3× faster HappyWan Prime in Video to create 2–45 second 24 fps clips at 480p, 720p, or 1080p from text, first and last frames, or up to 50 images, 10 videos, and 10 audio clips — with native video editing and extension, MP4 or MOV output, and last-frame export. Read the launch post.",
+      "bodyMarkdown": "Choose [HappyWan](https://www.sogni.ai/models/happywan) or 2–3× faster HappyWan Prime in Video to create 2–45 second 24 fps clips at 480p, 720p, or 1080p from text, first and last frames, or up to 50 images, 10 videos, and 10 audio clips — with native video editing and extension, MP4 or MOV output, and last-frame export. [Read the launch post](https://blog.sogni.ai/blogs/happywan-alibaba-video-generation/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.78.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-08T00:10:32.024Z",
+      "updatedAt": "2026-12-08T00:10:32.024Z"
+    },
     {
       "id": "2026-12-07-create-keep-original-dialogue-and-lip-sync-in-video-control-plus-personal-and-catalog",
       "url": "https://www.sogni.ai/changelog/2026-12-07-create-keep-original-dialogue-and-lip-sync-in-video-control-plus-personal-and-catalog",
@@ -2053,27 +2073,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-14T11:58:54.000Z",
       "updatedAt": "2026-09-14T11:58:54.000Z"
-    },
-    {
-      "id": "2026-09-14-create-dragging-a-3d-model-in-its-viewer-now-rotates-it-without-swiping-to-the-source",
-      "url": "https://www.sogni.ai/changelog/2026-09-14-create-dragging-a-3d-model-in-its-viewer-now-rotates-it-without-swiping-to-the-source",
-      "title": "Dragging a 3D model in its viewer now rotates it without swiping to the source image, on desktop and mobile",
-      "summary": "",
-      "bodyMarkdown": "Dragging a **3D model** in its viewer now rotates it without swiping to the source image, on desktop and mobile.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.26.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-14T11:58:53.000Z",
-      "updatedAt": "2026-09-14T11:58:53.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1My4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLWRyYWdnaW5nLWEtM2QtbW9kZWwtaW4taXRzLXZpZXdlci1ub3ctcm90YXRlcy1pdC13aXRob3V0LXN3aXBpbmctdG8tdGhlLXNvdXJjZSJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1NC4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLXVubGltaXRlZC1tZW1iZXJzLW5vdy1nZXQtZGVlcHNlZWstdjQtZmxhc2gtYXMtdGhlaXItcHJvbXB0LWFzc2lzdGFudC1hbmQtYWkifQ"
 }
