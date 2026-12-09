@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-08T22:16:18.920199+00:00",
+  "fetched_at": "2026-12-09T00:36:55.648516+00:00",
   "entries": [
     {
       "id": "2026-12-07-create-generate-edit-and-extend-45-second-native-audio-videos",
