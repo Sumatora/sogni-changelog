@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-09T22:19:06.576193+00:00",
+  "fetched_at": "2026-12-09T23:32:23.325763+00:00",
   "entries": [
+    {
+      "id": "2026-12-09-create-face-swap-clothing-swap-multi-face-swap-and-video-face-swap-workflows",
+      "url": "https://www.sogni.ai/changelog/2026-12-09-create-face-swap-clothing-swap-multi-face-swap-and-video-face-swap-workflows",
+      "title": "Face Swap, Clothing Swap, Multi Face Swap, and Video Face Swap workflows",
+      "summary": "Open any of the new one-step swap tiles from Home or Workflows to swap single or multiple faces in photos, transfer outfits from another photo or description, or swap a face in a video while keeping original motion and audio. Choose Standard on the Sogni Supernet or Premium for the sharpest likeness, with an optional Advanced drawer to pick a different model, adjust identity strength, or add instructions.",
+      "bodyMarkdown": "Open any of the new one-step swap tiles from **Home** or **Workflows** to swap single or multiple faces in photos, transfer outfits from another photo or description, or swap a face in a video while keeping original motion and audio. Choose **Standard** on the Sogni Supernet or **Premium** for the sharpest likeness, with an optional **Advanced** drawer to pick a different model, adjust identity strength, or add instructions.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.80.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-09T22:31:00.553Z",
+      "updatedAt": "2026-12-09T22:31:00.553Z"
+    },
     {
       "id": "2026-12-08-create-create-edit-and-extend-mature-45-second-videos",
       "url": "https://www.sogni.ai/changelog/2026-12-08-create-create-edit-and-extend-mature-45-second-videos",
@@ -2053,27 +2073,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-14T11:58:56.000Z",
       "updatedAt": "2026-09-14T11:58:56.000Z"
-    },
-    {
-      "id": "2026-09-14-create-make-a-3d-model-can-now-build-from-more-than-one-photo",
-      "url": "https://www.sogni.ai/changelog/2026-09-14-create-make-a-3d-model-can-now-build-from-more-than-one-photo",
-      "title": "Make a 3D model can now build from more than one photo",
-      "summary": "The photo you start from is the front; add the same object from its left side, its back and its right side — any of them — and Pixal3D reconstructs it from every angle instead of guessing the sides the front cannot show.",
-      "bodyMarkdown": "**Make a 3D model** can now build from more than one photo. The photo you start from is the front; add the same object from its left side, its back and its right side — any of them — and [Pixal3D](https://www.sogni.ai/models/pixal3d) reconstructs it from every angle instead of guessing the sides the front cannot show.\n\nFor a side view, turn the object so its own left (or right) side faces the camera. The detail levels are the same as with a single photo.\n\nThe Image to 3D tile opens its own settings panel, with the front photo and each optional side clearly labeled.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.26.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-14T11:58:55.000Z",
-      "updatedAt": "2026-09-14T11:58:55.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1NS4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLW1ha2UtYS0zZC1tb2RlbC1jYW4tbm93LWJ1aWxkLWZyb20tbW9yZS10aGFuLW9uZS1waG90byJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1Ni4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLXNvdW5kLXRvLXZpZGVvLWFycml2ZXMtb24tbWluaW1heC1oMyJ9"
 }
