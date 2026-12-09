@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-09T03:32:21.796835+00:00",
+  "fetched_at": "2026-12-09T04:32:19.306021+00:00",
   "entries": [
+    {
+      "id": "2026-12-08-create-create-edit-and-extend-mature-45-second-videos",
+      "url": "https://www.sogni.ai/changelog/2026-12-08-create-create-edit-and-extend-mature-45-second-videos",
+      "title": "Create, edit, and extend mature 45-second videos",
+      "summary": "With the Sensitive Content Filter turned off, choose HappyWan Uncensored or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a more permissive content policy. Review the live Premium Spark estimate before rendering. Read the launch post.",
+      "bodyMarkdown": "With the Sensitive Content Filter turned off, choose [HappyWan Uncensored](https://www.sogni.ai/models/happywan#uncensored) or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a more permissive content policy. Review the live Premium Spark estimate before rendering. [Read the launch post](https://blog.sogni.ai/blogs/happywan-alibaba-video-generation/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.79.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-09T03:54:22.855Z",
+      "updatedAt": "2026-12-09T03:54:22.855Z"
+    },
     {
       "id": "2026-12-07-create-generate-edit-and-extend-45-second-native-audio-videos",
       "url": "https://www.sogni.ai/changelog/2026-12-07-create-generate-edit-and-extend-45-second-native-audio-videos",
@@ -2053,27 +2073,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-14T11:58:55.000Z",
       "updatedAt": "2026-09-14T11:58:55.000Z"
-    },
-    {
-      "id": "2026-09-14-create-unlimited-members-now-get-deepseek-v4-flash-as-their-prompt-assistant-and-ai",
-      "url": "https://www.sogni.ai/changelog/2026-09-14-create-unlimited-members-now-get-deepseek-v4-flash-as-their-prompt-assistant-and-ai",
-      "title": "Unlimited members now get DeepSeek V4 Flash as their Prompt Assistant and AI Screenwriter",
-      "summary": "It is a massive model with far broader world knowledge and a sharper read of what a prompt is asking for, so expanded prompts and video scripts follow your idea more faithfully and fill in richer, more accurate detail. It switches on automatically whenever your Unlimited plan pays for the request, with the Sensitive Content Filter on or off, and it is included in your plan.",
-      "bodyMarkdown": "It is a massive model with far broader world knowledge and a sharper read of what a prompt is asking for, so expanded prompts and video scripts follow your idea more faithfully and fill in richer, more accurate detail. It switches on automatically whenever your Unlimited plan pays for the request, with the Sensitive Content Filter on or off, and it is included in your plan.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.26.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-14T11:58:54.000Z",
-      "updatedAt": "2026-09-14T11:58:54.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1NC4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLXVubGltaXRlZC1tZW1iZXJzLW5vdy1nZXQtZGVlcHNlZWstdjQtZmxhc2gtYXMtdGhlaXItcHJvbXB0LWFzc2lzdGFudC1hbmQtYWkifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1NS4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLW1ha2UtYS0zZC1tb2RlbC1jYW4tbm93LWJ1aWxkLWZyb20tbW9yZS10aGFuLW9uZS1waG90byJ9"
 }
