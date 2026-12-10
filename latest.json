@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-10T04:32:18.515430+00:00",
+  "fetched_at": "2026-12-10T05:32:27.459785+00:00",
   "entries": [
     {
       "id": "2026-12-09-create-face-swap-clothing-swap-multi-face-swap-and-video-face-swap-workflows",
@@ -26,8 +26,8 @@
       "id": "2026-12-08-create-create-edit-and-extend-mature-45-second-videos",
       "url": "https://www.sogni.ai/changelog/2026-12-08-create-create-edit-and-extend-mature-45-second-videos",
       "title": "Create, edit, and extend 45-second videos with HappyWan Uncensored",
-      "summary": "With the Sensitive Content Filter turned off, choose HappyWan Uncensored or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a more permissive content policy. Review the live Premium Spark estimate before rendering. Read the launch post.",
-      "bodyMarkdown": "With the Sensitive Content Filter turned off, choose [HappyWan Uncensored](https://www.sogni.ai/models/happywan#uncensored) or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a more permissive content policy. Review the live Premium Spark estimate before rendering. [Read the launch post](https://blog.sogni.ai/blogs/happywan-alibaba-video-generation/).",
+      "summary": "With the Sensitive Content Filter turned off, choose HappyWan Uncensored or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a more permissive content policy. Review the live Premium Spark estimate before rendering. Note (Dec 9): Mature-theme support on these uncensored tiers is still experimental and mostly only works consistently with First & Last Frame (FLF) right now while the models evolve; for reliable mature-theme results in the meantime, use Wan 3 Uncensored. Read the launch post.",
+      "bodyMarkdown": "With the Sensitive Content Filter turned off, choose [HappyWan Uncensored](https://www.sogni.ai/models/happywan#uncensored) or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a more permissive content policy. Review the live Premium Spark estimate before rendering. *Note (Dec 9): Mature-theme support on these uncensored tiers is still experimental and mostly only works consistently with First & Last Frame (FLF) right now while the models evolve; for reliable mature-theme results in the meantime, use [Wan 3 Uncensored](https://www.sogni.ai/models/wan-3-uncensored).* [Read the launch post](https://blog.sogni.ai/blogs/happywan-alibaba-video-generation/).",
       "type": "new",
       "audiences": [
         "artist"
@@ -40,7 +40,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-12-09T03:54:22.855Z",
-      "updatedAt": "2026-12-09T08:06:18.186Z"
+      "updatedAt": "2026-12-10T04:54:56.455Z"
     },
     {
       "id": "2026-12-07-create-generate-edit-and-extend-45-second-native-audio-videos",
