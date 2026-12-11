@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-11T07:32:17.135704+00:00",
+  "fetched_at": "2026-12-11T08:32:21.867693+00:00",
   "entries": [
     {
       "id": "2026-12-09-create-face-swap-clothing-swap-multi-face-swap-and-video-face-swap-workflows",
