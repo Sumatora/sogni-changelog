@@ -1,7 +1,47 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-14T19:32:20.869311+00:00",
+  "fetched_at": "2026-12-14T20:32:19.775175+00:00",
   "entries": [
+    {
+      "id": "2026-12-14-create-more-reliable-media-uploads-and-video-downloads",
+      "url": "https://www.sogni.ai/changelog/2026-12-14-create-more-reliable-media-uploads-and-video-downloads",
+      "title": "More reliable media uploads and video downloads",
+      "summary": "Reference images, videos, audio clips, and Persona photos automatically fall back to an alternate upload path if your network blocks direct uploads, and interrupted video saves now recover cleanly in verified chunks.",
+      "bodyMarkdown": "Reference images, videos, audio clips, and Persona photos automatically fall back to an alternate upload path if your network blocks direct uploads, and interrupted video saves now recover cleanly in verified chunks.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.80.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-14T20:29:11.319Z",
+      "updatedAt": "2026-12-14T20:29:11.319Z"
+    },
+    {
+      "id": "2026-12-14-create-lora-trigger-words-stay-intact-in-rewritten-prompts",
+      "url": "https://www.sogni.ai/changelog/2026-12-14-create-lora-trigger-words-stay-intact-in-rewritten-prompts",
+      "title": "LoRA trigger words stay intact in rewritten prompts",
+      "summary": "When you attach a catalog or Personal LoRA to MiniMax H3 video or image renders with prompt rewriting enabled, any trigger word you write in your prompt is preserved instead of being dropped.",
+      "bodyMarkdown": "When you attach a catalog or Personal LoRA to MiniMax H3 video or image renders with prompt rewriting enabled, any trigger word you write in your prompt is preserved instead of being dropped.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.80.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-14T20:29:11.319Z",
+      "updatedAt": "2026-12-14T20:29:11.319Z"
+    },
     {
       "id": "2026-12-09-create-face-swap-clothing-swap-multi-face-swap-and-video-face-swap-workflows",
       "url": "https://www.sogni.ai/changelog/2026-12-09-create-face-swap-clothing-swap-multi-face-swap-and-video-face-swap-workflows",
@@ -2033,47 +2073,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-15T11:58:58.000Z",
       "updatedAt": "2026-09-15T11:58:58.000Z"
-    },
-    {
-      "id": "2026-09-14-create-fasth3-two-stage-video-beta-is-available-at-768p-1080p-and-2k-including-sound",
-      "url": "https://www.sogni.ai/changelog/2026-09-14-create-fasth3-two-stage-video-beta-is-available-at-768p-1080p-and-2k-including-sound",
-      "title": "FastH3 two-stage video (Beta) is available at 768p, 1080p and 2K, including Sound to Video",
-      "summary": "Choose 2-stage 768p, 2-stage 1080p or 2-stage 2K in the Video Size widget in MiniMax H3's FastH3 settings. The two-stage refinement on our new FastH3 2K 2688P is twice the resolution of Standard 768p with higher quality while being a bit faster at the same price. Choose 1-stage 768p for native FastH3, or Custom to enter supported dimensions in either stage mode.",
-      "bodyMarkdown": "**FastH3 two-stage video (Beta)** is available at **768p, 1080p and 2K**, including Sound to Video. Choose **2-stage 768p**, **2-stage 1080p** or **2-stage 2K** in the **Video Size** widget in [MiniMax H3](https://www.sogni.ai/models/minimax-h3)'s FastH3 settings. The two-stage refinement on our new FastH3 2K 2688P is twice the resolution of Standard 768p with higher quality while being a bit faster at the same price. Choose **1-stage 768p** for native FastH3, or **Custom** to enter supported dimensions in either stage mode.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.26.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-14T11:58:57.000Z",
-      "updatedAt": "2026-09-14T11:58:57.000Z"
-    },
-    {
-      "id": "2026-09-14-create-sound-to-video-arrives-on-minimax-h3",
-      "url": "https://www.sogni.ai/changelog/2026-09-14-create-sound-to-video-arrives-on-minimax-h3",
-      "title": "Sound to Video arrives on MiniMax H3",
-      "summary": "Bring your own voice or audio clip and FastH3 generates the video to it — lips included — while the finished video keeps your audio exactly as it is.",
-      "bodyMarkdown": "**Sound to Video** arrives on [MiniMax H3](https://www.sogni.ai/models/minimax-h3). Bring your own voice or audio clip and **FastH3** generates the video to it — lips included — while the finished video keeps your audio exactly as it is.\n\nStart from the audio alone, add a starting frame, or add a starting and an ending frame. The clip length matches your audio automatically, up to 15 seconds. For the best lip sync, write the spoken words in the prompt's dialogue tags so the text matches what is said.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.26.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-14T11:58:56.000Z",
-      "updatedAt": "2026-09-14T11:58:56.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNFQxMTo1ODo1Ni4wMDBaIiwiaSI6IjIwMjYtMDktMTQtY3JlYXRlLXNvdW5kLXRvLXZpZGVvLWFycml2ZXMtb24tbWluaW1heC1oMyJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNVQxMTo1ODo1OC4wMDBaIiwiaSI6IjIwMjYtMDktMTUtY3JlYXRlLXdhbGxldC1hbmQtdGhlLXN1YnNjcmlwdGlvbi1kaWFsb2ctYWxzby1jaGVjay1mb3ItZXhpc3Rpbmctc3RyaXBlLWJpbGxpbmctd2hlbiJ9"
 }
