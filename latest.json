@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-14T23:32:19.822611+00:00",
+  "fetched_at": "2026-12-15T00:55:02.544717+00:00",
   "entries": [
+    {
+      "id": "2026-12-14-create-full-text-delivery-and-variation-control-in-speech",
+      "url": "https://www.sogni.ai/changelog/2026-12-14-create-full-text-delivery-and-variation-control-in-speech",
+      "title": "Full-text delivery and Variation control in Speech",
+      "summary": "In Speech under Voice Clone, turn on Full text before speaking so Qwen3-TTS reads each passage before speaking it for more natural pacing and emphasis (off by default, keeping existing voice-clone behavior unchanged). Across Qwen3-TTS voice modes, adjust the Variation slider from steadier delivery (lower values) to more variety (higher values), with a suggested default of 0.6 for full-text clones and 0.9 otherwise.",
+      "bodyMarkdown": "In **Speech** under **Voice Clone**, turn on **Full text before speaking** so [Qwen3-TTS](https://www.sogni.ai/models/qwen3-tts) reads each passage before speaking it for more natural pacing and emphasis (off by default, keeping existing voice-clone behavior unchanged). Across [Qwen3-TTS](https://www.sogni.ai/models/qwen3-tts) voice modes, adjust the **Variation** slider from steadier delivery (lower values) to more variety (higher values), with a suggested default of 0.6 for full-text clones and 0.9 otherwise.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.81.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-15T00:54:20.445Z",
+      "updatedAt": "2026-12-15T00:54:20.445Z"
+    },
     {
       "id": "2026-12-14-create-more-reliable-media-uploads-and-video-downloads",
       "url": "https://www.sogni.ai/changelog/2026-12-14-create-more-reliable-media-uploads-and-video-downloads",
@@ -27,7 +47,7 @@
       "url": "https://www.sogni.ai/changelog/2026-12-14-create-lora-trigger-words-stay-intact-in-rewritten-prompts",
       "title": "LoRA trigger words stay intact in rewritten prompts",
       "summary": "When you attach a catalog or Personal LoRA to MiniMax H3 video or image renders with prompt rewriting enabled, any trigger word you write in your prompt is preserved instead of being dropped.",
-      "bodyMarkdown": "When you attach a catalog or Personal LoRA to MiniMax H3 video or image renders with prompt rewriting enabled, any trigger word you write in your prompt is preserved instead of being dropped.",
+      "bodyMarkdown": "When you attach a catalog or Personal LoRA to [MiniMax H3](https://www.sogni.ai/models/minimax-h3) video or image renders with prompt rewriting enabled, any trigger word you write in your prompt is preserved instead of being dropped.",
       "type": "fixed",
       "audiences": [
         "artist"
@@ -40,7 +60,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-12-14T20:29:11.319Z",
-      "updatedAt": "2026-12-14T20:29:11.319Z"
+      "updatedAt": "2026-12-15T00:54:20.445Z"
     },
     {
       "id": "2026-12-09-create-face-swap-clothing-swap-multi-face-swap-and-video-face-swap-workflows",
@@ -2053,27 +2073,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-15T11:58:59.000Z",
       "updatedAt": "2026-09-15T11:58:59.000Z"
-    },
-    {
-      "id": "2026-09-15-create-wallet-and-the-subscription-dialog-also-check-for-existing-stripe-billing-when",
-      "url": "https://www.sogni.ai/changelog/2026-09-15-create-wallet-and-the-subscription-dialog-also-check-for-existing-stripe-billing-when",
-      "title": "Wallet and the subscription dialog also check for existing Stripe billing when plan access is unavailable, so…",
-      "summary": "Wallet and the subscription dialog also check for existing Stripe billing when plan access is unavailable, so you can manage or cancel it before starting another subscription.",
-      "bodyMarkdown": "Wallet and the subscription dialog also check for existing Stripe billing when plan access is unavailable, so you can manage or cancel it before starting another subscription.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.26.1",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-15T11:58:58.000Z",
-      "updatedAt": "2026-09-15T11:58:58.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNVQxMTo1ODo1OC4wMDBaIiwiaSI6IjIwMjYtMDktMTUtY3JlYXRlLXdhbGxldC1hbmQtdGhlLXN1YnNjcmlwdGlvbi1kaWFsb2ctYWxzby1jaGVjay1mb3ItZXhpc3Rpbmctc3RyaXBlLWJpbGxpbmctd2hlbiJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNVQxMTo1ODo1OS4wMDBaIiwiaSI6IjIwMjYtMDktMTUtY3JlYXRlLXRyaWFscy1hd2FpdGluZy1jYXJkLXZlcmlmaWNhdGlvbi1zdGF5LXZpc2libGUtaW4td2FsbGV0LWJpbGxpbmcifQ"
 }
