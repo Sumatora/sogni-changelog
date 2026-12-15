@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-15T21:32:19.589061+00:00",
+  "fetched_at": "2026-12-15T22:32:17.064748+00:00",
   "entries": [
     {
       "id": "2026-12-14-create-full-text-delivery-and-variation-control-in-speech",
