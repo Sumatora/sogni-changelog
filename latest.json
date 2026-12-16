@@ -1,7 +1,32 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-16T19:32:25.805537+00:00",
+  "fetched_at": "2026-12-16T20:32:20.707165+00:00",
   "entries": [
+    {
+      "id": "2026-12-16-create-krea-2-identity-edit-v2-general-edit-v2-and-dark-beast-v2",
+      "url": "https://www.sogni.ai/changelog/2026-12-16-create-krea-2-identity-edit-v2-general-edit-v2-and-dark-beast-v2",
+      "title": "Krea 2 Identity Edit V2, General Edit V2, and Dark Beast V2",
+      "summary": "Edit any photo faster and at lower cost in 8 steps on the Sogni Supernet with four new V2 models from Lars Bouaraba (conradlocke): choose Identity Edit V2 to place a person into a new scene, pose, outfit, or lighting—or build multi-angle character sheets—while keeping their likeness; choose General Edit V2 for plain-language removals, recolors, relighting, season changes, background swaps, sign text, and outfit or product edits; or switch to Dark Beast Identity Edit V2 and Dark Beast General Edit V2 (with the Sensitive Content Filter off) for uncensored, dramatic V2 edits on the Dark Beast base. Up to 2 reference images (scene first, person second), up to 2,048 px, full Krea 2 LoRA support, and covered by Unlimited fair use on Supernet workers. Read the launch post.",
+      "bodyMarkdown": "Edit any photo faster and at lower cost in 8 steps on the Sogni Supernet with four new V2 models from Lars Bouaraba (conradlocke): choose Identity Edit V2 to place a person into a new scene, pose, outfit, or lighting—or build multi-angle character sheets—while keeping their likeness; choose General Edit V2 for plain-language removals, recolors, relighting, season changes, background swaps, sign text, and outfit or product edits; or switch to Dark Beast Identity Edit V2 and Dark Beast General Edit V2 (with the Sensitive Content Filter off) for uncensored, dramatic V2 edits on the Dark Beast base. Up to 2 reference images (scene first, person second), up to 2,048 px, full Krea 2 LoRA support, and covered by Unlimited fair use on Supernet workers. [Read the launch post](https://blog.sogni.ai/blogs/krea-2-edit-v2/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.82.0",
+      "links": [
+        {
+          "label": "Krea 2 Identity Edit V2",
+          "url": "https://www.sogni.ai/models/krea-2-edit-v2"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-16T19:50:50.087Z",
+      "updatedAt": "2026-12-16T19:50:50.087Z"
+    },
     {
       "id": "2026-12-16-create-see-the-outcome-of-a-render-after-a-lost-connection",
       "url": "https://www.sogni.ai/changelog/2026-12-16-create-see-the-outcome-of-a-render-after-a-lost-connection",
@@ -76,11 +101,16 @@
         "create"
       ],
       "version": "1.81.1",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-12-16T03:55:13.841Z",
-      "updatedAt": "2026-12-16T03:55:13.841Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-12-14-create-full-text-delivery-and-variation-control-in-speech",
@@ -396,11 +426,16 @@
         "create"
       ],
       "version": "1.74.1",
-      "links": [],
+      "links": [
+        {
+          "label": "Seedance 2.0 Mini Uncensored",
+          "url": "https://www.sogni.ai/models/seedance-2-0#uncensored"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-12-02T04:09:10.471Z",
-      "updatedAt": "2026-12-02T09:50:26.676Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-12-01-create-special-rate-for-seedance-2-0-mini",
@@ -416,11 +451,16 @@
         "create"
       ],
       "version": "1.74.1",
-      "links": [],
+      "links": [
+        {
+          "label": "Seedance 2.0 Mini",
+          "url": "https://www.sogni.ai/models/seedance-2-0"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-12-02T04:09:10.471Z",
-      "updatedAt": "2026-12-02T09:50:26.676Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-12-01-create-set-your-own-strength-range-for-a-lora-you-imported",
@@ -456,11 +496,16 @@
         "create"
       ],
       "version": "1.73.0",
-      "links": [],
+      "links": [
+        {
+          "label": "Seedance 2.5 Flash",
+          "url": "https://www.sogni.ai/models/seedance-2-5#flash"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-12-01T08:22:09.307Z",
-      "updatedAt": "2026-12-01T08:22:09.307Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-28-create-sign-in-on-a-new-device",
@@ -556,11 +601,16 @@
         "create"
       ],
       "version": "1.70.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MOSS Image",
+          "url": "https://www.sogni.ai/models/moss-image"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-11-27T08:09:54.034Z",
-      "updatedAt": "2026-11-27T08:09:54.034Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-26-create-natural-face-speech-v2-for-minimax-h3",
@@ -576,11 +626,16 @@
         "create"
       ],
       "version": "1.70.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-11-27T08:07:36.800Z",
-      "updatedAt": "2026-11-27T08:07:36.800Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-25-create-seedance-2-5-flash-uncensored",
@@ -596,11 +651,16 @@
         "create"
       ],
       "version": "1.69.1",
-      "links": [],
+      "links": [
+        {
+          "label": "Seedance 2.5 Flash Uncensored",
+          "url": "https://www.sogni.ai/models/seedance-2-5#flash-uncensored"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-11-25T23:33:55.502Z",
-      "updatedAt": "2026-11-25T23:33:55.502Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-25-create-seedance-2-5-flash-generates-4-30-seconds-of-video-at-480p-or-720p-with-native-2",
@@ -656,11 +716,16 @@
         "create"
       ],
       "version": "1.67.0",
-      "links": [],
+      "links": [
+        {
+          "label": "Seedance 2.5",
+          "url": "https://www.sogni.ai/models/seedance-2-5"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-11-17T10:44:59.700Z",
-      "updatedAt": "2026-11-17T10:44:59.700Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-16-create-2k-for-minimax-h3-prism",
@@ -676,11 +741,16 @@
         "create"
       ],
       "version": "1.66.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3 Prism",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-11-17T04:06:47.876Z",
-      "updatedAt": "2026-11-17T06:51:51.886Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-15-create-platform-changelog-and-email-alerts",
@@ -805,11 +875,16 @@
         "create"
       ],
       "version": "1.62.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3 Prism",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-11-15T04:44:06.491Z",
-      "updatedAt": "2026-11-15T04:44:06.491Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-13-create-meet-seedream-5-5-uncensored",
@@ -999,11 +1074,16 @@
         "create"
       ],
       "version": "1.53.0",
-      "links": [],
+      "links": [
+        {
+          "label": "Seedance 2.5",
+          "url": "https://www.sogni.ai/models/seedance-2-5"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-11-03T11:59:54.000Z",
-      "updatedAt": "2026-11-15T22:32:40.886Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-02-create-seamless-continuations-keep-your-people-and-your-place",
@@ -1244,11 +1324,16 @@
         "create"
       ],
       "version": "1.46.1",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-22T11:59:42.000Z",
-      "updatedAt": "2026-10-22T11:59:42.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-22-create-extend-your-image-to-fit-your-video",
@@ -1286,6 +1371,10 @@
       "version": "1.45.0",
       "links": [
         {
+          "label": "Seedream 5.0 Pro Uncensored",
+          "url": "https://www.sogni.ai/models/seedream-5-0-pro-uncensored"
+        },
+        {
           "label": "Docs",
           "url": "https://docs.sogni.ai/models/seedream-5-0-pro-uncensored/"
         }
@@ -1293,7 +1382,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-22T11:59:40.000Z",
-      "updatedAt": "2026-11-13T02:01:51.089Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-21-create-extend-a-video-with-minimax-h3",
@@ -1309,11 +1398,16 @@
         "create"
       ],
       "version": "1.44.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-21T11:59:39.000Z",
-      "updatedAt": "2026-10-21T11:59:39.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-21-create-use-photos-of-real-people-in-seedance-2-5-and-seedance-2-0",
@@ -1331,6 +1425,14 @@
       "version": "1.43.0",
       "links": [
         {
+          "label": "Seedance 2.5",
+          "url": "https://www.sogni.ai/models/seedance-2-5"
+        },
+        {
+          "label": "Seedance 2.0",
+          "url": "https://www.sogni.ai/models/seedance-2-0"
+        },
+        {
           "label": "Blog article",
           "url": "https://blog.sogni.ai/blogs/seedance-uncensored/"
         }
@@ -1338,7 +1440,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-21T11:59:38.000Z",
-      "updatedAt": "2026-11-13T02:01:51.089Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-21-create-keep-your-whole-image-in-a-video",
@@ -1374,11 +1476,16 @@
         "create"
       ],
       "version": "1.41.0",
-      "links": [],
+      "links": [
+        {
+          "label": "Seedance 2.5",
+          "url": "https://www.sogni.ai/models/seedance-2-5"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-20T11:59:36.000Z",
-      "updatedAt": "2026-10-20T11:59:36.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-20-create-minimax-h3-in-clip-mixer",
@@ -1394,11 +1501,16 @@
         "create"
       ],
       "version": "1.40.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-20T11:59:35.000Z",
-      "updatedAt": "2026-10-20T11:59:35.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-20-create-keep-every-take",
@@ -1474,11 +1586,16 @@
         "create"
       ],
       "version": "1.39.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-19T11:59:31.000Z",
-      "updatedAt": "2026-10-19T11:59:31.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-19-create-action-speed-slider-for-minimax-h3",
@@ -1494,11 +1611,16 @@
         "create"
       ],
       "version": "1.39.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-19T11:59:30.000Z",
-      "updatedAt": "2026-10-19T11:59:30.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-19-create-five-new-moss-image-loras",
@@ -1536,6 +1658,14 @@
       "version": "1.37.0",
       "links": [
         {
+          "label": "Seedance 2.5 Uncensored",
+          "url": "https://www.sogni.ai/models/seedance-2-5#uncensored"
+        },
+        {
+          "label": "Seedance 2.0 Mini Uncensored",
+          "url": "https://www.sogni.ai/models/seedance-2-0#uncensored"
+        },
+        {
           "label": "Blog article",
           "url": "https://blog.sogni.ai/blogs/seedance-uncensored/"
         }
@@ -1543,7 +1673,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-19T11:59:28.000Z",
-      "updatedAt": "2026-11-13T02:01:51.089Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-18-create-create-with-moss-image-sft",
@@ -1561,6 +1691,10 @@
       "version": "1.36.0",
       "links": [
         {
+          "label": "MOSS-Image SFT",
+          "url": "https://www.sogni.ai/models/moss-image"
+        },
+        {
           "label": "Docs",
           "url": "https://docs.sogni.ai/models/moss-image/"
         }
@@ -1568,7 +1702,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-18T11:59:27.000Z",
-      "updatedAt": "2026-11-13T02:01:51.089Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-18-create-layout-composer",
@@ -1586,14 +1720,14 @@
       "version": "1.36.0",
       "links": [
         {
-          "label": "Blog article",
+          "label": "Layout Composer",
           "url": "https://blog.sogni.ai/blogs/layout-composer/"
         }
       ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-18T11:59:26.000Z",
-      "updatedAt": "2026-11-13T02:01:51.089Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-16-create-meet-flux-3-image-klein",
@@ -1611,6 +1745,10 @@
       "version": "1.35.0",
       "links": [
         {
+          "label": "FLUX 3 Image Klein",
+          "url": "https://www.sogni.ai/models/flux-3-image-klein"
+        },
+        {
           "label": "Blog article",
           "url": "https://blog.sogni.ai/blogs/flux-3-image-klein-vs-turbo-models/"
         },
@@ -1622,7 +1760,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-16T11:59:25.000Z",
-      "updatedAt": "2026-11-13T02:01:51.089Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-16-create-fast-up-to-4k",
@@ -1680,6 +1818,10 @@
       "version": "1.35.0",
       "links": [
         {
+          "label": "Edit by box",
+          "url": "https://docs.sogni.ai/models/flux-3-image-klein/#layout-boxes"
+        },
+        {
           "label": "Blog article",
           "url": "https://blog.sogni.ai/blogs/flux-3-image-klein-copy-the-prompt/"
         }
@@ -1687,7 +1829,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-16T11:59:22.000Z",
-      "updatedAt": "2026-11-13T02:01:51.089Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-16-create-bring-your-own-klein-loras",
@@ -1743,11 +1885,16 @@
         "create"
       ],
       "version": "1.34.0",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-10-07T11:59:19.000Z",
-      "updatedAt": "2026-10-07T11:59:19.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-10-04-create-pick-the-ai-that-writes-your-prompts",
@@ -1845,6 +1992,10 @@
       "version": "1.32.0",
       "links": [
         {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        },
+        {
           "label": "Blog article",
           "url": "https://blog.sogni.ai/blogs/minimax-h3-keyframes/"
         }
@@ -1852,7 +2003,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-09-27T11:59:14.000Z",
-      "updatedAt": "2026-11-13T02:01:51.089Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
@@ -1868,11 +2019,16 @@
         "create"
       ],
       "version": "1.31.3",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-09-26T11:59:13.000Z",
-      "updatedAt": "2026-09-26T11:59:13.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
@@ -1908,11 +2064,16 @@
         "create"
       ],
       "version": "1.30.1",
-      "links": [],
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-09-23T11:59:11.000Z",
-      "updatedAt": "2026-09-23T11:59:11.000Z"
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-09-23-create-loras-on-sound-to-video",
@@ -2053,27 +2214,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-21T11:59:04.000Z",
       "updatedAt": "2026-09-21T11:59:04.000Z"
-    },
-    {
-      "id": "2026-09-20-create-continue-this-video",
-      "url": "https://www.sogni.ai/changelog/2026-09-20-create-continue-this-video",
-      "title": "Continue this video",
-      "summary": "Every finished video now has Continue this video… in its menu. It takes the video's exact last frame at full resolution and sets it as the starting frame of a new clip, so your next shot picks up right where the last one ended. It opens on the model the video was made with, with your original prompt ready to edit: describe what happens next. Any video model that takes a starting frame can continue it.",
-      "bodyMarkdown": "Every finished video now has **Continue this video…** in its menu. It takes the video's exact last frame at full resolution and sets it as the starting frame of a new clip, so your next shot picks up right where the last one ended. It opens on the model the video was made with, with your original prompt ready to edit: describe what happens next. Any video model that takes a starting frame can continue it.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.29.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-20T11:59:03.000Z",
-      "updatedAt": "2026-09-20T11:59:03.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yMFQxMTo1OTowMy4wMDBaIiwiaSI6IjIwMjYtMDktMjAtY3JlYXRlLWNvbnRpbnVlLXRoaXMtdmlkZW8ifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yMVQxMTo1OTowNC4wMDBaIiwiaSI6IjIwMjYtMDktMjEtY3JlYXRlLWltYWdlLXRvLWltYWdlLXN0cmVuZ3RoLWFuZC1lbmhhbmNlbWVudC1zZWVkcy1ub3ctcHJlc2VydmUtYW4tZXhwbGljaXQtdmFsdWUtb2YifQ"
 }
