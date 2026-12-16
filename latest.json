@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-16T03:39:30.462904+00:00",
+  "fetched_at": "2026-12-16T04:32:18.963957+00:00",
   "entries": [
+    {
+      "id": "2026-12-15-create-cheaper-faster-minimax-h3-reference-to-video-with-a-reference-video",
+      "url": "https://www.sogni.ai/changelog/2026-12-15-create-cheaper-faster-minimax-h3-reference-to-video-with-a-reference-video",
+      "title": "Cheaper, faster MiniMax H3 Reference to Video with a reference video",
+      "summary": "Reference-video input now bills at your selected tier’s own base output rate instead of the flat Standard rate — cutting input-video cost by 37.5–40% on Balanced and Prism and by 40–62.5% on LightX2V Turbo and FastH3 Reference (including 2-stage 768p, 1080p, and 2K) — alongside faster renders across reference-video jobs.",
+      "bodyMarkdown": "Reference-video input now bills at your selected tier’s own base output rate instead of the flat Standard rate — cutting input-video cost by 37.5–40% on Balanced and Prism and by 40–62.5% on LightX2V Turbo and FastH3 Reference (including 2-stage 768p, 1080p, and 2K) — alongside faster renders across reference-video jobs.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.81.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-16T03:55:13.841Z",
+      "updatedAt": "2026-12-16T03:55:13.841Z"
+    },
     {
       "id": "2026-12-14-create-full-text-delivery-and-variation-control-in-speech",
       "url": "https://www.sogni.ai/changelog/2026-12-14-create-full-text-delivery-and-variation-control-in-speech",
@@ -2053,27 +2073,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-18T11:59:00.000Z",
       "updatedAt": "2026-09-18T11:59:00.000Z"
-    },
-    {
-      "id": "2026-09-15-create-trials-awaiting-card-verification-stay-visible-in-wallet-billing",
-      "url": "https://www.sogni.ai/changelog/2026-09-15-create-trials-awaiting-card-verification-stay-visible-in-wallet-billing",
-      "title": "Trials awaiting card verification stay visible in Wallet & Billing",
-      "summary": "See why Unlimited access has not started, manage billing, start a paid plan, or cancel the trial. AI Screenwriter also points affected accounts to their billing controls when payment cannot be authorized.",
-      "bodyMarkdown": "See why Unlimited access has not started, manage billing, start a paid plan, or cancel the trial. AI Screenwriter also points affected accounts to their billing controls when payment cannot be authorized.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.26.1",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-15T11:58:59.000Z",
-      "updatedAt": "2026-09-15T11:58:59.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0xNVQxMTo1ODo1OS4wMDBaIiwiaSI6IjIwMjYtMDktMTUtY3JlYXRlLXRyaWFscy1hd2FpdGluZy1jYXJkLXZlcmlmaWNhdGlvbi1zdGF5LXZpc2libGUtaW4td2FsbGV0LWJpbGxpbmcifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0xOFQxMTo1OTowMC4wMDBaIiwiaSI6IjIwMjYtMDktMTgtY3JlYXRlLXJlZmVyZW5jZS10by12aWRlby1vbi1zdGFuZGFyZC1hbmQtYmFsYW5jZWQtbm93LWRlZmF1bHRzLXRvLTItc3RhZ2UtNzY4cC1iZXRhIn0"
 }
