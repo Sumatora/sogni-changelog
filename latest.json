@@ -1,7 +1,67 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-16T11:32:26.170107+00:00",
+  "fetched_at": "2026-12-16T12:20:13.056135+00:00",
   "entries": [
+    {
+      "id": "2026-12-16-create-see-the-outcome-of-a-render-after-a-lost-connection",
+      "url": "https://www.sogni.ai/changelog/2026-12-16-create-see-the-outcome-of-a-render-after-a-lost-connection",
+      "title": "See the outcome of a render after a lost connection",
+      "summary": "The creation timeline now catches up when Sogni recovers a result, cancellation or timeout without a final live update.",
+      "bodyMarkdown": "The creation timeline now catches up when Sogni recovers a result, cancellation or timeout without a final live update.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.81.2",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-16T12:06:46.926Z",
+      "updatedAt": "2026-12-16T12:06:46.926Z"
+    },
+    {
+      "id": "2026-12-16-create-review-a-rewritten-prompt-before-spending-spark",
+      "url": "https://www.sogni.ai/changelog/2026-12-16-create-review-a-rewritten-prompt-before-spending-spark",
+      "title": "Review a rewritten prompt before spending Spark",
+      "summary": "If you chose to review the prompt, changing that setting while AI Screenwriter or Prompt Enhancer is writing no longer sends the current rewrite straight to rendering.",
+      "bodyMarkdown": "If you chose to review the prompt, changing that setting while AI Screenwriter or Prompt Enhancer is writing no longer sends the current rewrite straight to rendering.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.81.2",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-16T12:06:46.926Z",
+      "updatedAt": "2026-12-16T12:06:46.926Z"
+    },
+    {
+      "id": "2026-12-16-create-check-the-cost-of-a-video-before-buying-spark",
+      "url": "https://www.sogni.ai/changelog/2026-12-16-create-check-the-cost-of-a-video-before-buying-spark",
+      "title": "Check the cost of a video before buying Spark",
+      "summary": "When you need more Premium Spark for a third-party video model such as Wan 3, the pack picker now shows the estimated cost for your settings when available. The image and video counts on regular Spark packs apply to Supernet models only.",
+      "bodyMarkdown": "When you need more Premium Spark for a third-party video model such as [Wan 3](https://www.sogni.ai/models/wan-3), the pack picker now shows the estimated cost for your settings when available. The image and video counts on regular Spark packs apply to Supernet models only.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.81.2",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-16T12:06:46.926Z",
+      "updatedAt": "2026-12-16T12:06:46.926Z"
+    },
     {
       "id": "2026-12-15-create-cheaper-faster-minimax-h3-reference-to-video-with-a-reference-video",
       "url": "https://www.sogni.ai/changelog/2026-12-15-create-cheaper-faster-minimax-h3-reference-to-video-with-a-reference-video",
@@ -2013,67 +2073,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-20T11:59:03.000Z",
       "updatedAt": "2026-09-20T11:59:03.000Z"
-    },
-    {
-      "id": "2026-09-20-create-add-to-clip-mixer",
-      "url": "https://www.sogni.ai/changelog/2026-09-20-create-add-to-clip-mixer",
-      "title": "Add to Clip Mixer",
-      "summary": "Send any finished video straight to the Clip Mixer's timeline from its menu, then join a clip and its continuation, add transitions and music, and export one video.",
-      "bodyMarkdown": "Send any finished video straight to the Clip Mixer's timeline from its menu, then join a clip and its continuation, add transitions and music, and export one video.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.29.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-20T11:59:02.000Z",
-      "updatedAt": "2026-09-20T11:59:02.000Z"
-    },
-    {
-      "id": "2026-09-18-create-reference-to-video-in-2k",
-      "url": "https://www.sogni.ai/changelog/2026-09-18-create-reference-to-video-in-2k",
-      "title": "Reference to Video in 2K",
-      "summary": "MiniMax H3 Reference to Video now delivers 2K (2688×1536), with up to 9 reference images, 3 reference videos and 3 audio clips in one clip. Pick 2-stage 2K (Beta) in the Video Size widget on the Standard or Balanced tier, or choose the new FastH3 tier in Reference to Video, which is 2-stage 1080p and 2K with Balanced rendering the first pass: the tier renders the reference pass at the 768p canvas with all your references and FastH3 refines the enlargement to full 2K.",
-      "bodyMarkdown": "[MiniMax H3](https://www.sogni.ai/models/minimax-h3) Reference to Video now delivers **2K (2688×1536)**, with up to 9 reference images, 3 reference videos and 3 audio clips in one clip. Pick **2-stage 2K (Beta)** in the **Video Size** widget on the Standard or Balanced tier, or choose the new **FastH3** tier in Reference to Video, which is 2-stage 1080p and 2K with Balanced rendering the first pass: the tier renders the reference pass at the 768p canvas with all your references and FastH3 refines the enlargement to full 2K.\n\n2K comes out crisp and amazingly detailed, and a generation can take 30 minutes or more. **2-stage 1080p** (1920×1088) sits beside it.\n\n2K costs 28 Spark/s ($0.14) on Standard and 26 Spark/s ($0.13) on Balanced and the FastH3 tier; 1080p costs 22 and 16 Spark/s. Reference video on 2K output is 26 Spark/s ($0.13). [See the latest 2K samples](https://www.sogni.ai/models/minimax-h3).",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.28.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-18T11:59:01.000Z",
-      "updatedAt": "2026-09-18T11:59:01.000Z"
-    },
-    {
-      "id": "2026-09-18-create-reference-to-video-on-standard-and-balanced-now-defaults-to-2-stage-768p-beta",
-      "url": "https://www.sogni.ai/changelog/2026-09-18-create-reference-to-video-on-standard-and-balanced-now-defaults-to-2-stage-768p-beta",
-      "title": "Reference to Video on Standard and Balanced now defaults to 2-stage 768p (Beta), at the same price as 1-stage…",
-      "summary": "Reference to Video on Standard and Balanced now defaults to 2-stage 768p (Beta), at the same price as 1-stage 768p, which stays one click away. Two-stage renders have better quality and run on more GPUs, which eases the GPU queue for Reference to Video, one of our most popular ways to make a video. Reference to Video now opens on Balanced at 2-stage 768p.",
-      "bodyMarkdown": "**Reference to Video on Standard and Balanced now defaults to 2-stage 768p (Beta)**, at the same price as 1-stage 768p, which stays one click away. Two-stage renders have better quality and run on more GPUs, which eases the GPU queue for Reference to Video, one of our most popular ways to make a video. Reference to Video now opens on Balanced at 2-stage 768p.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.28.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-18T11:59:00.000Z",
-      "updatedAt": "2026-09-18T11:59:00.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0xOFQxMTo1OTowMC4wMDBaIiwiaSI6IjIwMjYtMDktMTgtY3JlYXRlLXJlZmVyZW5jZS10by12aWRlby1vbi1zdGFuZGFyZC1hbmQtYmFsYW5jZWQtbm93LWRlZmF1bHRzLXRvLTItc3RhZ2UtNzY4cC1iZXRhIn0"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yMFQxMTo1OTowMy4wMDBaIiwiaSI6IjIwMjYtMDktMjAtY3JlYXRlLWNvbnRpbnVlLXRoaXMtdmlkZW8ifQ"
 }
