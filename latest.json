@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-18T18:32:23.370906+00:00",
+  "fetched_at": "2026-12-18T19:32:19.510417+00:00",
   "entries": [
     {
       "id": "2026-12-16-create-krea-2-identity-edit-v2-general-edit-v2-and-dark-beast-v2",
@@ -196,8 +196,8 @@
       "id": "2026-12-08-create-create-edit-and-extend-mature-45-second-videos",
       "url": "https://www.sogni.ai/changelog/2026-12-08-create-create-edit-and-extend-mature-45-second-videos",
       "title": "Create, edit, and extend 45-second videos with HappyWan Uncensored",
-      "summary": "With the Sensitive Content Filter turned off, choose HappyWan Uncensored or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a looser-guardrail variant of HappyWan. Review the live Premium Spark estimate before rendering. Note: These uncensored tiers are brand-new looser-guardrail variants rather than fully uncensored models like Wan 3 Uncensored. For mature themes, stick to First & Last Frame (FLF) mode, because in other modes the provider may heavily tone down or override your prompt (outside Sogni’s control; we are sending reports to them). For most mature generations today we strongly recommend Wan 3 Uncensored, and using these tiers for mature scenes is at your own risk. Read the launch post.",
-      "bodyMarkdown": "With the Sensitive Content Filter turned off, choose [HappyWan Uncensored](https://www.sogni.ai/models/happywan-uncensored) or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a looser-guardrail variant of [HappyWan](https://www.sogni.ai/models/happywan). Review the live Premium Spark estimate before rendering. *Note: These uncensored tiers are brand-new looser-guardrail variants rather than fully uncensored models like [Wan 3 Uncensored](https://www.sogni.ai/models/wan-3-uncensored). For mature themes, stick to First & Last Frame (FLF) mode, because in other modes the provider may heavily tone down or override your prompt (outside Sogni’s control; we are sending reports to them). For most mature generations today we strongly recommend [Wan 3 Uncensored](https://www.sogni.ai/models/wan-3-uncensored), and using these tiers for mature scenes is at your own risk.* [Read the launch post](https://blog.sogni.ai/blogs/happywan-alibaba-video-generation/).",
+      "summary": "With the Sensitive Content Filter turned off, choose HappyWan Uncensored or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a looser-guardrail variant of HappyWan. Review the live Premium Spark estimate before rendering. Note: These tiers are newer looser-guardrail variants of HappyWan rather than fully uncensored models like Wan 3 Uncensored. For mature themes, First & Last Frame (FLF) mode gives the most consistent results; in other modes the provider may tone down or override your prompt (outside Sogni’s control; we are sending reports to them). For most mature generations, we recommend Wan 3 Uncensored. Read the launch post.",
+      "bodyMarkdown": "With the Sensitive Content Filter turned off, choose [HappyWan Uncensored](https://www.sogni.ai/models/happywan-uncensored) or 2–3× faster HappyWan Prime Uncensored in Video for the same 2–45 second 24 fps clips, 21:9 ultrawide framing, first and last frames, up to 50 images / 10 videos / 10 audio clips, and native video editing and extension on a looser-guardrail variant of [HappyWan](https://www.sogni.ai/models/happywan). Review the live Premium Spark estimate before rendering. *Note: These tiers are newer looser-guardrail variants of [HappyWan](https://www.sogni.ai/models/happywan) rather than fully uncensored models like [Wan 3 Uncensored](https://www.sogni.ai/models/wan-3-uncensored). For mature themes, First & Last Frame (FLF) mode gives the most consistent results; in other modes the provider may tone down or override your prompt (outside Sogni’s control; we are sending reports to them). For most mature generations, we recommend [Wan 3 Uncensored](https://www.sogni.ai/models/wan-3-uncensored).* [Read the launch post](https://blog.sogni.ai/blogs/happywan-alibaba-video-generation/).",
       "type": "new",
       "audiences": [
         "artist"
@@ -210,7 +210,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-12-09T03:54:22.855Z",
-      "updatedAt": "2026-12-17T22:49:37.955Z"
+      "updatedAt": "2026-12-18T18:59:38.256Z"
     },
     {
       "id": "2026-12-07-create-generate-edit-and-extend-45-second-native-audio-videos",
