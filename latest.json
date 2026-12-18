@@ -1,7 +1,32 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-18T19:41:00.907062+00:00",
+  "fetched_at": "2026-12-18T20:32:32.471181+00:00",
   "entries": [
+    {
+      "id": "2026-12-18-create-make-seamless-patterns-in-sogni-infinity",
+      "url": "https://www.sogni.ai/changelog/2026-12-18-create-make-seamless-patterns-in-sogni-infinity",
+      "title": "Make seamless patterns in Sogni Infinity",
+      "summary": "Open Seamless Patterns under Image on Home to turn a prompt or photo into repeating wallpaper. Wrap a landscape from left to right, sharpen a print up to 2K, or animate a looping pattern with MiniMax H3. See the examples.",
+      "bodyMarkdown": "Open **Seamless Patterns** under **Image** on Home to turn a prompt or photo into repeating wallpaper. Wrap a landscape from left to right, sharpen a print up to 2K, or animate a looping pattern with [MiniMax H3](https://www.sogni.ai/models/minimax-h3). [See the examples](https://blog.sogni.ai/blogs/seamless-tiling/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.83.0",
+      "links": [
+        {
+          "label": "Sogni Infinity",
+          "url": "https://infinity.sogni.ai/?studio=patterns"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-18T19:42:45.960Z",
+      "updatedAt": "2026-12-18T19:42:45.960Z"
+    },
     {
       "id": "2026-12-16-create-krea-2-identity-edit-v2-general-edit-v2-and-dark-beast-v2",
       "url": "https://www.sogni.ai/changelog/2026-12-16-create-krea-2-identity-edit-v2-general-edit-v2-and-dark-beast-v2",
@@ -2194,27 +2219,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-21T11:59:05.000Z",
       "updatedAt": "2026-09-21T11:59:05.000Z"
-    },
-    {
-      "id": "2026-09-21-create-image-to-image-strength-and-enhancement-seeds-now-preserve-an-explicit-value-of",
-      "url": "https://www.sogni.ai/changelog/2026-09-21-create-image-to-image-strength-and-enhancement-seeds-now-preserve-an-explicit-value-of",
-      "title": "Image-to-image strength and enhancement seeds now preserve an explicit value of zero",
-      "summary": "",
-      "bodyMarkdown": "Image-to-image strength and enhancement seeds now preserve an explicit value of zero.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.29.1",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-21T11:59:04.000Z",
-      "updatedAt": "2026-09-21T11:59:04.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yMVQxMTo1OTowNC4wMDBaIiwiaSI6IjIwMjYtMDktMjEtY3JlYXRlLWltYWdlLXRvLWltYWdlLXN0cmVuZ3RoLWFuZC1lbmhhbmNlbWVudC1zZWVkcy1ub3ctcHJlc2VydmUtYW4tZXhwbGljaXQtdmFsdWUtb2YifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yMVQxMTo1OTowNS4wMDBaIiwiaSI6IjIwMjYtMDktMjEtY3JlYXRlLXdlYnAtaW1hZ2UtZXhwb3J0cyJ9"
 }
