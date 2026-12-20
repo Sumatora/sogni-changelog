@@ -1,7 +1,57 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-20T00:32:27.380176+00:00",
+  "fetched_at": "2026-12-20T01:32:23.922948+00:00",
   "entries": [
+    {
+      "id": "2026-12-19-create-seedance-2-6-uncensored",
+      "url": "https://www.sogni.ai/changelog/2026-12-19-create-seedance-2-6-uncensored",
+      "title": "Seedance 2.6 Uncensored",
+      "summary": "the same 4–30 second clips at 720p, 1080p, or 4K with native audio, with the Sensitive Content Filter turned off. Read the launch post.",
+      "bodyMarkdown": "the same 4–30 second clips at 720p, 1080p, or 4K with native audio, with the Sensitive Content Filter turned off. [Read the launch post](https://blog.sogni.ai/blogs/seedance-2-6/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.84.0",
+      "links": [
+        {
+          "label": "Seedance 2.6 Uncensored",
+          "url": "https://www.sogni.ai/models/seedance-2-6#uncensored"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-20T01:02:30.082Z",
+      "updatedAt": "2026-12-20T01:02:30.082Z"
+    },
+    {
+      "id": "2026-12-19-create-make-4-30-second-videos-with-sound-in-seedance-2-6",
+      "url": "https://www.sogni.ai/changelog/2026-12-19-create-make-4-30-second-videos-with-sound-in-seedance-2-6",
+      "title": "Make 4–30 second videos with sound in Seedance 2.6",
+      "summary": "ByteDance's newest Seedance model renders 720p, 1080p, or native 4K at 24 fps, and characters speak quoted lines with matching lip movement in 11 languages. In Reference to Video, build a clip from up to 30 images, 10 videos, and 10 audio clips, edit a clip while keeping everything you don't ask to change, or extend it forward or backward. The editor shows the Premium Spark price before you render. Read the launch post.",
+      "bodyMarkdown": "ByteDance's newest Seedance model renders 720p, 1080p, or native 4K at 24 fps, and characters speak quoted lines with matching lip movement in 11 languages. In Reference to Video, build a clip from up to 30 images, 10 videos, and 10 audio clips, edit a clip while keeping everything you don't ask to change, or extend it forward or backward. The editor shows the Premium Spark price before you render. [Read the launch post](https://blog.sogni.ai/blogs/seedance-2-6/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.84.0",
+      "links": [
+        {
+          "label": "Seedance 2.6",
+          "url": "https://www.sogni.ai/models/seedance-2-6"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-20T01:02:30.082Z",
+      "updatedAt": "2026-12-20T01:02:30.082Z"
+    },
     {
       "id": "2026-12-18-create-make-seamless-patterns-in-sogni-infinity",
       "url": "https://www.sogni.ai/changelog/2026-12-18-create-make-seamless-patterns-in-sogni-infinity",
@@ -2179,47 +2229,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-22T11:59:07.000Z",
       "updatedAt": "2026-09-22T11:59:07.000Z"
-    },
-    {
-      "id": "2026-09-22-create-submit-another-video-without-opening-a-new-tab",
-      "url": "https://www.sogni.ai/changelog/2026-09-22-create-submit-another-video-without-opening-a-new-tab",
-      "title": "Submit another video without opening a new tab",
-      "summary": "Imagine becomes available again once submission finishes, even while your previous video is queued or rendering. Progress appears below the button, and earlier jobs remain in Recent Projects. Your plan's queue and concurrency limits still apply.",
-      "bodyMarkdown": "Imagine becomes available again once submission finishes, even while your previous video is queued or rendering. Progress appears below the button, and earlier jobs remain in Recent Projects. Your plan's queue and concurrency limits still apply.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.29.2",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-22T11:59:06.000Z",
-      "updatedAt": "2026-09-22T11:59:06.000Z"
-    },
-    {
-      "id": "2026-09-21-create-webp-image-exports",
-      "url": "https://www.sogni.ai/changelog/2026-09-21-create-webp-image-exports",
-      "title": "WebP image exports",
-      "summary": "Choose WebP alongside JPG and PNG in Advanced image settings.",
-      "bodyMarkdown": "Choose WebP alongside JPG and PNG in Advanced image settings.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.29.1",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-21T11:59:05.000Z",
-      "updatedAt": "2026-09-21T11:59:05.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yMVQxMTo1OTowNS4wMDBaIiwiaSI6IjIwMjYtMDktMjEtY3JlYXRlLXdlYnAtaW1hZ2UtZXhwb3J0cyJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yMlQxMTo1OTowNy4wMDBaIiwiaSI6IjIwMjYtMDktMjItY3JlYXRlLXZpZGVvLXJlZmVyZW5jZS1wcmljaW5nLWFuZC1lc3RpbWF0ZXMifQ"
 }
