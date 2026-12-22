@@ -1,7 +1,77 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-22T03:50:52.862083+00:00",
+  "fetched_at": "2026-12-22T05:32:22.868957+00:00",
   "entries": [
+    {
+      "id": "2026-12-21-create-track-and-retry-recast-videos",
+      "url": "https://www.sogni.ai/changelog/2026-12-21-create-track-and-retry-recast-videos",
+      "title": "Track and retry Recast videos",
+      "summary": "Open Your takes to see elapsed time and whether you can cancel a render. You can reuse the settings for another try or report a problem directly from the take.",
+      "bodyMarkdown": "Open Your takes to see elapsed time and whether you can cancel a render. You can reuse the settings for another try or report a problem directly from the take.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.85.0",
+      "links": [
+        {
+          "label": "Recast",
+          "url": "https://recast.sogni.ai/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-22T04:36:13.005Z",
+      "updatedAt": "2026-12-22T04:36:13.005Z"
+    },
+    {
+      "id": "2026-12-21-create-meet-spotlight-in-sogni-create",
+      "url": "https://www.sogni.ai/changelog/2026-12-21-create-meet-spotlight-in-sogni-create",
+      "title": "Meet Spotlight in Sogni Create",
+      "summary": "Open Spotlight from Home or your account menu to watch short demos, browse new releases and try the featured tools. You can turn off automatic invitations and open Spotlight whenever you like.",
+      "bodyMarkdown": "Open Spotlight from Home or your account menu to watch short demos, browse new releases and try the featured tools. You can turn off automatic invitations and open Spotlight whenever you like.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.85.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-22T04:36:13.005Z",
+      "updatedAt": "2026-12-22T04:36:13.005Z"
+    },
+    {
+      "id": "2026-12-21-create-make-a-christmas-or-new-year-video-in-sogni-recast",
+      "url": "https://www.sogni.ai/changelog/2026-12-21-create-make-a-christmas-or-new-year-video-in-sogni-recast",
+      "title": "Make a Christmas or New Year video in Sogni Recast",
+      "summary": "Pick a holiday move and choose Santa, Elf, Yeti or New Year alongside your photos. For a group video, add three photos to Swiss Side Quest and try Snowy Christmas.",
+      "bodyMarkdown": "Pick a holiday move and choose Santa, Elf, Yeti or New Year alongside your photos. For a group video, add three photos to [Swiss Side Quest](https://recast.sogni.ai/?view=create&move=tt-7700194484528729345) and try Snowy Christmas.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.85.0",
+      "links": [
+        {
+          "label": "Sogni Recast",
+          "url": "https://recast.sogni.ai/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-22T04:36:13.005Z",
+      "updatedAt": "2026-12-22T04:36:13.005Z"
+    },
     {
       "id": "2026-12-19-create-seedance-2-6-uncensored",
       "url": "https://www.sogni.ai/changelog/2026-12-19-create-seedance-2-6-uncensored",
@@ -2169,67 +2239,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-23T11:59:10.000Z",
       "updatedAt": "2026-09-23T11:59:10.000Z"
-    },
-    {
-      "id": "2026-09-23-create-keep-creating-while-your-results-render",
-      "url": "https://www.sogni.ai/changelog/2026-09-23-create-keep-creating-while-your-results-render",
-      "title": "Keep creating while your results render",
-      "summary": "Submit your next image, video, music, or speech idea as soon as the previous submission finishes. A shared Timeline keeps your creations together, with individual progress, cancellation, and filters. Creations replaces Recent Projects in navigation. Switch to Workspace for the familiar canvas, comparisons, and detailed tools; opening earlier results keeps your next draft intact. Your plan's queue and concurrency limits still apply.",
-      "bodyMarkdown": "Submit your next image, video, music, or speech idea as soon as the previous submission finishes. A shared **Timeline** keeps your creations together, with individual progress, cancellation, and filters. **Creations** replaces Recent Projects in navigation. Switch to **Workspace** for the familiar canvas, comparisons, and detailed tools; opening earlier results keeps your next draft intact. Your plan's queue and concurrency limits still apply.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.30.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-23T11:59:09.000Z",
-      "updatedAt": "2026-09-23T11:59:09.000Z"
-    },
-    {
-      "id": "2026-09-23-create-queue-status-now-explains-confirmed-plan-payment-and-generation-slot-waits",
-      "url": "https://www.sogni.ai/changelog/2026-09-23-create-queue-status-now-explains-confirmed-plan-payment-and-generation-slot-waits",
-      "title": "Queue status now explains confirmed plan, payment, and generation-slot waits, including held results in a…",
-      "summary": "Queue status now explains confirmed plan, payment, and generation-slot waits, including held results in a partially running batch and work submitted on another device.",
-      "bodyMarkdown": "Queue status now explains confirmed plan, payment, and generation-slot waits, including held results in a partially running batch and work submitted on another device.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.30.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-23T11:59:08.000Z",
-      "updatedAt": "2026-09-23T11:59:08.000Z"
-    },
-    {
-      "id": "2026-09-22-create-video-reference-pricing-and-estimates",
-      "url": "https://www.sogni.ai/changelog/2026-09-22-create-video-reference-pricing-and-estimates",
-      "title": "Video-reference pricing and estimates",
-      "summary": "In line with industry-standard reference-to-video (R2V) pricing, input reference-video seconds are factored into output video rates because GPU processing time increases linearly with reference duration. Pay-as-you-go prices now include reference processing for LTX video-to-video (+3.51%), WAN Animate Move (+46.25%), and Animate Replace (+5%) compared with text-to-video at identical settings. MiniMax H3 processing estimates now account for reference-video duration; its per-second prices are unchanged.",
-      "bodyMarkdown": "In line with industry-standard reference-to-video (R2V) pricing, input reference-video seconds are factored into output video rates because GPU processing time increases linearly with reference duration. Pay-as-you-go prices now include reference processing for LTX video-to-video (+3.51%), WAN Animate Move (+46.25%), and Animate Replace (+5%) compared with text-to-video at identical settings. [MiniMax H3](https://www.sogni.ai/models/minimax-h3) processing estimates now account for reference-video duration; its per-second prices are unchanged.",
-      "type": "improved",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.29.3",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-22T11:59:07.000Z",
-      "updatedAt": "2026-09-22T11:59:07.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yMlQxMTo1OTowNy4wMDBaIiwiaSI6IjIwMjYtMDktMjItY3JlYXRlLXZpZGVvLXJlZmVyZW5jZS1wcmljaW5nLWFuZC1lc3RpbWF0ZXMifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yM1QxMTo1OToxMC4wMDBaIiwiaSI6IjIwMjYtMDktMjMtY3JlYXRlLWxvcmFzLW9uLXNvdW5kLXRvLXZpZGVvIn0"
 }
