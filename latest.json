@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-22T21:32:43.027527+00:00",
+  "fetched_at": "2026-12-22T22:32:31.194012+00:00",
   "entries": [
+    {
+      "id": "2026-12-22-create-start-a-transition-from-the-last-picture-in-clip-mixer",
+      "url": "https://www.sogni.ai/changelog/2026-12-22-create-start-a-transition-from-the-last-picture-in-clip-mixer",
+      "title": "Start a transition from the last picture in Clip Mixer",
+      "summary": "When sound continues past the last frame, transitions now use the last available picture. Open the clip menu to see when each track ends.",
+      "bodyMarkdown": "When sound continues past the last frame, transitions now use the last available picture. Open the clip menu to see when each track ends.",
+      "type": "fixed",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.85.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-22T22:13:48.046Z",
+      "updatedAt": "2026-12-22T22:13:48.046Z"
+    },
     {
       "id": "2026-12-21-create-track-and-retry-recast-videos",
       "url": "https://www.sogni.ai/changelog/2026-12-21-create-track-and-retry-recast-videos",
@@ -2219,27 +2239,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-23T11:59:11.000Z",
       "updatedAt": "2026-12-16T19:50:32.696Z"
-    },
-    {
-      "id": "2026-09-23-create-loras-on-sound-to-video",
-      "url": "https://www.sogni.ai/changelog/2026-09-23-create-loras-on-sound-to-video",
-      "title": "LoRAs on Sound to Video",
-      "summary": "Attach artist LoRAs and your Personal LoRAs to FastH3 audio-driven video, in every audio mode (audio only, image + audio, first and last frame + audio) and at 2K. Restored Sound to Video settings bring their LoRAs back too.",
-      "bodyMarkdown": "Attach artist LoRAs and your Personal LoRAs to FastH3 audio-driven video, in every audio mode (audio only, image + audio, first and last frame + audio) and at 2K. Restored Sound to Video settings bring their LoRAs back too.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.30.1",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-23T11:59:10.000Z",
-      "updatedAt": "2026-09-23T11:59:10.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yM1QxMTo1OToxMC4wMDBaIiwiaSI6IjIwMjYtMDktMjMtY3JlYXRlLWxvcmFzLW9uLXNvdW5kLXRvLXZpZGVvIn0"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yM1QxMTo1OToxMS4wMDBaIiwiaSI6IjIwMjYtMDktMjMtY3JlYXRlLW9uZS1wZXJzb25hbC1sb3JhLWxpYnJhcnktZm9yLWFsbC1vZi1taW5pbWF4LWgzIn0"
 }
