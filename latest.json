@@ -1,38 +1,13 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-23T00:22:39.933904+00:00",
+  "fetched_at": "2026-12-23T01:32:26.604736+00:00",
   "entries": [
-    {
-      "id": "2026-12-22-create-seedance-2-6-flash-uncensored",
-      "url": "https://www.sogni.ai/changelog/2026-12-22-create-seedance-2-6-flash-uncensored",
-      "title": "Seedance 2.6 Flash Uncensored",
-      "summary": "the same 4–30 second clips at 480p, 720p, or 1080p with native audio, with the Sensitive Content Filter turned off. Read the launch post.",
-      "bodyMarkdown": "the same 4–30 second clips at 480p, 720p, or 1080p with native audio, with the Sensitive Content Filter turned off. [Read the launch post](https://blog.sogni.ai/blogs/seedance-2-6/#flash).",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.86.0",
-      "links": [
-        {
-          "label": "Seedance 2.6 Flash Uncensored",
-          "url": "https://www.sogni.ai/models/seedance-2-6#flash-uncensored"
-        }
-      ],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-12-22T22:55:33.655Z",
-      "updatedAt": "2026-12-22T23:01:44.801Z"
-    },
     {
       "id": "2026-12-22-create-make-faster-lower-cost-4-30-second-videos-with-sound-in-seedance-2-6-flash",
       "url": "https://www.sogni.ai/changelog/2026-12-22-create-make-faster-lower-cost-4-30-second-videos-with-sound-in-seedance-2-6-flash",
-      "title": "Make faster, lower-cost 4–30 second videos with sound in Seedance 2.6 Flash",
-      "summary": "Render at 480p (for quick drafts), 720p, or 1080p at 24 fps with native audio across Create, Reference to Video (up to 10 reference images, 5 videos, and 5 audio clips), Edit, and Extend. The editor shows the Premium Spark price before you render. Read the launch post.",
-      "bodyMarkdown": "Render at 480p (for quick drafts), 720p, or 1080p at 24 fps with native audio across Create, Reference to Video (up to 10 reference images, 5 videos, and 5 audio clips), Edit, and Extend. The editor shows the Premium Spark price before you render. [Read the launch post](https://blog.sogni.ai/blogs/seedance-2-6/#flash).",
+      "title": "Make faster, lower-cost 4–30 second videos with sound in Seedance 2.6 Flash and Flash Uncensored",
+      "summary": "Render at 480p (for quick drafts), 720p, or 1080p at 24 fps with native audio across Create, Reference to Video (up to 10 reference images, 5 videos, and 5 audio clips), Edit, and Extend — including an Uncensored option with the Sensitive Content Filter turned off. The editor shows the Premium Spark price before you render. Read the launch post.",
+      "bodyMarkdown": "Render at 480p (for quick drafts), 720p, or 1080p at 24 fps with native audio across Create, Reference to Video (up to 10 reference images, 5 videos, and 5 audio clips), Edit, and Extend — including an Uncensored option with the Sensitive Content Filter turned off. The editor shows the Premium Spark price before you render. [Read the launch post](https://blog.sogni.ai/blogs/seedance-2-6/#flash).",
       "type": "new",
       "audiences": [
         "artist"
@@ -45,12 +20,16 @@
         {
           "label": "Seedance 2.6 Flash",
           "url": "https://www.sogni.ai/models/seedance-2-6#flash"
+        },
+        {
+          "label": "Flash Uncensored",
+          "url": "https://www.sogni.ai/models/seedance-2-6#flash-uncensored"
         }
       ],
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2026-12-22T22:55:33.655Z",
-      "updatedAt": "2026-12-22T23:01:44.801Z"
+      "updatedAt": "2026-12-23T00:43:18.085Z"
     },
     {
       "id": "2026-12-22-create-start-a-transition-from-the-last-picture-in-clip-mixer",
@@ -2244,7 +2223,27 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-26T11:59:13.000Z",
       "updatedAt": "2026-12-16T19:50:32.696Z"
+    },
+    {
+      "id": "2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
+      "url": "https://www.sogni.ai/changelog/2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
+      "title": "Download all of a project's results in one click",
+      "summary": "Every finished project in the Timeline has a download button, and the Workspace has Download all. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads Save and sends results to Photos.",
+      "bodyMarkdown": "Every finished project in the **Timeline** has a download button, and the **Workspace** has **Download all**. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads **Save** and sends results to Photos.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.31.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-24T11:59:12.000Z",
+      "updatedAt": "2026-09-24T11:59:12.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNlQxMTo1OToxMy4wMDBaIiwiaSI6IjIwMjYtMDktMjYtY3JlYXRlLWxvcmFzLXRoYXQtZG9uLXQtd29yay1pbi1hLW1pbmltYXgtaDMtbW9kZS1hcmUtbm93LWdyYXllZC1vdXQtdGhlcmUifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNFQxMTo1OToxMi4wMDBaIiwiaSI6IjIwMjYtMDktMjQtY3JlYXRlLWRvd25sb2FkLWFsbC1vZi1hLXByb2plY3Qtcy1yZXN1bHRzLWluLW9uZS1jbGljayJ9"
 }
