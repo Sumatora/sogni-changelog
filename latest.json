@@ -1,7 +1,32 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-23T07:06:27.099062+00:00",
+  "fetched_at": "2026-12-23T08:32:23.079313+00:00",
   "entries": [
+    {
+      "id": "2026-12-22-create-upgraded-minimax-h3-prism-to-singularity-v3-10eros-max-pika-h3-flex",
+      "url": "https://www.sogni.ai/changelog/2026-12-22-create-upgraded-minimax-h3-prism-to-singularity-v3-10eros-max-pika-h3-flex",
+      "title": "Upgraded MiniMax H3 Prism to Singularity V3 × 10Eros-Max + Pika H3 Flex",
+      "summary": "Reference to Video on the opt-in Prism tier now runs OliviaRossi's Singularity V3 and 10Eros-Max merge with LightX2V Turbo-Fusion (Pika H3 Flex) distilled in, improving facial consistency, motion coherence, and prompt adherence across one-stage, two-stage (up to 2K), and seamless video extension at the same Balanced-tier pricing.",
+      "bodyMarkdown": "Reference to Video on the opt-in Prism tier now runs OliviaRossi's Singularity V3 and 10Eros-Max merge with LightX2V Turbo-Fusion (Pika H3 Flex) distilled in, improving facial consistency, motion coherence, and prompt adherence across one-stage, two-stage (up to 2K), and seamless video extension at the same Balanced-tier pricing.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.86.1",
+      "links": [
+        {
+          "label": "MiniMax H3 Prism",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-23T07:18:56.077Z",
+      "updatedAt": "2026-12-23T07:18:56.077Z"
+    },
     {
       "id": "2026-12-22-create-make-faster-lower-cost-4-30-second-videos-with-sound-in-seedance-2-6-flash",
       "url": "https://www.sogni.ai/changelog/2026-12-22-create-make-faster-lower-cost-4-30-second-videos-with-sound-in-seedance-2-6-flash",
@@ -2223,27 +2248,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-26T11:59:13.000Z",
       "updatedAt": "2026-12-16T19:50:32.696Z"
-    },
-    {
-      "id": "2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
-      "url": "https://www.sogni.ai/changelog/2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
-      "title": "Download all of a project's results in one click",
-      "summary": "Every finished project in the Timeline has a download button, and the Workspace has Download all. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads Save and sends results to Photos.",
-      "bodyMarkdown": "Every finished project in the **Timeline** has a download button, and the **Workspace** has **Download all**. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads **Save** and sends results to Photos.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.31.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-24T11:59:12.000Z",
-      "updatedAt": "2026-09-24T11:59:12.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNFQxMTo1OToxMi4wMDBaIiwiaSI6IjIwMjYtMDktMjQtY3JlYXRlLWRvd25sb2FkLWFsbC1vZi1hLXByb2plY3Qtcy1yZXN1bHRzLWluLW9uZS1jbGljayJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNlQxMTo1OToxMy4wMDBaIiwiaSI6IjIwMjYtMDktMjYtY3JlYXRlLWxvcmFzLXRoYXQtZG9uLXQtd29yay1pbi1hLW1pbmltYXgtaDMtbW9kZS1hcmUtbm93LWdyYXllZC1vdXQtdGhlcmUifQ"
 }
