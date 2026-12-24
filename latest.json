@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-24T22:45:15.448653+00:00",
+  "fetched_at": "2026-12-24T23:32:21.235834+00:00",
   "entries": [
     {
       "id": "2026-12-24-create-search-your-personas-while-creating",
