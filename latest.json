@@ -1,7 +1,112 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-24T22:32:21.894538+00:00",
+  "fetched_at": "2026-12-24T22:45:15.448653+00:00",
   "entries": [
+    {
+      "id": "2026-12-24-create-search-your-personas-while-creating",
+      "url": "https://www.sogni.ai/changelog/2026-12-24-create-search-your-personas-while-creating",
+      "title": "Search your Personas while creating",
+      "summary": "When you have more than one Persona, filter by name, tags, or description right inside the Persona picker across Image, Speech, and Video.",
+      "bodyMarkdown": "When you have more than one Persona, filter by name, tags, or description right inside the Persona picker across Image, Speech, and Video.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.87.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-24T22:33:18.798Z",
+      "updatedAt": "2026-12-24T22:33:18.798Z"
+    },
+    {
+      "id": "2026-12-24-create-pick-any-frame-from-a-generated-video-as-a-reference-start-or-end-frame",
+      "url": "https://www.sogni.ai/changelog/2026-12-24-create-pick-any-frame-from-a-generated-video-as-a-reference-start-or-end-frame",
+      "title": "Pick any frame from a generated video as a reference, start, or end frame",
+      "summary": "Open a video's menu and choose Pick a frame… to scrub frame-by-frame at native resolution and send that frame straight into your next video or download it as a PNG.",
+      "bodyMarkdown": "Open a video's menu and choose **Pick a frame…** to scrub frame-by-frame at native resolution and send that frame straight into your next video or download it as a PNG.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.87.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-24T22:33:18.798Z",
+      "updatedAt": "2026-12-24T22:33:18.798Z"
+    },
+    {
+      "id": "2026-12-24-create-full-portrait-and-widescreen-ratios-at-max-resolution",
+      "url": "https://www.sogni.ai/changelog/2026-12-24-create-full-portrait-and-widescreen-ratios-at-max-resolution",
+      "title": "Full portrait and widescreen ratios at Max resolution",
+      "summary": "Choose 9:16, 16:9, 3:4, 4:3, 2:3, 3:2, and 21:9 under Max on Krea 2, Dark Beast, MOSS, Z-Image Turbo, and single-photo FLUX 3 Klein edits.",
+      "bodyMarkdown": "Choose 9:16, 16:9, 3:4, 4:3, 2:3, 3:2, and 21:9 under **Max** on Krea 2, Dark Beast, MOSS, Z-Image Turbo, and single-photo FLUX 3 Klein edits.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.87.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-24T22:33:18.798Z",
+      "updatedAt": "2026-12-24T22:33:18.798Z"
+    },
+    {
+      "id": "2026-12-24-create-direct-multi-shot-ai-films-in-sogni-video-studio-open-beta",
+      "url": "https://www.sogni.ai/changelog/2026-12-24-create-direct-multi-shot-ai-films-in-sogni-video-studio-open-beta",
+      "title": "Direct multi-shot AI films in Sogni Video Studio (Open Beta)",
+      "summary": "Plan scripts, record voices first with Seed Audio, direct shots with MiniMax H3 Singularity V3, mix sound, and export finished MP4s right in your browser. Studio is actively evolving in open beta; share feedback inside Studio or post feature requests on the Community Board.",
+      "bodyMarkdown": "Plan scripts, record voices first with Seed Audio, direct shots with [MiniMax H3](https://www.sogni.ai/models/minimax-h3) Singularity V3, mix sound, and export finished MP4s right in your browser. Studio is actively evolving in open beta; share feedback inside Studio or post feature requests on the [Community Board](https://app.sogni.ai/community).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.87.0",
+      "links": [
+        {
+          "label": "Sogni Video Studio (Open Beta)",
+          "url": "https://studio.sogni.ai/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-24T22:33:18.798Z",
+      "updatedAt": "2026-12-24T22:33:18.798Z"
+    },
+    {
+      "id": "2026-12-24-create-clean-up-your-timeline-one-item-at-a-time-or-all-at-once",
+      "url": "https://www.sogni.ai/changelog/2026-12-24-create-clean-up-your-timeline-one-item-at-a-time-or-all-at-once",
+      "title": "Clean up your timeline one item at a time or all at once",
+      "summary": "Remove individual finished results from a batch without losing sibling generations, or use Clear timeline to clear finished local timeline clutter while keeping active jobs running.",
+      "bodyMarkdown": "Remove individual finished results from a batch without losing sibling generations, or use **Clear timeline** to clear finished local timeline clutter while keeping active jobs running.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.87.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-24T22:33:18.798Z",
+      "updatedAt": "2026-12-24T22:33:18.798Z"
+    },
     {
       "id": "2026-12-22-create-upgraded-minimax-h3-prism-to-singularity-v3-10eros-max-pika-h3-flex",
       "url": "https://www.sogni.ai/changelog/2026-12-22-create-upgraded-minimax-h3-prism-to-singularity-v3-10eros-max-pika-h3-flex",
@@ -2134,121 +2239,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-10-04T11:59:18.000Z",
       "updatedAt": "2026-10-04T11:59:18.000Z"
-    },
-    {
-      "id": "2026-10-04-create-you-decide-what-happens-when-ai-writing-fails",
-      "url": "https://www.sogni.ai/changelog/2026-10-04-create-you-decide-what-happens-when-ai-writing-fails",
-      "title": "You decide what happens when AI writing fails",
-      "summary": "If the AI can't finish your prompt, nothing is created until you choose: try again, on either model, as many times as you like; use your own prompt as is; or cancel. Before, submitting again after a failed rewrite sent your prompt unchanged, and Clip Mixer could quietly create a transition from a generic prompt.",
-      "bodyMarkdown": "If the AI can't finish your prompt, nothing is created until you choose: try again, on either model, as many times as you like; use your own prompt as is; or cancel. Before, submitting again after a failed rewrite sent your prompt unchanged, and Clip Mixer could quietly create a transition from a generic prompt.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.33.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-10-04T11:59:17.000Z",
-      "updatedAt": "2026-10-04T11:59:17.000Z"
-    },
-    {
-      "id": "2026-10-03-create-understand-batch-failures-before-submitting-again",
-      "url": "https://www.sogni.ai/changelog/2026-10-03-create-understand-batch-failures-before-submitting-again",
-      "title": "Understand batch failures before submitting again",
-      "summary": "Image and video results now show the model and how many outputs completed, failed, were canceled, or remain unfinished, including batches with some successful results. When a provider declines content, the failed output explains its policy and your manual options; Sogni's Sensitive Content Filter cannot override the provider's rules.",
-      "bodyMarkdown": "Image and video results now show the model and how many outputs completed, failed, were canceled, or remain unfinished, including batches with some successful results. When a provider declines content, the failed output explains its policy and your manual options; Sogni's Sensitive Content Filter cannot override the provider's rules.",
-      "type": "improved",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.32.2",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-10-03T11:59:16.000Z",
-      "updatedAt": "2026-10-03T11:59:16.000Z"
-    },
-    {
-      "id": "2026-09-27-create-improved-ai-content-moderation-for-artists-and-worker-nodes",
-      "url": "https://www.sogni.ai/changelog/2026-09-27-create-improved-ai-content-moderation-for-artists-and-worker-nodes",
-      "title": "Improved AI content moderation for artists and worker nodes",
-      "summary": "",
-      "bodyMarkdown": null,
-      "type": "improved",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.32.1",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-27T11:59:15.000Z",
-      "updatedAt": "2026-09-27T11:59:15.000Z"
-    },
-    {
-      "id": "2026-09-27-create-keyframes-at-any-moment-in-minimax-h3-videos",
-      "url": "https://www.sogni.ai/changelog/2026-09-27-create-keyframes-at-any-moment-in-minimax-h3-videos",
-      "title": "Keyframes at any moment in MiniMax H3 videos",
-      "summary": "Until now a video could only be pinned at its first and last frame. Now pin up to eight images at exact moments in between, to the tenth of a second, on Image to Video, First and Last Frame, Sound to Video in every audio mode, and Reference to Video, on every tier and at 2K.",
-      "bodyMarkdown": "Until now a video could only be pinned at its first and last frame. Now pin up to eight images at exact moments in between, to the tenth of a second, on Image to Video, First and Last Frame, Sound to Video in every audio mode, and Reference to Video, on every tier and at 2K.\n\nThe video lands on each image at its time: a keyframe with a new angle, place or light starts a new shot, so you can storyboard a whole clip, and on Sound to Video the speech stays in sync through every cut. Describe what each keyframe shows in your prompt.\n\nTwo keyframes are included in the price; each one after that adds a little to it, shown before you create.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.32.0",
-      "links": [
-        {
-          "label": "MiniMax H3",
-          "url": "https://www.sogni.ai/models/minimax-h3"
-        },
-        {
-          "label": "Blog article",
-          "url": "https://blog.sogni.ai/blogs/minimax-h3-keyframes/"
-        }
-      ],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-27T11:59:14.000Z",
-      "updatedAt": "2026-12-16T19:50:32.696Z"
-    },
-    {
-      "id": "2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
-      "url": "https://www.sogni.ai/changelog/2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
-      "title": "LoRAs that don't work in a MiniMax H3 mode are now grayed out there",
-      "summary": "In our tests, Realism People and vh5tape Worn VHS broke down on some tiers and modes, so the LoRA browser now shows them grayed out in those modes instead of letting you spend a render on them: Worn VHS on 1-stage FastH3 and Standard Text and Image to Video, and Realism People on 1-stage FastH3 Text and Image to Video.",
-      "bodyMarkdown": "In our tests, Realism People and vh5tape Worn VHS broke down on some tiers and modes, so the LoRA browser now shows them grayed out in those modes instead of letting you spend a render on them: Worn VHS on 1-stage FastH3 and Standard Text and Image to Video, and Realism People on 1-stage FastH3 Text and Image to Video.\n\nBoth work on 2-stage FastH3 (1080p and 2K), Turbo and Balanced. A LoRA you attached earlier is marked on its slider and left out of the render in a mode where it is grayed out.",
-      "type": "improved",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.31.3",
-      "links": [
-        {
-          "label": "MiniMax H3",
-          "url": "https://www.sogni.ai/models/minimax-h3"
-        }
-      ],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-26T11:59:13.000Z",
-      "updatedAt": "2026-12-16T19:50:32.696Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNlQxMTo1OToxMy4wMDBaIiwiaSI6IjIwMjYtMDktMjYtY3JlYXRlLWxvcmFzLXRoYXQtZG9uLXQtd29yay1pbi1hLW1pbmltYXgtaDMtbW9kZS1hcmUtbm93LWdyYXllZC1vdXQtdGhlcmUifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0xMC0wNFQxMTo1OToxOC4wMDBaIiwiaSI6IjIwMjYtMTAtMDQtY3JlYXRlLXBpY2stdGhlLWFpLXRoYXQtd3JpdGVzLXlvdXItcHJvbXB0cyJ9"
 }
