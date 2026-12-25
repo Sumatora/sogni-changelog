@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-25T18:32:23.203774+00:00",
+  "fetched_at": "2026-12-25T19:32:37.910915+00:00",
   "entries": [
+    {
+      "id": "2026-12-25-create-see-your-year-with-sogni-unwrapped",
+      "url": "https://www.sogni.ai/changelog/2026-12-25-create-see-your-year-with-sogni-unwrapped",
+      "title": "See your year with Sogni, unwrapped",
+      "summary": "If you created something or shared your computer in 2026, Simon has made you some videos about it. Open the invitation on Home for your totals, your best day and your favorite app, then share your whole year as a clip or a picture. It ends with a snowy group dance you can make your own in Recast. Only you can see your year unless you share it, and it stays up through January. New here? Yours appears a week after you join.",
+      "bodyMarkdown": "If you created something or shared your computer in 2026, Simon has made you some videos about it. Open the invitation on Home for your totals, your best day and your favorite app, then share your whole year as a clip or a picture. It ends with a snowy group dance you can make your own in [Recast](https://recast.sogni.ai/?view=create&move=tt-7700194484528729345). Only you can see your year unless you share it, and it stays up through January. New here? Yours appears a week after you join.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.88.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-25T19:17:45.380Z",
+      "updatedAt": "2026-12-25T19:17:45.380Z"
+    },
     {
       "id": "2026-12-24-create-search-your-personas-while-creating",
       "url": "https://www.sogni.ai/changelog/2026-12-24-create-search-your-personas-while-creating",
@@ -2219,27 +2239,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-10-07T11:59:19.000Z",
       "updatedAt": "2026-12-16T19:50:32.696Z"
-    },
-    {
-      "id": "2026-10-04-create-pick-the-ai-that-writes-your-prompts",
-      "url": "https://www.sogni.ai/changelog/2026-10-04-create-pick-the-ai-that-writes-your-prompts",
-      "title": "Pick the AI that writes your prompts",
-      "summary": "AI Screenwriter, Prompt Assistant and the lyrics writer now have a model switch: DeepSeek V4 Flash, our most advanced writer, or Qwen 3.6, which is faster. Your choice is remembered everywhere the AI writes for you. DeepSeek V4 Flash needs Unlimited, Premium Spark or SOGNI.",
-      "bodyMarkdown": "AI Screenwriter, Prompt Assistant and the lyrics writer now have a model switch: DeepSeek V4 Flash, our most advanced writer, or Qwen 3.6, which is faster. Your choice is remembered everywhere the AI writes for you. DeepSeek V4 Flash needs Unlimited, Premium Spark or SOGNI.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.33.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-10-04T11:59:18.000Z",
-      "updatedAt": "2026-10-04T11:59:18.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0xMC0wNFQxMTo1OToxOC4wMDBaIiwiaSI6IjIwMjYtMTAtMDQtY3JlYXRlLXBpY2stdGhlLWFpLXRoYXQtd3JpdGVzLXlvdXItcHJvbXB0cyJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0xMC0wN1QxMTo1OToxOS4wMDBaIiwiaSI6IjIwMjYtMTAtMDctY3JlYXRlLWNyZWF0ZS1taW5pbWF4LWgzLXZpZGVvcy1vbi1yZWxheGVkLXdoZW5ldmVyLXlvdS1jaG9vc2UifQ"
 }
