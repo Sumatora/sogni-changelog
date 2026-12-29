@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-29T16:32:27.795601+00:00",
+  "fetched_at": "2026-12-29T17:07:56.812034+00:00",
   "entries": [
     {
       "id": "2026-12-27-create-swap-photos-in-krea-2-identity-edit-v2",
