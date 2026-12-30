@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-30T11:32:22.230408+00:00",
+  "fetched_at": "2026-12-30T12:32:28.451718+00:00",
   "entries": [
     {
       "id": "2026-12-29-create-regenerate-audio-on-any-video-plus-ai-script-tools-in-speech",
