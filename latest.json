@@ -1,7 +1,32 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-30T12:32:28.451718+00:00",
+  "fetched_at": "2026-12-30T13:32:35.939602+00:00",
   "entries": [
+    {
+      "id": "2026-12-30-create-original-minimax-h3-prism-is-back-alongside-singularity-v3-in-reference-to-video",
+      "url": "https://www.sogni.ai/changelog/2026-12-30-create-original-minimax-h3-prism-is-back-alongside-singularity-v3-in-reference-to-video",
+      "title": "Original MiniMax H3 Prism is back alongside Singularity V3 in Reference to Video",
+      "summary": "With the Sensitive Content Filter turned off, choose between Singularity V3 (default, for cinematic lighting, motion, and skin realism) and original Prism (for tighter reference likeness) in Reference to Video and Video Face Swap, at the same price as Balanced.",
+      "bodyMarkdown": "With the Sensitive Content Filter turned off, choose between **Singularity V3** (default, for cinematic lighting, motion, and skin realism) and original **Prism** (for tighter reference likeness) in Reference to Video and Video Face Swap, at the same price as Balanced.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.91.0",
+      "links": [
+        {
+          "label": "MiniMax H3 Prism",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-30T12:34:16.217Z",
+      "updatedAt": "2026-12-30T12:34:16.217Z"
+    },
     {
       "id": "2026-12-29-create-regenerate-audio-on-any-video-plus-ai-script-tools-in-speech",
       "url": "https://www.sogni.ai/changelog/2026-12-29-create-regenerate-audio-on-any-video-plus-ai-script-tools-in-speech",
@@ -2223,32 +2248,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-24T11:59:12.000Z",
       "updatedAt": "2026-09-24T11:59:12.000Z"
-    },
-    {
-      "id": "2026-09-23-create-one-personal-lora-library-for-all-of-minimax-h3",
-      "url": "https://www.sogni.ai/changelog/2026-09-23-create-one-personal-lora-library-for-all-of-minimax-h3",
-      "title": "One Personal LoRA library for all of MiniMax H3",
-      "summary": "Import a LoRA on any of its modes or tiers and it is offered on every other one: Text, Image and First/Last Frame to Video on Standard, Balanced and Turbo, FastH3 and 2-stage, Reference to Video, and Sound to Video. Reference to Video used to keep imports of its own, so a LoRA imported there stayed off the other modes and the other way round.",
-      "bodyMarkdown": "Import a LoRA on any of its modes or tiers and it is offered on every other one: Text, Image and First/Last Frame to Video on Standard, Balanced and Turbo, FastH3 and 2-stage, Reference to Video, and Sound to Video. Reference to Video used to keep imports of its own, so a LoRA imported there stayed off the other modes and the other way round.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.30.1",
-      "links": [
-        {
-          "label": "MiniMax H3",
-          "url": "https://www.sogni.ai/models/minimax-h3"
-        }
-      ],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-23T11:59:11.000Z",
-      "updatedAt": "2026-12-16T19:50:32.696Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yM1QxMTo1OToxMS4wMDBaIiwiaSI6IjIwMjYtMDktMjMtY3JlYXRlLW9uZS1wZXJzb25hbC1sb3JhLWxpYnJhcnktZm9yLWFsbC1vZi1taW5pbWF4LWgzIn0"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNFQxMTo1OToxMi4wMDBaIiwiaSI6IjIwMjYtMDktMjQtY3JlYXRlLWRvd25sb2FkLWFsbC1vZi1hLXByb2plY3Qtcy1yZXN1bHRzLWluLW9uZS1jbGljayJ9"
 }
