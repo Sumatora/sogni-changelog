@@ -1,13 +1,13 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-30T01:32:25.638512+00:00",
+  "fetched_at": "2026-12-30T02:32:40.499394+00:00",
   "entries": [
     {
-      "id": "2026-12-27-create-swap-photos-in-krea-2-identity-edit-v2",
-      "url": "https://www.sogni.ai/changelog/2026-12-27-create-swap-photos-in-krea-2-identity-edit-v2",
-      "title": "Swap photos in Krea 2 Identity Edit V2",
-      "summary": "Put the scene first and the person second. If you added the photos in reverse order, choose Swap photos to switch them without uploading again. This also works in Dark Beast Krea 2 Identity Edit V2.",
-      "bodyMarkdown": "Put the scene first and the person second. If you added the photos in reverse order, choose **Swap photos** to switch them without uploading again. This also works in Dark Beast Krea 2 Identity Edit V2.",
+      "id": "2026-12-29-create-regenerate-audio-on-any-video-plus-ai-script-tools-in-speech",
+      "url": "https://www.sogni.ai/changelog/2026-12-29-create-regenerate-audio-on-any-video-plus-ai-script-tools-in-speech",
+      "title": "Regenerate audio on any video, plus AI script tools in Speech",
+      "summary": "Choose Regenerate Audio on any generated or archived video to re-dub or rescore it in Seed Audio 1.5. In Speech, Seed TTS 3.0 and Seed Audio 1.5 also add AI script helpers (Auto-tag with AI and Enhance script with AI), a searchable 82-tag cue picker, clickable @Audio voice chips, and expanded controls for speech rate, pitch, loudness, audio format, and captions.",
+      "bodyMarkdown": "Choose **Regenerate Audio** on any generated or archived video to re-dub or rescore it in [Seed Audio 1.5](https://www.sogni.ai/models/seed-audio-1-5). In **Speech**, [Seed TTS 3.0](https://www.sogni.ai/models/seed-tts-3-0) and [Seed Audio 1.5](https://www.sogni.ai/models/seed-audio-1-5) also add AI script helpers (**Auto-tag with AI** and **Enhance script with AI**), a searchable 82-tag cue picker, clickable `@Audio` voice chips, and expanded controls for speech rate, pitch, loudness, audio format, and captions.",
       "type": "new",
       "audiences": [
         "artist"
@@ -15,32 +15,32 @@
       "products": [
         "create"
       ],
-      "version": "1.89.0",
+      "version": "1.90.0",
       "links": [],
       "actionRequired": false,
       "effectiveAt": null,
-      "publishedAt": "2026-12-28T21:42:37.321Z",
-      "updatedAt": "2026-12-28T21:42:37.321Z"
+      "publishedAt": "2026-12-30T01:58:44.392Z",
+      "updatedAt": "2026-12-30T01:58:44.392Z"
     },
     {
-      "id": "2026-12-27-create-find-models-included-with-your-plan",
-      "url": "https://www.sogni.ai/changelog/2026-12-27-create-find-models-included-with-your-plan",
-      "title": "Find models included with your plan",
-      "summary": "Choose Unlimited on Home or in Video to see which models both Unlimited plans cover. Choose Premium Spark to see models that cost extra.",
-      "bodyMarkdown": "Choose **Unlimited** on Home or in Video to see which models both Unlimited plans cover. Choose **Premium Spark** to see models that cost extra.",
-      "type": "new",
+      "id": "2026-12-29-create-deepseek-v4-1-flash-for-prompt-assistant-and-ai-screenwriter",
+      "url": "https://www.sogni.ai/changelog/2026-12-29-create-deepseek-v4-1-flash-for-prompt-assistant-and-ai-screenwriter",
+      "title": "DeepSeek V4.1 Flash for Prompt Assistant and AI Screenwriter",
+      "summary": "Prompt Assistant and AI Screenwriter now use DeepSeek V4.1 Flash for eligible prompts, upgrading from DeepSeek V4 Flash so rewritten prompts and video scripts follow your idea more closely. Read the launch post.",
+      "bodyMarkdown": "Prompt Assistant and AI Screenwriter now use DeepSeek V4.1 Flash for eligible prompts, upgrading from DeepSeek V4 Flash so rewritten prompts and video scripts follow your idea more closely. [Read the launch post](https://blog.sogni.ai/blogs/creative-agent-llms/).",
+      "type": "improved",
       "audiences": [
         "artist"
       ],
       "products": [
         "create"
       ],
-      "version": "1.89.0",
+      "version": "1.90.0",
       "links": [],
       "actionRequired": false,
       "effectiveAt": null,
-      "publishedAt": "2026-12-28T21:42:37.321Z",
-      "updatedAt": "2026-12-28T21:42:37.321Z"
+      "publishedAt": "2026-12-30T01:58:44.392Z",
+      "updatedAt": "2026-12-30T01:58:44.392Z"
     },
     {
       "id": "2026-12-25-create-see-your-year-with-sogni-unwrapped",
@@ -222,51 +222,6 @@
       "updatedAt": "2026-12-23T00:43:18.085Z"
     },
     {
-      "id": "2026-12-22-create-start-a-transition-from-the-last-picture-in-clip-mixer",
-      "url": "https://www.sogni.ai/changelog/2026-12-22-create-start-a-transition-from-the-last-picture-in-clip-mixer",
-      "title": "Start a transition from the last picture in Clip Mixer",
-      "summary": "When sound continues past the last frame, transitions now use the last available picture. Open the clip menu to see when each track ends.",
-      "bodyMarkdown": "When sound continues past the last frame, transitions now use the last available picture. Open the clip menu to see when each track ends.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.85.1",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-12-22T22:13:48.046Z",
-      "updatedAt": "2026-12-22T22:13:48.046Z"
-    },
-    {
-      "id": "2026-12-21-create-track-and-retry-recast-videos",
-      "url": "https://www.sogni.ai/changelog/2026-12-21-create-track-and-retry-recast-videos",
-      "title": "Track and retry Recast videos",
-      "summary": "Open Your takes to see elapsed time and whether you can cancel a render. You can reuse the settings for another try or report a problem directly from the take.",
-      "bodyMarkdown": "Open Your takes to see elapsed time and whether you can cancel a render. You can reuse the settings for another try or report a problem directly from the take.",
-      "type": "improved",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.85.0",
-      "links": [
-        {
-          "label": "Recast",
-          "url": "https://recast.sogni.ai/"
-        }
-      ],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-12-22T04:36:13.005Z",
-      "updatedAt": "2026-12-22T04:36:13.005Z"
-    },
-    {
       "id": "2026-12-21-create-meet-spotlight-in-sogni-create",
       "url": "https://www.sogni.ai/changelog/2026-12-21-create-meet-spotlight-in-sogni-create",
       "title": "Meet Spotlight in Sogni Create",
@@ -412,66 +367,6 @@
       "updatedAt": "2026-12-17T08:16:24.804Z"
     },
     {
-      "id": "2026-12-16-create-see-the-outcome-of-a-render-after-a-lost-connection",
-      "url": "https://www.sogni.ai/changelog/2026-12-16-create-see-the-outcome-of-a-render-after-a-lost-connection",
-      "title": "See the outcome of a render after a lost connection",
-      "summary": "The creation timeline now catches up when Sogni recovers a result, cancellation or timeout without a final live update.",
-      "bodyMarkdown": "The creation timeline now catches up when Sogni recovers a result, cancellation or timeout without a final live update.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.81.2",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-12-16T12:06:46.926Z",
-      "updatedAt": "2026-12-16T12:06:46.926Z"
-    },
-    {
-      "id": "2026-12-16-create-review-a-rewritten-prompt-before-spending-spark",
-      "url": "https://www.sogni.ai/changelog/2026-12-16-create-review-a-rewritten-prompt-before-spending-spark",
-      "title": "Review a rewritten prompt before spending Spark",
-      "summary": "If you chose to review the prompt, changing that setting while AI Screenwriter or Prompt Enhancer is writing no longer sends the current rewrite straight to rendering.",
-      "bodyMarkdown": "If you chose to review the prompt, changing that setting while AI Screenwriter or Prompt Enhancer is writing no longer sends the current rewrite straight to rendering.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.81.2",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-12-16T12:06:46.926Z",
-      "updatedAt": "2026-12-16T12:06:46.926Z"
-    },
-    {
-      "id": "2026-12-16-create-check-the-cost-of-a-video-before-buying-spark",
-      "url": "https://www.sogni.ai/changelog/2026-12-16-create-check-the-cost-of-a-video-before-buying-spark",
-      "title": "Check the cost of a video before buying Spark",
-      "summary": "When you need more Premium Spark for a third-party video model such as Wan 3, the pack picker now shows the estimated cost for your settings when available. The image and video counts on regular Spark packs apply to Supernet models only.",
-      "bodyMarkdown": "When you need more Premium Spark for a third-party video model such as [Wan 3](https://www.sogni.ai/models/wan-3), the pack picker now shows the estimated cost for your settings when available. The image and video counts on regular Spark packs apply to Supernet models only.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.81.2",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-12-16T12:06:46.926Z",
-      "updatedAt": "2026-12-16T12:06:46.926Z"
-    },
-    {
       "id": "2026-12-15-create-cheaper-faster-minimax-h3-reference-to-video-with-a-reference-video",
       "url": "https://www.sogni.ai/changelog/2026-12-15-create-cheaper-faster-minimax-h3-reference-to-video-with-a-reference-video",
       "title": "Cheaper, faster MiniMax H3 Reference to Video with a reference video",
@@ -515,26 +410,6 @@
       "effectiveAt": null,
       "publishedAt": "2026-12-15T00:54:20.445Z",
       "updatedAt": "2026-12-15T00:54:20.445Z"
-    },
-    {
-      "id": "2026-12-14-create-more-reliable-media-uploads-and-video-downloads",
-      "url": "https://www.sogni.ai/changelog/2026-12-14-create-more-reliable-media-uploads-and-video-downloads",
-      "title": "More reliable media uploads and video downloads",
-      "summary": "Reference images, videos, audio clips, and Persona photos automatically fall back to an alternate upload path if your network blocks direct uploads, and interrupted video saves now recover cleanly in verified chunks.",
-      "bodyMarkdown": "Reference images, videos, audio clips, and Persona photos automatically fall back to an alternate upload path if your network blocks direct uploads, and interrupted video saves now recover cleanly in verified chunks.",
-      "type": "fixed",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.80.1",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-12-14T20:29:11.319Z",
-      "updatedAt": "2026-12-14T20:29:11.319Z"
     },
     {
       "id": "2026-12-14-create-lora-trigger-words-stay-intact-in-rewritten-prompts",
@@ -865,31 +740,6 @@
       "effectiveAt": null,
       "publishedAt": "2026-12-01T17:02:18.687Z",
       "updatedAt": "2026-12-01T17:02:18.687Z"
-    },
-    {
-      "id": "2026-11-30-create-find-seedance-2-5-flash-on-home-and-in-the-video-model-picker",
-      "url": "https://www.sogni.ai/changelog/2026-11-30-create-find-seedance-2-5-flash-on-home-and-in-the-video-model-picker",
-      "title": "Find Seedance 2.5 Flash on Home and in the video model picker",
-      "summary": "Make 4–30 second clips at 480p or 720p with native audio, with the Sensitive Content Filter on or off.",
-      "bodyMarkdown": "Make 4–30 second clips at 480p or 720p with native audio, with the Sensitive Content Filter on or off.",
-      "type": "improved",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.73.0",
-      "links": [
-        {
-          "label": "Seedance 2.5 Flash",
-          "url": "https://www.sogni.ai/models/seedance-2-5#flash"
-        }
-      ],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-12-01T08:22:09.307Z",
-      "updatedAt": "2026-12-16T19:50:32.696Z"
     },
     {
       "id": "2026-11-28-create-sign-in-on-a-new-device",
@@ -1356,26 +1206,6 @@
       "updatedAt": "2026-11-15T22:32:40.886Z"
     },
     {
-      "id": "2026-11-08-create-keep-a-selection-moving-through-your-video",
-      "url": "https://www.sogni.ai/changelog/2026-11-08-create-keep-a-selection-moving-through-your-video",
-      "title": "Keep a selection moving through your video",
-      "summary": "SAM 3.1 Video lets SDK and Creative Agent CLI users choose an object on any frame and track it across a clip. The result is a lossless mask video with the original dimensions and timing, ready for compositing or selective effects. Examples and source limits.",
-      "bodyMarkdown": "[SAM 3.1 Video](https://www.sogni.ai/models/sam-3-video) lets SDK and Creative Agent CLI users choose an object on any frame and track it across a clip. The result is a lossless mask video with the original dimensions and timing, ready for compositing or selective effects. [Examples and source limits](https://docs.sogni.ai/models/sam3-video/).",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.57.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-11-08T11:59:58.000Z",
-      "updatedAt": "2026-11-08T11:59:58.000Z"
-    },
-    {
       "id": "2026-11-07-create-paint-your-edits-in-gpt-image",
       "url": "https://www.sogni.ai/changelog/2026-11-07-create-paint-your-edits-in-gpt-image",
       "title": "Paint your edits in GPT Image",
@@ -1508,26 +1338,6 @@
       "effectiveAt": null,
       "publishedAt": "2026-11-01T11:59:52.000Z",
       "updatedAt": "2026-11-01T11:59:52.000Z"
-    },
-    {
-      "id": "2026-10-29-create-enterprise-grade-api-key-management",
-      "url": "https://www.sogni.ai/changelog/2026-10-29-create-enterprise-grade-api-key-management",
-      "title": "Enterprise grade API Key management",
-      "summary": "Create up to 99 API keys per account, including your Original key, on the API Keys page of your dashboard. Use a separate key for each app, script or GPU worker.",
-      "bodyMarkdown": "Create up to 99 API keys per account, including your Original key, on the API Keys page of your dashboard. Use a separate key for each app, script or GPU worker.\n\nEach key can have daily, monthly and lifetime spending limits in Spark or SOGNI, allowed models, allowed IP addresses and an expiry date. Rotate, pause or revoke a key without affecting the others, and see its usage by day and model.\n\nA new key is shown once, when you create it. Your existing key keeps working as your Original key. Details: [https://docs.sogni.ai/api-reference/api-keys/](https://docs.sogni.ai/api-reference/api-keys/)",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.49.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-10-29T11:59:51.000Z",
-      "updatedAt": "2026-10-29T11:59:51.000Z"
     },
     {
       "id": "2026-10-29-create-your-personas-bring-their-saved-voices-into-videos",
@@ -2234,7 +2044,211 @@
       "effectiveAt": null,
       "publishedAt": "2026-10-16T11:59:21.000Z",
       "updatedAt": "2026-10-16T11:59:21.000Z"
+    },
+    {
+      "id": "2026-10-07-create-more-image-models-on-the-relaxed-supernet",
+      "url": "https://www.sogni.ai/changelog/2026-10-07-create-more-image-models-on-the-relaxed-supernet",
+      "title": "More image models on the Relaxed Supernet",
+      "summary": "Choose Mac versions of FLUX.1 Schnell, Chroma, Z-Image, Krea 2 and Qwen Image in the model picker, including Qwen Image Edit Lightning. Modern image models on Relaxed now offer their supported portrait, landscape and custom sizes.",
+      "bodyMarkdown": "Choose Mac versions of FLUX.1 Schnell, Chroma, Z-Image, Krea 2 and Qwen Image in the model picker, including Qwen Image Edit Lightning. Modern image models on Relaxed now offer their supported portrait, landscape and custom sizes.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.34.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-07T11:59:20.000Z",
+      "updatedAt": "2026-10-07T11:59:20.000Z"
+    },
+    {
+      "id": "2026-10-07-create-create-minimax-h3-videos-on-relaxed-whenever-you-choose",
+      "url": "https://www.sogni.ai/changelog/2026-10-07-create-create-minimax-h3-videos-on-relaxed-whenever-you-choose",
+      "title": "Create MiniMax H3 videos on Relaxed whenever you choose",
+      "summary": "Choose FastH3, Turbo or Balanced for text and image videos, or FastH3 for Sound to Video, without waiting for a Fast cooldown. Mac workers cost half the Fast network price in Spark or SOGNI, or you can render under an eligible Unlimited plan. Larger or longer videos can take hours; the network picker explains the wait before you start.",
+      "bodyMarkdown": "Choose FastH3, Turbo or Balanced for text and image videos, or FastH3 for Sound to Video, without waiting for a Fast cooldown. Mac workers cost half the Fast network price in Spark or SOGNI, or you can render under an eligible Unlimited plan. Larger or longer videos can take hours; the network picker explains the wait before you start.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.34.0",
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-07T11:59:19.000Z",
+      "updatedAt": "2026-12-16T19:50:32.696Z"
+    },
+    {
+      "id": "2026-10-04-create-pick-the-ai-that-writes-your-prompts",
+      "url": "https://www.sogni.ai/changelog/2026-10-04-create-pick-the-ai-that-writes-your-prompts",
+      "title": "Pick the AI that writes your prompts",
+      "summary": "AI Screenwriter, Prompt Assistant and the lyrics writer now have a model switch: DeepSeek V4 Flash, our most advanced writer, or Qwen 3.6, which is faster. Your choice is remembered everywhere the AI writes for you. DeepSeek V4 Flash needs Unlimited, Premium Spark or SOGNI.",
+      "bodyMarkdown": "AI Screenwriter, Prompt Assistant and the lyrics writer now have a model switch: DeepSeek V4 Flash, our most advanced writer, or Qwen 3.6, which is faster. Your choice is remembered everywhere the AI writes for you. DeepSeek V4 Flash needs Unlimited, Premium Spark or SOGNI.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.33.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-04T11:59:18.000Z",
+      "updatedAt": "2026-10-04T11:59:18.000Z"
+    },
+    {
+      "id": "2026-10-04-create-you-decide-what-happens-when-ai-writing-fails",
+      "url": "https://www.sogni.ai/changelog/2026-10-04-create-you-decide-what-happens-when-ai-writing-fails",
+      "title": "You decide what happens when AI writing fails",
+      "summary": "If the AI can't finish your prompt, nothing is created until you choose: try again, on either model, as many times as you like; use your own prompt as is; or cancel. Before, submitting again after a failed rewrite sent your prompt unchanged, and Clip Mixer could quietly create a transition from a generic prompt.",
+      "bodyMarkdown": "If the AI can't finish your prompt, nothing is created until you choose: try again, on either model, as many times as you like; use your own prompt as is; or cancel. Before, submitting again after a failed rewrite sent your prompt unchanged, and Clip Mixer could quietly create a transition from a generic prompt.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.33.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-04T11:59:17.000Z",
+      "updatedAt": "2026-10-04T11:59:17.000Z"
+    },
+    {
+      "id": "2026-10-03-create-understand-batch-failures-before-submitting-again",
+      "url": "https://www.sogni.ai/changelog/2026-10-03-create-understand-batch-failures-before-submitting-again",
+      "title": "Understand batch failures before submitting again",
+      "summary": "Image and video results now show the model and how many outputs completed, failed, were canceled, or remain unfinished, including batches with some successful results. When a provider declines content, the failed output explains its policy and your manual options; Sogni's Sensitive Content Filter cannot override the provider's rules.",
+      "bodyMarkdown": "Image and video results now show the model and how many outputs completed, failed, were canceled, or remain unfinished, including batches with some successful results. When a provider declines content, the failed output explains its policy and your manual options; Sogni's Sensitive Content Filter cannot override the provider's rules.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.32.2",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-10-03T11:59:16.000Z",
+      "updatedAt": "2026-10-03T11:59:16.000Z"
+    },
+    {
+      "id": "2026-09-27-create-keyframes-at-any-moment-in-minimax-h3-videos",
+      "url": "https://www.sogni.ai/changelog/2026-09-27-create-keyframes-at-any-moment-in-minimax-h3-videos",
+      "title": "Keyframes at any moment in MiniMax H3 videos",
+      "summary": "Until now a video could only be pinned at its first and last frame. Now pin up to eight images at exact moments in between, to the tenth of a second, on Image to Video, First and Last Frame, Sound to Video in every audio mode, and Reference to Video, on every tier and at 2K.",
+      "bodyMarkdown": "Until now a video could only be pinned at its first and last frame. Now pin up to eight images at exact moments in between, to the tenth of a second, on Image to Video, First and Last Frame, Sound to Video in every audio mode, and Reference to Video, on every tier and at 2K.\n\nThe video lands on each image at its time: a keyframe with a new angle, place or light starts a new shot, so you can storyboard a whole clip, and on Sound to Video the speech stays in sync through every cut. Describe what each keyframe shows in your prompt.\n\nTwo keyframes are included in the price; each one after that adds a little to it, shown before you create.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.32.0",
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        },
+        {
+          "label": "Blog article",
+          "url": "https://blog.sogni.ai/blogs/minimax-h3-keyframes/"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-27T11:59:14.000Z",
+      "updatedAt": "2026-12-16T19:50:32.696Z"
+    },
+    {
+      "id": "2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
+      "url": "https://www.sogni.ai/changelog/2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
+      "title": "LoRAs that don't work in a MiniMax H3 mode are now grayed out there",
+      "summary": "In our tests, Realism People and vh5tape Worn VHS broke down on some tiers and modes, so the LoRA browser now shows them grayed out in those modes instead of letting you spend a render on them: Worn VHS on 1-stage FastH3 and Standard Text and Image to Video, and Realism People on 1-stage FastH3 Text and Image to Video.",
+      "bodyMarkdown": "In our tests, Realism People and vh5tape Worn VHS broke down on some tiers and modes, so the LoRA browser now shows them grayed out in those modes instead of letting you spend a render on them: Worn VHS on 1-stage FastH3 and Standard Text and Image to Video, and Realism People on 1-stage FastH3 Text and Image to Video.\n\nBoth work on 2-stage FastH3 (1080p and 2K), Turbo and Balanced. A LoRA you attached earlier is marked on its slider and left out of the render in a mode where it is grayed out.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.31.3",
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-26T11:59:13.000Z",
+      "updatedAt": "2026-12-16T19:50:32.696Z"
+    },
+    {
+      "id": "2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
+      "url": "https://www.sogni.ai/changelog/2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
+      "title": "Download all of a project's results in one click",
+      "summary": "Every finished project in the Timeline has a download button, and the Workspace has Download all. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads Save and sends results to Photos.",
+      "bodyMarkdown": "Every finished project in the **Timeline** has a download button, and the **Workspace** has **Download all**. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads **Save** and sends results to Photos.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.31.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-24T11:59:12.000Z",
+      "updatedAt": "2026-09-24T11:59:12.000Z"
+    },
+    {
+      "id": "2026-09-23-create-one-personal-lora-library-for-all-of-minimax-h3",
+      "url": "https://www.sogni.ai/changelog/2026-09-23-create-one-personal-lora-library-for-all-of-minimax-h3",
+      "title": "One Personal LoRA library for all of MiniMax H3",
+      "summary": "Import a LoRA on any of its modes or tiers and it is offered on every other one: Text, Image and First/Last Frame to Video on Standard, Balanced and Turbo, FastH3 and 2-stage, Reference to Video, and Sound to Video. Reference to Video used to keep imports of its own, so a LoRA imported there stayed off the other modes and the other way round.",
+      "bodyMarkdown": "Import a LoRA on any of its modes or tiers and it is offered on every other one: Text, Image and First/Last Frame to Video on Standard, Balanced and Turbo, FastH3 and 2-stage, Reference to Video, and Sound to Video. Reference to Video used to keep imports of its own, so a LoRA imported there stayed off the other modes and the other way round.",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.30.1",
+      "links": [
+        {
+          "label": "MiniMax H3",
+          "url": "https://www.sogni.ai/models/minimax-h3"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-09-23T11:59:11.000Z",
+      "updatedAt": "2026-12-16T19:50:32.696Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0xMC0xNlQxMTo1OToyMS4wMDBaIiwiaSI6IjIwMjYtMTAtMTYtY3JlYXRlLWJyaW5nLXlvdXItb3duLWtsZWluLWxvcmFzIn0"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yM1QxMTo1OToxMS4wMDBaIiwiaSI6IjIwMjYtMDktMjMtY3JlYXRlLW9uZS1wZXJzb25hbC1sb3JhLWxpYnJhcnktZm9yLWFsbC1vZi1taW5pbWF4LWgzIn0"
 }
