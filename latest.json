@@ -1,7 +1,27 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2026-12-31T20:32:18.874796+00:00",
+  "fetched_at": "2026-12-31T21:32:18.704179+00:00",
   "entries": [
+    {
+      "id": "2026-12-31-create-lora-compute-pricing-added-to-live-image-and-video-estimates",
+      "url": "https://www.sogni.ai/changelog/2026-12-31-create-lora-compute-pricing-added-to-live-image-and-video-estimates",
+      "title": "LoRA compute pricing added to live image and video estimates",
+      "summary": "Active LoRAs add extra GPU work on community worker nodes, so live estimates and billing now include +10% for the first active LoRA and +2% for each additional LoRA on image renders, and +20% for the first active LoRA and +4% for each additional LoRA on video renders (LoRAs set to strength 0 are free). These rates pay community workers in line with job effort while staying lower than other platforms.",
+      "bodyMarkdown": "Active LoRAs add extra GPU work on community worker nodes, so live estimates and billing now include **+10%** for the first active LoRA and **+2%** for each additional LoRA on image renders, and **+20%** for the first active LoRA and **+4%** for each additional LoRA on video renders (LoRAs set to strength 0 are free). These rates pay community workers in line with job effort while staying lower than other platforms.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.91.1",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2026-12-31T21:29:42.486Z",
+      "updatedAt": "2026-12-31T21:29:42.486Z"
+    },
     {
       "id": "2026-12-30-create-original-minimax-h3-prism-is-back-alongside-singularity-v3-in-reference-to-video",
       "url": "https://www.sogni.ai/changelog/2026-12-30-create-original-minimax-h3-prism-is-back-alongside-singularity-v3-in-reference-to-video",
@@ -2228,27 +2248,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-09-26T11:59:13.000Z",
       "updatedAt": "2026-12-16T19:50:32.696Z"
-    },
-    {
-      "id": "2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
-      "url": "https://www.sogni.ai/changelog/2026-09-24-create-download-all-of-a-project-s-results-in-one-click",
-      "title": "Download all of a project's results in one click",
-      "summary": "Every finished project in the Timeline has a download button, and the Workspace has Download all. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads Save and sends results to Photos.",
-      "bodyMarkdown": "Every finished project in the **Timeline** has a download button, and the **Workspace** has **Download all**. Several results come as one ZIP and a single result as its own file, for images, video, audio and 3D alike. On iPhone and iPad the button reads **Save** and sends results to Photos.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.31.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-24T11:59:12.000Z",
-      "updatedAt": "2026-09-24T11:59:12.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNFQxMTo1OToxMi4wMDBaIiwiaSI6IjIwMjYtMDktMjQtY3JlYXRlLWRvd25sb2FkLWFsbC1vZi1hLXByb2plY3Qtcy1yZXN1bHRzLWluLW9uZS1jbGljayJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNlQxMTo1OToxMy4wMDBaIiwiaSI6IjIwMjYtMDktMjYtY3JlYXRlLWxvcmFzLXRoYXQtZG9uLXQtd29yay1pbi1hLW1pbmltYXgtaDMtbW9kZS1hcmUtbm93LWdyYXllZC1vdXQtdGhlcmUifQ"
 }
