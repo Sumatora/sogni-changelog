@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2027-01-01T20:32:34.515793+00:00",
+  "fetched_at": "2027-01-01T22:09:01.188565+00:00",
   "entries": [
     {
       "id": "2027-01-01-create-standard-minimax-h3-videos-now-finish-up-to-50-faster-and-cost-up-to-25-less",
