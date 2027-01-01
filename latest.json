@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2027-01-01T18:32:19.062036+00:00",
+  "fetched_at": "2027-01-01T19:32:38.753822+00:00",
   "entries": [
     {
       "id": "2026-12-31-create-make-videos-with-pixverse-v7",
