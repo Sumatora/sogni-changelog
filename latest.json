@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2027-01-01T00:25:16.742754+00:00",
+  "fetched_at": "2027-01-01T01:32:37.161936+00:00",
   "entries": [
     {
       "id": "2026-12-31-create-lora-compute-pricing-added-to-live-image-and-video-estimates",
