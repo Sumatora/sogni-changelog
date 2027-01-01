@@ -1,7 +1,52 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2027-01-01T03:32:21.063363+00:00",
+  "fetched_at": "2027-01-01T04:32:17.024741+00:00",
   "entries": [
+    {
+      "id": "2026-12-31-create-make-videos-with-pixverse-v7",
+      "url": "https://www.sogni.ai/changelog/2026-12-31-create-make-videos-with-pixverse-v7",
+      "title": "Make videos with PixVerse V7",
+      "summary": "Start with text or a still image, or use Fusion to combine references. You can also ask Sogni Chat to make a PixVerse video. See examples.",
+      "bodyMarkdown": "Start with text or a still image, or use Fusion to combine references. You can also ask [Sogni Chat](https://chat.sogni.ai/) to make a PixVerse video. [See examples](https://blog.sogni.ai/blogs/pixverse-v7/).",
+      "type": "new",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.92.0",
+      "links": [
+        {
+          "label": "PixVerse V7",
+          "url": "https://www.sogni.ai/models/pixverse-v7"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2027-01-01T04:18:12.836Z",
+      "updatedAt": "2027-01-01T04:18:12.836Z"
+    },
+    {
+      "id": "2026-12-31-create-qwen3-tts-speech-costs-79-less-now-0-09-per-1-000-characters",
+      "url": "https://www.sogni.ai/changelog/2026-12-31-create-qwen3-tts-speech-costs-79-less-now-0-09-per-1-000-characters",
+      "title": "Qwen3-TTS speech costs 79% less, now $0.09 per 1,000 characters",
+      "summary": "Image generation with Chroma costs 40% more and One Obsession v22 costs 50% more. Check the estimate before you render.",
+      "bodyMarkdown": "**[Qwen3-TTS](https://www.sogni.ai/models/qwen3-tts) speech costs 79% less**, now $0.09 per 1,000 characters. Image generation with Chroma costs 40% more and One Obsession v22 costs 50% more. Check the estimate before you render.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.92.0",
+      "links": [],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2027-01-01T04:18:09.313Z",
+      "updatedAt": "2027-01-01T04:18:09.313Z"
+    },
     {
       "id": "2026-12-31-create-lora-compute-pricing-added-to-live-image-and-video-estimates",
       "url": "https://www.sogni.ai/changelog/2026-12-31-create-lora-compute-pricing-added-to-live-image-and-video-estimates",
@@ -2194,61 +2239,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-10-03T11:59:16.000Z",
       "updatedAt": "2026-10-03T11:59:16.000Z"
-    },
-    {
-      "id": "2026-09-27-create-keyframes-at-any-moment-in-minimax-h3-videos",
-      "url": "https://www.sogni.ai/changelog/2026-09-27-create-keyframes-at-any-moment-in-minimax-h3-videos",
-      "title": "Keyframes at any moment in MiniMax H3 videos",
-      "summary": "Until now a video could only be pinned at its first and last frame. Now pin up to eight images at exact moments in between, to the tenth of a second, on Image to Video, First and Last Frame, Sound to Video in every audio mode, and Reference to Video, on every tier and at 2K.",
-      "bodyMarkdown": "Until now a video could only be pinned at its first and last frame. Now pin up to eight images at exact moments in between, to the tenth of a second, on Image to Video, First and Last Frame, Sound to Video in every audio mode, and Reference to Video, on every tier and at 2K.\n\nThe video lands on each image at its time: a keyframe with a new angle, place or light starts a new shot, so you can storyboard a whole clip, and on Sound to Video the speech stays in sync through every cut. Describe what each keyframe shows in your prompt.\n\nTwo keyframes are included in the price; each one after that adds a little to it, shown before you create.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.32.0",
-      "links": [
-        {
-          "label": "MiniMax H3",
-          "url": "https://www.sogni.ai/models/minimax-h3"
-        },
-        {
-          "label": "Blog article",
-          "url": "https://blog.sogni.ai/blogs/minimax-h3-keyframes/"
-        }
-      ],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-27T11:59:14.000Z",
-      "updatedAt": "2026-12-16T19:50:32.696Z"
-    },
-    {
-      "id": "2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
-      "url": "https://www.sogni.ai/changelog/2026-09-26-create-loras-that-don-t-work-in-a-minimax-h3-mode-are-now-grayed-out-there",
-      "title": "LoRAs that don't work in a MiniMax H3 mode are now grayed out there",
-      "summary": "In our tests, Realism People and vh5tape Worn VHS broke down on some tiers and modes, so the LoRA browser now shows them grayed out in those modes instead of letting you spend a render on them: Worn VHS on 1-stage FastH3 and Standard Text and Image to Video, and Realism People on 1-stage FastH3 Text and Image to Video.",
-      "bodyMarkdown": "In our tests, Realism People and vh5tape Worn VHS broke down on some tiers and modes, so the LoRA browser now shows them grayed out in those modes instead of letting you spend a render on them: Worn VHS on 1-stage FastH3 and Standard Text and Image to Video, and Realism People on 1-stage FastH3 Text and Image to Video.\n\nBoth work on 2-stage FastH3 (1080p and 2K), Turbo and Balanced. A LoRA you attached earlier is marked on its slider and left out of the render in a mode where it is grayed out.",
-      "type": "improved",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.31.3",
-      "links": [
-        {
-          "label": "MiniMax H3",
-          "url": "https://www.sogni.ai/models/minimax-h3"
-        }
-      ],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-09-26T11:59:13.000Z",
-      "updatedAt": "2026-12-16T19:50:32.696Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0wOS0yNlQxMTo1OToxMy4wMDBaIiwiaSI6IjIwMjYtMDktMjYtY3JlYXRlLWxvcmFzLXRoYXQtZG9uLXQtd29yay1pbi1hLW1pbmltYXgtaDMtbW9kZS1hcmUtbm93LWdyYXllZC1vdXQtdGhlcmUifQ"
+  "nextCursor": "eyJwIjoiMjAyNi0xMC0wM1QxMTo1OToxNi4wMDBaIiwiaSI6IjIwMjYtMTAtMDMtY3JlYXRlLXVuZGVyc3RhbmQtYmF0Y2gtZmFpbHVyZXMtYmVmb3JlLXN1Ym1pdHRpbmctYWdhaW4ifQ"
 }
