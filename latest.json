@@ -1,7 +1,32 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2027-01-02T00:32:38.806106+00:00",
+  "fetched_at": "2027-01-02T01:32:20.170062+00:00",
   "entries": [
+    {
+      "id": "2027-01-01-create-pixverse-v7-writes-better-scripts-from-a-short-idea",
+      "url": "https://www.sogni.ai/changelog/2027-01-01-create-pixverse-v7-writes-better-scripts-from-a-short-idea",
+      "title": "PixVerse V7 writes better scripts from a short idea",
+      "summary": "With the AI Screenwriter on, your video gets a clear timeline, planned cuts, and a voice and language for every spoken line.",
+      "bodyMarkdown": "With the AI Screenwriter on, your video gets a clear timeline, planned cuts, and a voice and language for every spoken line.",
+      "type": "improved",
+      "audiences": [
+        "artist"
+      ],
+      "products": [
+        "create"
+      ],
+      "version": "1.92.4",
+      "links": [
+        {
+          "label": "PixVerse V7",
+          "url": "https://www.sogni.ai/models/pixverse-v7"
+        }
+      ],
+      "actionRequired": false,
+      "effectiveAt": null,
+      "publishedAt": "2027-01-02T01:20:07.563Z",
+      "updatedAt": "2027-01-02T01:20:07.563Z"
+    },
     {
       "id": "2027-01-01-create-standard-minimax-h3-videos-now-finish-up-to-50-faster-and-cost-up-to-25-less",
       "url": "https://www.sogni.ai/changelog/2027-01-01-create-standard-minimax-h3-videos-now-finish-up-to-50-faster-and-cost-up-to-25-less",
@@ -52,7 +77,7 @@
       "url": "https://www.sogni.ai/changelog/2026-12-31-create-make-videos-with-pixverse-v7",
       "title": "Make a full 60-second video in one generation with PixVerse V7",
       "summary": "That's a first on Sogni. Write one prompt and get up to a minute of continuous video with dialogue, sound effects and music, at up to 2K. Start from text or a photo, or combine up to 40 reference images, videos and audio clips.",
-      "bodyMarkdown": "That's a first on Sogni. Write one prompt and get up to a minute of continuous video with dialogue, sound effects and music, at up to 2K. Start from text or a photo, or combine up to 40 reference images, videos and audio clips.\n\nVideos longer than 30 seconds are in beta. You can also ask [Sogni Chat](https://chat.sogni.ai/) to make one. [Watch a 60-second film made in one generation](https://blog.sogni.ai/blogs/pixverse-v7/).",
+      "bodyMarkdown": "That's a first on Sogni. Write one prompt and get up to a minute of continuous video with dialogue, sound effects and music, at up to 2K. Start from text or a photo, or combine up to 40 reference images, videos and audio clips.\n\nPixVerse calls lengths over 30 seconds a beta, so check a long video before you share it. You can also ask [Sogni Chat](https://chat.sogni.ai/) to make one. [Watch a 60-second film made in one generation](https://blog.sogni.ai/blogs/pixverse-v7/).",
       "type": "new",
       "audiences": [
         "artist"
@@ -70,7 +95,7 @@
       "actionRequired": false,
       "effectiveAt": null,
       "publishedAt": "2027-01-01T04:18:12.836Z",
-      "updatedAt": "2027-01-01T20:00:28.686Z"
+      "updatedAt": "2027-01-02T01:20:02.490Z"
     },
     {
       "id": "2026-12-31-create-qwen3-tts-speech-costs-79-less-now-0-09-per-1-000-characters",
@@ -2230,27 +2255,7 @@
       "effectiveAt": null,
       "publishedAt": "2026-10-07T11:59:19.000Z",
       "updatedAt": "2026-12-16T19:50:32.696Z"
-    },
-    {
-      "id": "2026-10-04-create-pick-the-ai-that-writes-your-prompts",
-      "url": "https://www.sogni.ai/changelog/2026-10-04-create-pick-the-ai-that-writes-your-prompts",
-      "title": "Pick the AI that writes your prompts",
-      "summary": "AI Screenwriter, Prompt Assistant and the lyrics writer now have a model switch: DeepSeek V4 Flash, our most advanced writer, or Qwen 3.6, which is faster. Your choice is remembered everywhere the AI writes for you. DeepSeek V4 Flash needs Unlimited, Premium Spark or SOGNI.",
-      "bodyMarkdown": "AI Screenwriter, Prompt Assistant and the lyrics writer now have a model switch: DeepSeek V4 Flash, our most advanced writer, or Qwen 3.6, which is faster. Your choice is remembered everywhere the AI writes for you. DeepSeek V4 Flash needs Unlimited, Premium Spark or SOGNI.",
-      "type": "new",
-      "audiences": [
-        "artist"
-      ],
-      "products": [
-        "create"
-      ],
-      "version": "1.33.0",
-      "links": [],
-      "actionRequired": false,
-      "effectiveAt": null,
-      "publishedAt": "2026-10-04T11:59:18.000Z",
-      "updatedAt": "2026-10-04T11:59:18.000Z"
     }
   ],
-  "nextCursor": "eyJwIjoiMjAyNi0xMC0wNFQxMTo1OToxOC4wMDBaIiwiaSI6IjIwMjYtMTAtMDQtY3JlYXRlLXBpY2stdGhlLWFpLXRoYXQtd3JpdGVzLXlvdXItcHJvbXB0cyJ9"
+  "nextCursor": "eyJwIjoiMjAyNi0xMC0wN1QxMTo1OToxOS4wMDBaIiwiaSI6IjIwMjYtMTAtMDctY3JlYXRlLWNyZWF0ZS1taW5pbWF4LWgzLXZpZGVvcy1vbi1yZWxheGVkLXdoZW5ldmVyLXlvdS1jaG9vc2UifQ"
 }
