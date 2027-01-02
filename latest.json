@@ -1,6 +1,6 @@
 {
   "source": "https://api.sogni.ai/v1/changelog?product=create&limit=100",
-  "fetched_at": "2027-01-02T03:19:27.842729+00:00",
+  "fetched_at": "2027-01-02T04:32:23.651552+00:00",
   "entries": [
     {
       "id": "2027-01-01-create-pixverse-v7-writes-better-scripts-from-a-short-idea",
